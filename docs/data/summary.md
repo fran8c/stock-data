@@ -1,13 +1,13 @@
-**Rates:** US 1-year 4.61% (2026-11-27) | SG 1-year 1.92% (2026-10-15)
+**Rates:** US 1-year 4.64% (2026-11-30) | SG 1-year 1.92% (2026-10-15)
 
 **Indices**
 
 | | Last close | Date | 1 day | 1 year |
 |---|---:|---|---:|---:|
 | Straits Times Index | 4,988.56 | 2026-11-30 | -0.1% | +10.2% |
-| S&P 500 | 7,297.49 | 2026-11-27 | +1.6% | +6.5% |
-| Nasdaq Composite | 24,129.50 | 2026-11-27 | +2.3% | +3.3% |
-| Dow Jones Industrial Average | 50,774.94 | 2026-11-27 | +1.2% | +6.4% |
+| S&P 500 | 7,344.73 | 2026-11-30 | +0.6% | +7.8% |
+| Nasdaq Composite | 24,479.21 | 2026-11-30 | +1.4% | +5.2% |
+| Dow Jones Industrial Average | 50,823.73 | 2026-11-30 | +0.1% | +7.5% |
 
 **Watchlist**
 
@@ -20,17 +20,17 @@
 | Yangzijiang Shipbuilding | 4.21 SGD | 2026-11-30 | -0.7% | +28.4% |
 | Sembcorp Industries | 5.57 SGD | 2026-11-30 | -0.2% | -8.4% |
 | Singtel | 4.23 SGD | 2026-11-30 | -2.3% | -10.0% |
-| SpaceX | 133.59 USD | 2026-11-27 | +4.8% | -17.0% * |
-| Marvell Technology | 140.54 USD | 2026-11-27 | +7.3% | +57.2% |
-| Micron Technology | 646.95 USD | 2026-11-27 | +7.6% | +173.6% |
-| Nvidia | 150.49 USD | 2026-11-27 | +0.8% | -15.0% |
-| Palantir | 172.17 USD | 2026-11-27 | +5.2% | +2.2% |
+| SpaceX | 137.92 USD | 2026-11-30 | +3.2% | -14.3% * |
+| Marvell Technology | 144.93 USD | 2026-11-30 | +3.1% | +59.1% |
+| Micron Technology | 690.46 USD | 2026-11-30 | +6.7% | +187.1% |
+| Nvidia | 152.55 USD | 2026-11-30 | +1.4% | -15.2% |
+| Palantir | 168.39 USD | 2026-11-30 | -2.2% | +0.5% |
 
 \* Less than a year of prices: SpaceX since 2026-06-12.
 
-**Biggest 1-day moves:** Micron Technology +7.6%, Marvell Technology +7.3%, Palantir +5.2%
+**Biggest 1-day moves:** Micron Technology +6.7%, SpaceX +3.2%, Marvell Technology +3.1%
 
-**Coming up (next 14 days):** 2026-11-30 Z74.SI ex-dividend; 2026-12-01 MRVL results; 2026-12-02 NVDA ex-dividend
+**Coming up (next 14 days):** 2026-12-01 MRVL results; 2026-12-02 NVDA ex-dividend
 
 Prices are each market's latest close. SGX and US dates can differ because of time zones and holidays.
 
@@ -38,5 +38,5 @@ Prices are each market's latest close. SGX and US dates can differ because of ti
 - OCBC (O39 on SGX, as of 2026-11-30): data only https://fran8c.github.io/stock-data/data/harness/O39.SI_data.txt
 - DBS Group (D05 on SGX, as of 2026-11-30): data only https://fran8c.github.io/stock-data/data/harness/D05.SI_data.txt
 - Keppel Ltd (BN4 on SGX, as of 2026-11-30): data only https://fran8c.github.io/stock-data/data/harness/BN4.SI_data.txt
-- Marvell Technology (MRVL on NASDAQ, as of 2026-11-27): data only https://fran8c.github.io/stock-data/data/harness/MRVL_data.txt
-- Nvidia (NVDA on NASDAQ, as of 2026-11-27): data only https://fran8c.github.io/stock-data/data/harness/NVDA_data.txt
+- Marvell Technology (MRVL on NASDAQ, as of 2026-11-30): data only https://fran8c.github.io/stock-data/data/harness/MRVL_data.txt
+- Nvidia (NVDA on NASDAQ, as of 2026-11-30): data only https://fran8c.github.io/stock-data/data/harness/NVDA_data.txt

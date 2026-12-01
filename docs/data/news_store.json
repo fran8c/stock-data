@@ -738,27 +738,7 @@
   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlemVvVFYzV0UzMTJzd2tEbkZEXzNqdk9Yd3FxeThUejRiS0VmVWt3SllWZ0l0d1FJU2lYUzQ2Wl9xdW8zU2I3NHYwQi1wVjJPdC1NSmVBRGZ2MVFOZGpvbER2b3U?oc=5",
   "summary": "",
   "via": "google",
-  "tag": "CORROBORATED"
- },
- "U11.SI::unitedoverseasbanklimiteduovefseasonalreturnschartyahoofinance": {
-  "ticker": "U11.SI",
-  "date": "2026-10-31",
-  "title": "United Overseas Bank Limited (UOVEF) Seasonal returns chart - Yahoo Finance",
-  "source": "Yahoo Finance Singapore",
-  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQM2RQcV8wWm9aVjhhUzN3S2Z0UlFzZTFGZkl5OTBUbjBVRWNWd1NoVHJqdnpVVkxERkFuTld6MHRIQnRUazRVelV1MkQtMGtYT3NEUUd6bEtBa2VqMDVlc1dpZw?oc=5",
-  "summary": "",
-  "via": "google",
-  "tag": "CORROBORATED"
- },
- "U11.SI::unitedoverseasbanklimiteduoveyseasonalreturnschart": {
-  "ticker": "U11.SI",
-  "date": "2026-10-31",
-  "title": "United Overseas Bank Limited (UOVEY) Seasonal returns chart",
-  "source": "Yahoo Finance UK",
-  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YZnp2QURjbVhmNEhEVG9qcDJia3VuYkN0b0JkTXQzWkp5X1ZpUFFOSW45dkZxamJlMG9lcUVCSzRpem9EMjV6aEJHSU1uT2ZlUV9hM29aZ0J5a3JydVlmY2R0Yw?oc=5",
-  "summary": "",
-  "via": "google",
-  "tag": "CORROBORATED"
+  "tag": "SINGLE-SOURCE"
  },
  "U11.SI::uobshareshitfourmonthlowasq3profitmissesanalystestimates": {
   "ticker": "U11.SI",
@@ -990,16 +970,6 @@
   "via": "google",
   "tag": "CORROBORATED"
  },
- "BS6.SI::yangzijiangstockdbsliftstargettosgd660": {
-  "ticker": "BS6.SI",
-  "date": "2026-10-31",
-  "title": "Yangzijiang stock: DBS lifts target to SGD 6.60",
-  "source": "ad-hoc-news.de",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdFd6TlkzX3JlV2M5SDdCbjhpZnppTzdpek93SnBIWXM4SEg2QWZNVjhZTGwySXFNbnhiSThjUGJCcXJLUVIxNnRjZUlnVVhUUGdBUkFmZWJrc1BTWVpwMTV0M0ExVEtKcG5TZUlvRko1OHJvdkxVZ2h6TmlSeWFCaEVZNEpvTWdKXzFqRDBvZTVQRkx0VUNmN2p0UmgxVnMtREhDczktLVFXQ2lPUFE?oc=5",
-  "summary": "",
-  "via": "google",
-  "tag": "SINGLE-SOURCE"
- },
  "U96.SI::sembcorpsnew600mwpowerplantstrengthensenergysecurityandpowersai": {
   "ticker": "U96.SI",
   "date": "2026-11-06",
@@ -1017,16 +987,6 @@
   "source": "The Edge Singapore",
   "url": "https://www.theedgesingapore.com/news/special-feature/evolving-role-energy-players-powering-ai",
   "summary": "Sembcorp continues to broaden and deepen its capabilities to help power Singapore’s next phase of AI-driven growth, while advancing energy security and sustainability at the same time.",
-  "via": "google",
-  "tag": "SINGLE-SOURCE"
- },
- "U96.SI::dayonesignsmouwithsembcorptointegratepowerandenergysolutionsacrossapacdatacenters": {
-  "ticker": "U96.SI",
-  "date": "2026-10-31",
-  "title": "DayOne signs MoU with Sembcorp to integrate power and energy solutions across APAC data centers",
-  "source": "Data Center Dynamics",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNk1haFMzM0FqSzdZSi1weXcwU3RhZE9od2NWWFhsMkpWMXctXzdzdGRWdkxDR05rVVNqWUVzSy1haUNBMzVkNmZTcFBCM3FJd1o2aXBvVF84SHFQZGNleHlsSmVNbnp1LTgtaTMzV0hISEozY1I3QmJUdU52dHJEcmxLWGlqMm9iaWV3OUpGd3c5SDdfbjlUN2ZtMXNaclNWOUxEaXJBQUI5NTdkOTNWcmstRkcwckxnTHhXSHBsdUFGbF9lWmI0a1lKZHpHRkxuVWh3VWJR?oc=5",
-  "summary": "",
   "via": "google",
   "tag": "SINGLE-SOURCE"
  },
@@ -5249,16 +5209,6 @@
   "title": "Yangzijiang Shipbuilding Reports US$6.98 Billion in 10-Month Orders",
   "source": "TipRanks",
   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTmdJM1VpYzRoTkZYX1ZaVkUzWVJxTXNLemlrWERSMHd0ckljN1NwWkQtazcwTHJjc2l1R1JLVkFFUlZjRTRObWtGaUczY2VmdWNnRVZoNmZOdF9CbDVVVXdTUVdiellkeTZGbzV4YTllaUxKZS1rUXZFVHpkdVJpOUQ0T05Ia0Z0MDNLb0pJaVRfM0ZHUFBoYTl2cGZMM09Kd2JkNE5TX2pIWTN3b2VScHYyVlFMR1VjM1E?oc=5",
-  "summary": "",
-  "via": "google",
-  "tag": "SINGLE-SOURCE"
- },
- "BS6.SI::yangzijiangmaritimeandjiangsuhaifengshipbuildingsigncontractforfour50000dwtmrtankers": {
-  "ticker": "BS6.SI",
-  "date": "2026-10-31",
-  "title": "Yangzijiang Maritime and Jiangsu Haifeng Shipbuilding Sign Contract for Four 50,000 DWT MR Tankers",
-  "source": "iMarine",
-  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85am1MWEEtanF5QVhJLVMtUXNkVVBNZy1oSkZPcmZpcEJobjdIdkhqSDBjMVQ4R2prRTQxRVExN2h6emN0ejdsOXNQSUhzM1U?oc=5",
   "summary": "",
   "via": "google",
   "tag": "SINGLE-SOURCE"
@@ -16648,16 +16598,6 @@
   "title": "Is Yangzijiang Shipbuilding (Holdings) (SGX:BS6) Cheap After The Poseidon Seaspan Deal And Trade Focus?",
   "source": "Simply Wall St",
   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNb255bV9ZaUJrT2VPZ1FscFR6TW0zbHp2V0p3aDFPVThFeklFRFhnSTRFaEc4MXdFeGljMWRGYWxUZ3ZkTF84Y2g3UHV1N1JBZTJzWURVYldaemVPSFZNblhmb2VtVUJlVDFvUzhzdHlBanJMczJqMW5tMU1fcUQwcEZ3SG03T3gtUUVKR3J6cVozdGhuRGtnNEZzVzZ5d2IxZ2xFTV9qcm4wMDBkQmpZazBRYXVqMlhNU1J3VmNZWkdQandVZnpoTTVjX2ZUdlJhUWgwc0FhMEQ5RkxJY0o4ZU9oTi1vazkxUVRuYUZBd03SAfYBQVVfeXFMTnJOMEl4a3dRc2xmTFl0bFRNTWpJVmtOYTdyU21IdTg4b0dpelQwSkkzdmRsTXExOXhsazdmZlFIWUQ3OHRlMXNRM0tPS2l2TDRYY3B5ZTNpTzdoYTlpM0VFenRZV3B0X3ZoMG9MVTNtUmpCM3c4SDFIU0ZUeklkU1BJdllaWFFFdDBCc2dtVlN0RDJsR0xpRTFqd2R6Z05vdHNnQkI4TWZTdHhoZ1JzbVJmMVIySDRBbDBLTngtM011S1JnQmpsZllHYU5sZVZQcWx0cGx2cDFqRU45VHJZZ0hySFRTOVRybVVkUzVXYVRBakFKUjJn?oc=5",
-  "summary": "",
-  "via": "google",
-  "tag": "SINGLE-SOURCE"
- },
- "U96.SI::howinvestorsarereactingtosembcorpindustriessgxu96datacenterenergydeal": {
-  "ticker": "U96.SI",
-  "date": "2026-10-31",
-  "title": "How Investors Are Reacting To Sembcorp Industries (SGX:U96) Data Center Energy Deal",
-  "source": "Simply Wall St",
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTDQ4RXVJYnpPY0FZbUtYa242WUpUT1I2Z0xDTjM0MmhyZ3I3dlFwOVpuSWNvZjRuS19TN2RoNnpqXzB2NFhhTWxPLV9tc3VENlBWVHRHVEFfY2h2d1hlTk1kYXdGSE5GMlhLNzBQWUZZSVpqcFk5TWR5MWdWZzJ3VHN4bi1uSU16OENaa0RGa0dFbTRZNVRrNzRBX0tRQ0hmRFZEeWM0bHBEMEJJUThSYlJFUDNxUUp6WFRla2RjdTloS0J2eU8xRzlRWnV4VTl5NzVGTlNqb01mQdIB3wFBVV95cUxPZGJueUVvazRZQkdmNTh3SHk3ZWtMdEdMaG9pZkNTX2twXzVSM3JVRGFpN2FWMXdDdEJta3dJR1VCOUE2MEhhclo0R2o4TG4xVUpIYXJEZERkOGpxSjVuR2hNN0x6WE5uOElDUldYWTIxeGZMcXRPVnNQN0ViVTdPS1BOalJRVE1raXdOd0paeXExeW1sYUZfUUEtdElDM096bGlVX2RiQlFsUWN5ejJkZlpTcVR6UlBQSlUtMW1tZG1MNWNINnk4NmZVRDNLdm53TnFQb3JkUjZjbURLNHRJ?oc=5",
   "summary": "",
   "via": "google",
   "tag": "SINGLE-SOURCE"
@@ -30360,7 +30300,7 @@
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03a3R5bkdkT2gwM2wxcVVqVFgzaVEwUmF6bXUyNk9xSGxJRGFaV1lWRE5KT1BDVlpQMHVnaU95c3ljeUdsbE9IdVVKTnZiZ2V1eHphdnBHd2ZTS0VZUkZnSU50cWs5UHRZMENNNzEtZDEwQjNBYXc?oc=5",
   "summary": "",
   "via": "google",
-  "tag": "SINGLE-SOURCE"
+  "tag": "CORROBORATED"
  },
  "MU::whyismicronstockjumpingtoday": {
   "ticker": "MU",
@@ -31925,6 +31865,1527 @@
   "url": "https://telecomtalk.info/singtel-pair-one-comcentres-planned-5g-network/1014513/",
   "summary": "Singtel and GovTech Singapore will pair the planned 5G network at One Comcentre with a platform for building systems, sensors and authorised robots.",
   "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::spacexstockisfallingandamergerwithteslaisonthehorizonisnowthetimetobuy": {
+  "ticker": "SPCX",
+  "date": "2026-12-01",
+  "title": "SpaceX Stock Is Falling and a Merger With Tesla Is on the Horizon. Is Now the Time to Buy?",
+  "source": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONVhpMUQ4TXBZM2cyeWJpdEw3WEhkT1F4YVgtOVJJcVZuZ0F5TkU3al9saUVVQ3hnUm4zOVpiTkJjNGhVQ1JROWtzbldOdmlSM3d0UjFzTXhsQ0YzQmJjakxfUThhbnZfbVdrOWh5UndMd293dTY5bHVpcVNZckJoaTlVN0x6eWs1eW5hZUtlRTFfM1pPYTI3YlVUb2pkMWc?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::teslaandspacexstocksriseonmergerchatterbecarefulwhatyouwishfor": {
+  "ticker": "SPCX",
+  "date": "2026-12-01",
+  "title": "Tesla and SpaceX Stocks Rise on Merger Chatter. Be Careful What You Wish For.",
+  "source": "Barron's",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5Z1ByenoxSHNkU0ttV2pPanNMYldTYlhVNkVERG9YdERSYU1oaUNDRXFnS1ZIem9fd280YTJLbGRGcTFwWGlkSHhnblEzTm1fNHJNRGpia21RM2tEd2ZIUVJySFBGNU5yRjNKLUJJWlowRzJqUndpVDhlS0pRdw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::trumpaccountstogetspacexstockfrommuskhowmuchitcouldmean": {
+  "ticker": "SPCX",
+  "date": "2026-12-01",
+  "title": "Trump Accounts to get SpaceX stock from Musk. How much it could mean",
+  "source": "The Commercial Appeal",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYkU0WlNSVkQ1NG53WG16U0ZHbkNfck90b09HX21NbW81a2JkOHdYVjdiWnUxUUxVS3FnU2NsY3ROWGFDUUNGeDROUUI4dWZBTXBlNmhGN3hVdk1RMVBHZHRuamMyUzZuSWE3LWJjcG10NHlkRDRtX1l0X1BURFphdFNtX1pPbkR4TGJqelpFY0pnaGZoanZXSldfSnN0WGllRl9TZ2lwdVk?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::predictionspacexstockwillbeworththismuchbytheendof2027": {
+  "ticker": "SPCX",
+  "date": "2026-12-01",
+  "title": "Prediction: SpaceX Stock Will Be Worth This Much By the End of 2027",
+  "source": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQk1DTVZVVllvQ3hKRi1kTi04OVRuNmZTRHFQQU5lQmFvdWJqRzZIalRiOWdXd01VZ0JXNy1kYTFMOE5uZmsxVzFyLWpaUHhQNzFRQ2stYlVDU3JQZV9zZTdVVnV3b1hHY3MzS0ozdktUSHFMVElvNXdPc0xTTkgxdkw5Qzk2TEtiV0cwWmdONnhOQVpZb1ZaeTkycUdrdHdD?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::bloomenergystocksoarsspacexcouldbeitsnextbigcustomer": {
+  "ticker": "SPCX",
+  "date": "2026-12-01",
+  "title": "Bloom Energy Stock Soars. SpaceX Could Be Its Next Big Customer.",
+  "source": "Barron's",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2JqdGphY3ptOHVNLTdMQVZNbGZ3NGtKcXlGbi1ZSjhTaVBBbGJvWUhSVDF0SzZZOW9pSjE0UTB1VzhtOVd6clZyUnRMRUw3ZDNmU2lkcmowTS1NbnZfb2hIRzM2QlY0WWNSY3V5TWZVcXhITmxIMnhEQlA5S1VIWU05azQySzFuc0E?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::teslaupgradedforspeedingtowardamergerwithspacex": {
+  "ticker": "SPCX",
+  "date": "2026-12-01",
+  "title": "Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX",
+  "source": "Investor's Business Daily",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Tm1OMS1ZX1NwVUwwOTloUHJVZTFKUFVsc05IZjVpc0pMWnFVRzlRcVZvVFhHQ3JCSVpEWXVIQUpFblptMmdOVVhTLUdndVk4dndFckhZOFVzdVNNcXBDdmNZTDhuSUFwcjlFcU4wQXBJdVBKRVc1MmRBYw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::couldeverychildinamericagetspacexshareswhattoknowaboutmuskspledge": {
+  "ticker": "SPCX",
+  "date": "2026-12-01",
+  "title": "Could 'every child in America' get SpaceX shares? What to know about Musk's pledge",
+  "source": "USA Today",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0NIQnBEUFFaRXhQbmVuQUs4d3dvb0pibDhSS3BuSjB6cnJKd0oyWGtvckF2WF80N0tVTlpwNTdIdEZoRjBzSW1TVFZDZHlPdzloQUtkV1FGRlN2QTN2NU01elRzbnN5TWtsOW9DSTh2d1hJZGxnMXZiMEoxVms3emVNWDlLZ3RrTVh5aWNLWWJJaDIxbUMyVGVQYkFoUE9jMlNR?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::teslaandspacexstocksclimbasmergertalksswirl": {
+  "ticker": "SPCX",
+  "date": "2026-12-01",
+  "title": "Tesla and SpaceX stocks climb as merger talks swirl",
+  "source": "Business Insider",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQlZJYy12ZzdsOEFZWEVUdUlxRDhQaW81WENhUFF4YU1KejdEakE5d3lJRGc3Ujlha3g5b0UxWWtMVy1aRzJ5Skhod0d5OGctb09JUUhYRU9fQzFnbHBQaGdvV2lzNGpBRlU4VFVmZjFWNHJXbHRQZ0dDem42b3Q4ZWF1QlFjclBCSkVDWVk2Yno4MUdJX3REdEU2dE1idw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::spacextousebloomfuelcellsfortexasaidatacenterbloombergnewsreports": {
+  "ticker": "SPCX",
+  "date": "2026-12-01",
+  "title": "SpaceX to use Bloom fuel cells for Texas AI data center, Bloomberg News reports",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdHVDazVlRjVHd1BfTU94d0ZZTGJoQlg1UlZ5aFNkdmtEanZvcUlHNHY0SXRJVVNUR3NNZWt0YUpFVTNVNUhhamxoVjFYUmx5YnNPa0pfRVFsUW9ROEJ1dUJyR1JCRnV3UE1SdmRCdVpSeC1mcVV0OUFUVEViOEh1OVNnTnZ6XzBxb3d1ZUNYSGJNSEhETXF3U1FRLWlubjU1alZ0ZzQtSFpKcjNmRWJsWWpubTk2QUFKaGlfV01wSi0?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::thespacexteslamergercouldhappenthisyear4questionsinvestorsneedanswered": {
+  "ticker": "SPCX",
+  "date": "2026-12-01",
+  "title": "The SpaceX-Tesla Merger Could Happen This Year. 4 Questions Investors Need Answered.",
+  "source": "The Motley Fool",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRC1nR3ZJYVhxX282VGF6NmNJV2NfbXM5Q1Y0anN3QllheVB0Ym1nUHVwYl9MckNXdGxhSkI4d0EtMEFUYWxua25yZl9ab3czaXk0U0s3ZGFodV9oQ3RrQjFraWlCcUZjVWxTanZiazhqUDN0TkJ1REQxLUJIeDhaekktb0hsZ0F3U3JpemY3MENldGlMRm1ETXJoMmlGNk5NRlBiUlRNcjBOd3F1SVJ6dDlQZ3A0cktEZFQ3S0hRYW1CNUk?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::spacexandteslacloseinonmergertoconsolidatemusksempire": {
+  "ticker": "SPCX",
+  "date": "2026-11-30",
+  "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
+  "source": "WSJ",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2NFWU1YaFdlSFctdzRrUHY3RXJfMlNZSTBxTDd1YU1sMWVXUElScklVMUpqcHp0enJIdkhDbktNd0syUFdONEpxNjdXTnpfdWdLZHl6WVR1eHV4R1pJWFIxRGcySWM2Y0NXUmo5SHN6X1AtMTNXNlY5bi1Rem5uWWg0eGhrZnFPb3BEdlgtSTZtaXVMSHJVaFFndnZqUldrNnV2WlBTcHZ0bDg?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::teslastockrisesspacexsharesslipasmergertalksadvance": {
+  "ticker": "SPCX",
+  "date": "2026-11-30",
+  "title": "Tesla stock rises, SpaceX shares slip as merger talks advance",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-rises-spacex-shares-slip-as-merger-talks-advance-135950990.html",
+  "summary": "Tesla stock rose in premarket trading Monday while SpaceX slipped after a report that merger talks between Elon Musk's two companies were advancing toward a possible agreement by year-end.",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::ifspacexbuysteslaata30premiuma10000teslastakewouldturnintothismanyspacexshares": {
+  "ticker": "SPCX",
+  "date": "2026-11-30",
+  "title": "If SpaceX Buys Tesla at a 30% Premium, a $10,000 Tesla Stake Would Turn Into This Many SpaceX Shares",
+  "source": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHR3bjJYdXNzOHRneV94aTdIMW0ybzRBMDJYLUxubTk4Ti1KT01jcE1CNzBYN3JVZkttNjRLQVlsZ1pLUHlscEJNbmYtdEVDTUdBQzFGeU83X2pNdnhTNy11ck1PUHRyUzMxQ3BOSmZwMHd3MC1oSVRrUDNQN0xvS09oMmQ1R3FnbXpZUHg3bzVRY3NELWJDZA?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::didelonmuskjustgivemykidstockwhatspacexmeansformykid": {
+  "ticker": "SPCX",
+  "date": "2026-11-30",
+  "title": "Did Elon Musk just give my kid stock? What SpaceX means for my kid",
+  "source": "USA Today",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeXFsdUp4ekJZWDdMWnVhYl9xbkJETy1Qb1VvU1l3WWJlTmIyMm9uUkktbEg5dktjSFlCOWFVckVtWnQyMEplUUtybHNhY3ROU0NRZ2FNem9haXIzal8zUm1Sbm5MZUctU2E3Smp6a0V6MkdObWh2Nk5lX1JVbkFQRmpRWnFDVERmZm0za1ZKSTNVNFNyUU94SXFQY0VHODhMalZnQ21EeU9BbThKYm1KZXEtLTBsRWhkSUNZTVVsNmc?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::freespacexsharescouldstartuskidsinvesting": {
+  "ticker": "SPCX",
+  "date": "2026-11-30",
+  "title": "Free SpaceX Shares Could Start U.S. Kids Investing",
+  "source": "The Motley Fool",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY2c0MXNPYTdFMVg2VGNUZ1pyYlBadjZpbUdMYTZZS0RiWGlyS09DMkRDRy1sZnhjYUwwZ3lTa0JCMUJkR1FHcEIyWGotQjVKTWIzSmVzNDE5TGZIeDdKZ212Y0dLMDRtNXM3LU94UGh1bmJqelVLbkphVzNGTFV2TDZMNHFubzVwRXQ3WG90MUpKc2FMMjVR?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::teslaspacexmergercouldreportedlycost320bmorewhystarcloudceothinkselonmuskshouldwaitbeforeagreeingonterms": {
+  "ticker": "SPCX",
+  "date": "2026-11-30",
+  "title": "Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO Thinks Elon Musk Should Wait Before Agreeing On Terms",
+  "source": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ3VndDg2MWdhbi1yOEV2eU42VVZrU1RRLS12QUt2U0RXRHl6OTE2TW5jZmdtMWJCbXcwNW5wbmdXT0RNWTRSZDV4Y09wNjZhWl9UQURhd29xX2VUS2FvMVNlUlltaEF0OTFQYUI1a3M2TmZlNnBjb1JYYUt3QjAyUXBLcGhzeEJIdXdWcFRjNDZfMWNpQjVLemplWEd5MUJBT2E4?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::apotentialspacexmergermakesteslaabuysaysclsa": {
+  "ticker": "SPCX",
+  "date": "2026-11-30",
+  "title": "A potential SpaceX merger makes Tesla a buy, says CLSA",
+  "source": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfS0o2T2xqY0F0ZDI2WXdQUVkwbEl2U2U5ekFvaFNuWnhZbzJsZDBFT013WXQxQTV0MkJRRjhjYlNSSjlMRTdJQlpudlNkRmd1UDNmNmhsZHN5WGxzdHg5Vkk5N3M3SDFvQk1PaUZLM0s1YzZqdUlQUw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::whyisteslastockuptodaytslagetsbumpafternewdetailsofpossiblespacexmerger": {
+  "ticker": "SPCX",
+  "date": "2026-11-30",
+  "title": "Why is Tesla stock up today? TSLA gets bump after new details of possible SpaceX merger",
+  "source": "Fast Company",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYjlqUm8xZUdQdWxvQVpoZWxwNi1ndEdheG9ERjM4ZWg4eF95dHRzWlNPYVNSODROam0tNXFoaUdMSExBdHpPZmpXWTZRUVZMUjBDcTZfSDNPZnRaR01QX3l1VGFXX1dIbUtrMFlKV0l0TEhCYkdRUWJoUmlUT2NXTWQ0dE5uRlhMUmRDYWF6dU9pdEcxZUhBb2xaTQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::ifspacexabsorbsteslawhathappenstoyourteslashares": {
+  "ticker": "SPCX",
+  "date": "2026-11-30",
+  "title": "If SpaceX Absorbs Tesla, What Happens to Your Tesla Shares?",
+  "source": "The Motley Fool",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVVZejhDYzVVamxHZTJETzhVN0ZvRDk5eE1IY2FJUmRsd0VKZU9IeEo0SHVKUlpEYl9LZ29lM3V3V0g0b2tSX1NwaXBBSnl1UnFlZEtIZkpFRUlmbG5xSy1DeEJMNFZLV0M5MTdTeWJ3VnpZdTFva3F3cU1JR1dPUzVPSlI1a1FhZFN1d0FBcWs5cG9CZkZxM0ZBU3YzQzY1T3c?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::elonmusksayseverychildinamericagets2spacexsharesworthabout255butonly25billionofthe17billiongifthasbeenclaimedsofar": {
+  "ticker": "SPCX",
+  "date": "2026-11-30",
+  "title": "Elon Musk Says Every Child In America Gets 2 SpaceX Shares Worth About $255, But Only $2.5 Billion of the $17 Billion Gift Has Been Claimed So Far",
+  "source": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT3J1NDRoS0VtcWhNNUgzTml1WEdEcDdBczQzN0dxaHFHUnZsZ3laNjNOUnlPUm1fM1RlTXRVQkVBbXNuUWhGVnZ5S1dUNXRFbkR1bzRHaV9zSGFRME5CaXU3NWdZM1NYc3dPdXMyVXRBazBCUTlodWhmUzhJeGVreFEyXzVFUGZzeWt5R0FRMGZoYjhENGc?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::fiveconcernsthathavespacexstockstuckandtheiranswers": {
+  "ticker": "SPCX",
+  "date": "2026-11-30",
+  "title": "Five Concerns That Have SpaceX Stock Stuck. (And Their Answers.)",
+  "source": "Barron's",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNnF4NE1xZl9zWktTckdGaTBNM1JUR1JJQkNWWkNXbnRjZFBvOXNvQ2k1LWFkUE5zWHJLRmJqcEI1X0dWMm92ZlFxZUlvaTg3a2VxOEpPYU1tOEtUUjN4TE9mb2FPZEVHdlVLeHdCenpXLVI4d3c3ZDJ3emlrTS1fRWpn?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::couldteslaschinaexposurebearoadblocktopossiblespacexmerger": {
+  "ticker": "SPCX",
+  "date": "2026-12-01",
+  "title": "Could Tesla's China exposure be a roadblock to possible SpaceX merger?",
+  "source": "Yahoo Finance Video",
+  "url": "https://finance.yahoo.com/video/could-teslas-china-exposure-be-a-roadblock-to-possible-spacex-merger-181241998.html",
+  "summary": "Kelly Intelligence founder Kevin Kelly and his expert panel weigh in on whether Chinese or European Union (EU) regulators could possibly block a merger between Elon Musk's SpaceX (SPCX) and Tesla (TSLA) over their overseas business dealings and government contracts. Today's Market Hang panel consists of KraneShares CIO Brendan Ahern, ...",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::elonmuskscompaniesareonebigaibetbutisgrokfallingbehind": {
+  "ticker": "SPCX",
+  "date": "2026-11-30",
+  "title": "Elon Musk's companies are one big AI bet, but is Grok falling behind?",
+  "source": "Yahoo Finance Video",
+  "url": "https://finance.yahoo.com/video/elon-musks-companies-are-one-big-ai-bet-but-is-grok-falling-behind-154436902.html",
+  "summary": "In the Loop Host Ejaaz Ahamadeen outlines why all three of Elon Musk's major companies — SpaceX (SPCX), Tesla (TSLA), and X — are one giant bet on AI technology, explaining where the Grok AI model may be starting to fall behind this vision.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::teslaspacexmergercouldhappenbeforetheendoftheyearwsj": {
+  "ticker": "SPCX",
+  "date": "2026-11-30",
+  "title": "Tesla–SpaceX merger could happen before the end of the year: WSJ",
+  "source": "Yahoo Finance Video",
+  "url": "https://finance.yahoo.com/video/teslaspacex-merger-could-happen-before-the-end-of-the-year-wsj-150331518.html",
+  "summary": "\"The 8:30\" hosts Julie Hyman, Pras Subramanian, and Jake Conley outline the latest developments on a potential merger between Elon Musk's SpaceX (SPCX) and Tesla (TSLA).",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::whysomeonwallstreetsaytheaitradehaspermanentlychanged": {
+  "ticker": "SPCX",
+  "date": "2026-11-30",
+  "title": "Why some on Wall Street say the AI trade has 'permanently changed'",
+  "source": "Yahoo Finance Video",
+  "url": "https://finance.yahoo.com/video/why-some-on-wall-street-say-the-ai-trade-has-permanently-changed-153837839.html",
+  "summary": "Turney Duff and his panel of experts weigh in on recent shifts in the AI landscape.Today's panel includes FAS Wealth Partners chief investment strategist Mike Rode, Founder ETFs partner and portfolio manager Michael Monaghan, Tema ETFs head of investment strategy Paisley Nardini, and 22V Research president Dennis DeBusschere.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::everyoneislookingatelonwrong": {
+  "ticker": "SPCX",
+  "date": "2026-11-30",
+  "title": "Everyone is looking at Elon wrong",
+  "source": "Yahoo Finance Video",
+  "url": "https://finance.yahoo.com/video/everyone-looking-elon-wrong-120000040.html",
+  "summary": "Elon Musk's companies just had their best month yet: SpaceX's biggest quarter ever, a Starship caught out of the air and Tesla's FSD v15. Host Ejaaz Ahamadeen argues most people judge them one at a time and miss the bigger picture, from SpaceX as an AI landlord and Grok's comeback ...",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::dowjonesfuturesanthropicelonmuskledspacexteslarallynvidiasjensenhuangsettotestify": {
+  "ticker": "SPCX",
+  "date": "2026-12-01",
+  "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
+  "source": "Investor's Business Daily",
+  "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-spacex-tesla-nvidia-jensen-huang/?src=A00220&yptr=yahoo",
+  "summary": "Dow Jones Futures: Anthropic, Elon Musk-led SpaceX and Tesla rallied Monday. Nvidia's Jensen Huang is set to testify Tuesday.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::spacexvsanthropicwhichisthebetterrecentipotobuy": {
+  "ticker": "SPCX",
+  "date": "2026-12-01",
+  "title": "SpaceX vs. Anthropic: Which Is the Better Recent IPO to Buy?",
+  "source": "Motley Fool",
+  "url": "https://www.fool.com/investing/2026/11/30/spacex-vs-anthropic-which-is-the-better-recent-ipo-to-buy/",
+  "summary": "SpaceX and Anthropic were two of the year's most highly anticipated IPOs.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::bloomenergybejusthadoneofitsbiggestdaysyet": {
+  "ticker": "SPCX",
+  "date": "2026-12-01",
+  "title": "Bloom Energy (BE) Just Had One of Its Biggest Days Yet",
+  "source": "Insider Monkey",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-just-had-one-024844496.html",
+  "summary": "Bloom Energy Corp. (NYSE:BE) is one of the 10 Stocks Delivering Eye-Popping Gains. Bloom Energy grew its share price by 18.03 percent on Monday to end at $192.42 apiece following reports that Space Exploration Technologies Corp. (SpaceX) is planning to tap its fuel cell systems to support the power requirements ...",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::themarketjustgaveupallofitsgainsfromthisyearisamarketcrasharoundthecorner": {
+  "ticker": "SPCX",
+  "date": "2026-12-01",
+  "title": "The Market Just Gave Up All of Its Gains From This Year. Is a Market Crash Around the Corner?",
+  "source": "Motley Fool",
+  "url": "https://www.fool.com/investing/2026/11/30/the-market-just-gave-up-all-of-its-gains-from-this-year-is-a-market-crash-around-the-corner/",
+  "summary": "The market just entered correction territory.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::mrvlstockprepwhattoexpectfrommarvellsq3earnings": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "MRVL Stock Prep: What to Expect From Marvell’s Q3 Earnings",
+  "source": "Barchart.com",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORjdIMGlPNENRQ1k4RFo4cVhJVG5pQ2ZsZGo3Ulp1b1hXQ3N0T1VLUnlNUjB2c2s5cnRNdHN2cUM0bll5ZFBDeV9ISklXR01BUllER2t1VkRkX1VXVnRJcG95VkZiSjRJRlF3MDJUbkhYUUwyd05RYTBXODVWdlR5ckJTbGhWZ1JjN0lEWjRNekhGemZXazVEZXdJNWhzWXVhT3c?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "MRVL::marvelltechnologyand2aistockstoown": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "Marvell Technology And 2 AI Stocks To Own",
+  "source": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbVlzaTJKVWs2SF9uNVFsQWU2ZlBqRlQya01QUGh1VW42cjhvR2xlSm9FN2VscjFpLWsyOWtjMWMyWUJldjlVdkZyaW1Ici11TkE1YzFBRGZMZjRxSlZGbWd6TFZNRkpSdjZHdTNyRlF6dEc2alZ1d0VKUl9TR0syU3NOeHRneDEySnlXWWdyY1RuMVBNaG9DNk5R?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::marvelltechnologyq3previewlumentumdealinfocusexpertsaysreasontobehopeful": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "Marvell Technology Q3 Preview: Lumentum Deal in Focus, Expert Says 'Reason to Be Hopeful'",
+  "source": "Benzinga",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVGU5RklkZEpqYi1hUFo4NUU2N1lMNXpnNkZKVzNqM2V0ZzRuYzVTSE1BUnFtaEFiNkszSEpnSE5OTHBhaHJpZEM0LUJZWTJVX1diYW9vTFBQWHNMMWlFUndfakFHa0xxQW1Ba0phRHJETDZDa1RqdGR1SldrOThYTWhrU0FNSFFZaXZoYjB4SlFucERYV1pZalRtWWttZ0FUMVlzazVwd1BFc3RwZDV0bTVOS1RCNEVCVTFzUDFzUGVSUFRNU3pyUzBhMkl4MVBKTnZBdHBERWJCRVoxVWFKbklR?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::marvelltechnologymrvlstockpricetodayquotesnews": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "Marvell Technology(MRVL) Stock Price Today | Quotes & News",
+  "source": "Moomoo",
+  "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPLURSY19UQ2ljMUxHTWVUanh1dDdQNmR2Tnl6Y3N2ZU9ZSEs3RWYwdlp1QjB1aTdDRWg2NDNtSDBYQjVTLVJiWmpXT0hxdDE2YkR3RXQtZUtqVXE4SUVyZ3dtaXhkeGozcnFYdktZM2lRYUt5NTR2aklSZXhEWDhzTGszajMySWQ2aENxeERfNUVpazFsaDh5cUJpbUdvN0Rxb3piVjRRMUZ4SW1MZWV6c1NNQjlJUkp0MzdGMEFjaF9qbGR2OVFoeDJJSnZkOHlVQk9QdHdxQkNYS1BNOVQ3VnJWUTdOZnhfeUdQdkJvYU1TdXlmTXpPeVJjY09MQ1NvY29Db3BHN2xmYk5meFhZS0NZRks5UWdfZldzdlJ3LWNEektUWFVtVDdJVjZPSzJjcktFbGVSVlpGNV9taUdFc2FWbVdQaEo1UHhFazZPTS1JdXdSc2l4TFJ2b2RkWHFQUS1fTE84NkJiVS1ZMnRnUXpyT0pQNUNQTFJkWXdR?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::morganstanleyslashes12monthmarvellmrvlstockpricetargetbynearly35": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "Morgan Stanley Slashes 12-month Marvell (MRVL) Stock Price Target by Nearly 35%",
+  "source": "Coinpedia",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkVNTDVfb0hnY3lrQ0lWdHlMd1NJbzQzNm0xR2U0SEdDZ0dLejc2UnJDbUlLckxEMElmajgxUVQwd2xrNkZMZ1EwQy1ZUTJ2SjhjNjEyaUpYOHh3RUNzWlhmeTd4SzlKbmh0UnBQY05Na1Z2dmt5cGJEa1hoRm5zVGhkMGtiTTlHcDVhazBHMXNoMXpnQ1U5bTBuTjk0eDlhdGp3S3o1a9IBrAFBVV95cUxPVmc4cktMN21XdWRZT19BdHl6VmVydm9XXy1ETWQ2cEkyd1AwQlJCTDVNb1Q5S0UwMVI2am1sY1ZVbmpSY1l6ek9mNFF3ODFHRGlEM3FIX25PQzQzTUs2YUQycFI1dDJxOXJlS2dwazZ2VTRLdzJBZlJhMzFoaGhfeVNybUhNbzc3Q0xKdXJtbjZYRnhCN0dOMVJ6a3hxcEcwWmlZbkI1M2dqSkhr?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::marvelltechnologyincstock12monthpricetargetcutto28808implies105upside": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "Marvell Technology, Inc. Stock 12‑Month Price Target Cut to $288.08, Implies 105% Upside",
+  "source": "TradingView",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcFN5aDJrM2h3bVdCTTlXYmpLbVVJSTBlUVg2X3ZpZWQzdjduS1FGLS1VQzEyY2tlS1ZoeWdrUTE2ei1kVVF1ajgzZWdSN2lPdjF3a3Q4b1BST0FuM2lWeDZtNXNaa19qUHVqcUJocWdCUTJOR2hiZnkyOFlzWWxkOWdWVVBSZmN5OUNWZXhHeUtpUW5GbklvSWJWLVdjTlZ5VWxiQWh2RXRhQVNJOWJHT1pDeEcyNmZ3Tk53RjIxeTJ1YmhxaG1haS03eGNBaUFqaDlBaTlnMDdjd1RnSFE?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::marvelltechnologystocknearsdeathcrosswillitcrashafterearnings": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "Marvell Technology stock nears death cross: will it crash after earnings?",
+  "source": "TradingView",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOXhtQTVXS0FmbVE0Wk1GMVFNd0NOSEpvQW1yNzh5Qk0xVXpkOU1tV293dnhIeFdWZVNwOU1GaEJUelF1c2dzTmlaZWR2Wk1tcGtMbVFHZjVfcXpNZktfN1VwaHlVNGpiMjlqa2c2VHBRaVFoczVEbEpoTXd4WUlXVG4tbGk0dTcyZXliSEZVOFBYVk5mQVV3cDNVcnVJQzZjRUxUZXVPOF9WTUtyQ3pWbUViVFBCUUd2ZC1QLVpHUjJad3VtS1IyQW10MWtRV0s3MmxQTFdMMEk0eGpFNTdXdg?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::marvellcouldswing175billionafterearnings": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "Marvell Could Swing $17.5 Billion After Earnings",
+  "source": "Benzinga",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeS11cmFSOXBRbjh5TDlIWHpTMjdOLWJJV0VoeVJBbkt4VHVQX0Y4bDRmRGpTVFBFNTlVSkZQc2Q1d0lKWEJTUkpEdmZ0MU9uYUtpb1VOR0N4bW9IcDk4YW15dHN1Y181ZHpTTTJpWDdGbDFmYTRxOFpYeXlOaXc5WTc2MWhjUXdENWJlajFtbWtacmNJLS01ZGp0YU5yZXRqaThCNE5B?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::marvelltechnologyoktaondecktuesdayasaidemandsecuritygrowthfacetest": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "Marvell Technology, Okta On Deck Tuesday As AI Demand, Security Growth Face Test",
+  "source": "Benzinga",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON2NjODdtMjV3WVRuaDNVNl9VeFI0dXdRZy12YVhZd09VMzJpakpmZFhGSHVuQTltZ0ZuYWZLdmE5TWVsMTA0cXpISk83bTVOUEVVbnhYN3VQRTZzS0VKb2d3dXhHZV91TnhyR0trYlhvSUlKcS1SWEdIaUdYNm85WVBESmtfLTJ0WnBlcGIzQjBDZnlQaktPSEY4ZEl3dWhpYXhteUhVX2RGUU1HOTVUaktuNGl3Qm5ZNFVPQ05PVTA?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::marvellsnextresultsputaiinfrastructureexpectationsunderthemicroscopemrvl": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "Marvell’s Next Results Put AI Infrastructure Expectations Under the Microscope (MRVL)",
+  "source": "AlphaStreet",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWXhoSUZXNXN5OGNvUmlieS1SNHp0WUNIOHZlWnV5VHZaNEpCUjB1Mm4tM0s1SkRyQU1TQng0NWRTMXBsdWJ2RzJqaGhuTXJfM3VpM3BfcEFWX09TUHVDTF9jS3c5d1RXR3hFdjNvZlRKWFI4dlNKbDRRdVczX0E2VXJaTGN5U0RLQjU4aVc2T1dNWFZ0RU05RzVsTm0xMllpTWFDTEZTVjRnM3RNRFVFOUhOSy1WcVnSAbcBQVVfeXFMTll4aElGVzVzeThjb1JpYnktUjR6dFlDSDh2ZVp1eVR2WjRKQlIwdTJuLTNLNUpEckFNU0J4NDVkUzFwbHVidkcyamhobk1yXzN1aTNwX3BBVl9PU1B1Q0xfY0t3OXdUV0d4RXYzb2ZUSlhSOHZTSmw0UXVXM19BNlVyWkxjeVNES0I1OGlXNk9XTVhWdEVNOUc1bE5tMTJZaU1hQ0xGU1Y0ZzN0TURVRTlITkstVnFZ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::mrvlapr2027240000putmrvl270416p00240000stockpricenewsquoteandhistory": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "MRVL Apr 2027 240.000 put (MRVL270416P00240000) stock price, news, quote and history",
+  "source": "Yahoo Finance UK",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PZ19vYjRuaFEwVWJmSHNpZXMwZnM0N1lWaTVpRHZiVXpxUGhBRU1acGxKSU14MWdpeFJ3Zy1nUGdYMzZUbFdocFdwM0Jyb29KTnladlIwVV9qV2tkbEtEMk9iSGJ6dw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "MRVL::marvelltechnologyearningspreviewlumentumbidputsoptionsmarketonalertforabigswing": {
+  "ticker": "MRVL",
+  "date": "2026-11-30",
+  "title": "Marvell Technology Earnings Preview: Lumentum Bid Puts Options Market on Alert for a Big Swing",
+  "source": "Benzinga",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdndpQ3M1d3EyMWp2NGFEN2Z1clREcS1jWDJyR19uWjFsZUxvd2NYYjl3R0pRNXBJV0RyZklPSjFZRXdGU2hnRl9WdHh4T01TX3ZHTllpUG5fNkNmZXY0OF92YkdhTEpIcXNsbVpNZXJwdk9oRklRTzVFRHM5cEpvbTN5b3FrZnBwZnZEZVhvb0QwOXVjTUw0ZWtVdk01dXJ3LWQ1UnVrSmhncVNCRjhYNC1ibHB3NExJclVGdHJFTFQ5RlJoQi01MmdlUmt2UDlxdWhUdWxjT3NOYXpmTUFvRnZneVk?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::whattoexpectfrommarvelltechnologysq3earnings": {
+  "ticker": "MRVL",
+  "date": "2026-11-30",
+  "title": "What to expect from Marvell Technology’s Q3 earnings",
+  "source": "TradingView",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWDBwRFZoVFQtNDBJOWtuTTZ4ZEU0ODRmUnBSSUNuQVpNdGhnRFV0YTVvX1ZzQnU4c3hsb3BiVGEzQnJRcHlwN3d6QXhuQTdJc2ZKQnI2OS1qbF9ENEphWDh6U3BmOGNITHM2U1F1ZkZSNURSRXFHeUF1OHdaUGRmUERTeEp6eDc5bkhfdU5xUy1CeWRqZkducUtISTBKZWNBdUVvMFc3b2xRV0xWbGY5SVhRSQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "MRVL::marvelltechnologyincexpectedtopostearningsof109ashareearningspreview": {
+  "ticker": "MRVL",
+  "date": "2026-11-30",
+  "title": "Marvell Technology, Inc. expected to post earnings of $1.09 a share - Earnings Preview",
+  "source": "TradingView",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcHI4cEJUQU5HWXdsMlF4R1VFMUlWbjB5ZmF4eHdYaTRET1dFU0dQMzhtcVZKSkphNDB2NkZWV0MyZHhQb0ZXSEJmRE5Zb1hRY0ViYkJnZ2FxQ04xUU1Lc1pMTWVpNEN6VGRGejdFWlJwZHoyYk5MNWNweEpfZnFoY1hBMHh6SDd4WEZDN09Zdl9UekxFOVhUQUlTSTR3UVdrWVQ2TFpSdXpTWkxyTlBIclJFLUh5LVNiMXhsVnBTRmYwcmR2azBqU0NVV24zM2Z5dFdtSkNiUXZlMlpoUEtDVE5ORjRJQQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::marvelltechnologyincstock12monthpricetargetcutto29216implies108upside": {
+  "ticker": "MRVL",
+  "date": "2026-11-30",
+  "title": "Marvell Technology, Inc. Stock 12‑Month Price Target Cut to $292.16, Implies 108% Upside",
+  "source": "TradingView",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOejFoWUhjamlVcXprMERfTm9KaGVwVUd0NGE2OW81Mk50cmsydGtuNk5QeUxveldtcm9GcUtJS0tfTWZGX0lTSEhmVVJpcGFSQm5aaHNjN3l0ekwyUTUxMnNGcXFOUW1hZTZuVDV0OEZ3bGNWeDJVY1psTmtkZnNWVlFlSExkaEZkWmJwMTkzbENFV0FYQUNQdFg2LUhEbktoUmFKalRSbG9rc25yRUZzVDNiQzYwWTFMMEowQlNvR0pacldUWll4X1ZxR3VXTHVJdGp5WFowemVLNmtYNnc?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::mrvldec202695000callmrvl261204c00095000stockpricenewsquotehistory": {
+  "ticker": "MRVL",
+  "date": "2026-11-30",
+  "title": "MRVL Dec 2026 95.000 call (MRVL261204C00095000) Stock Price, News, Quote & History",
+  "source": "Yahoo! Finance Canada",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KUFZCUkJTRFhDbm1wcVYtcHE1bFpCYmJFWDRtNjUtRE4yYm9pTndMWWtkVk15cUdMSUxDZ1FWb2dsSWFxN2lieEk4RWs0VFczU3E2bmN2RGJfX2htUTJXSVFYVTg3Zw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "MRVL::mrvldec2026290000putmrvl261204p00290000stockpricenewsquotehistory": {
+  "ticker": "MRVL",
+  "date": "2026-11-30",
+  "title": "MRVL Dec 2026 290.000 put (MRVL261204P00290000) Stock Price, News, Quote & History",
+  "source": "Yahoo! Finance Canada",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqSVI1aENDc2hPS2VVRUQ1dFVjYW5uNzltUG9YNWRtTzBjNHdPWkZBTmZwUGE1VVhDaXlnTGZ0YTBfU2VuVm4tWlN5NHNKd2p5TXVnUDBJMFZSa0xEc05IMnN6VlhCZw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "MRVL::marvelltechnologyinc12monatskurszielauf29216gesenktaufwrtspotenzialvon108": {
+  "ticker": "MRVL",
+  "date": "2026-11-30",
+  "title": "Marvell Technology, Inc.: 12-Monats-Kursziel auf $292,16 gesenkt, Aufwärtspotenzial von 108%",
+  "source": "TradingView",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MVXBXWG5pXzV3djhsWDM1bVljU2FlamJkOGpLR1Y4UGFFQmREaG5xR0lkMm5TQjF0eTRzYXVPUG1OYVJ1bm9MVGpHQlRXcTYxbUJPdXU0X0FZQ0ZGeVp1MXY3aTNJQm5Ibk1xLXp3?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::mrvljan2027105000putmrvl270108p00105000stockpricenewsquoteandhistory": {
+  "ticker": "MRVL",
+  "date": "2026-11-30",
+  "title": "MRVL Jan 2027 105.000 put (MRVL270108P00105000) stock price, news, quote and history",
+  "source": "Yahoo Finance UK",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0NG1CZWJaRk5pWnhiNDJQU3hnOWFHSnJqNTZKMFhJTWRBTHZ0a2k2Uk84MGJqN3g4cHJTSktjTW4zMFlXLUJnRzVuYXVMSDhkb0RZUW90bHlSVmp4eFEybUtMY1A5Zw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "MRVL::mrvldec2026100000callmrvl261231c00100000stockpricenewsquoteandhistory": {
+  "ticker": "MRVL",
+  "date": "2026-11-30",
+  "title": "MRVL Dec 2026 100.000 call (MRVL261231C00100000) stock price, news, quote and history",
+  "source": "Yahoo Finance UK",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxeVhzTXNnSUNCYzhfNHVucEVFbmRVZnkwdzVxTVlEQ215YllHNWIxWnp0N05NY291UmFVQVBkbWI0dmc2ZHU2VkVnUThKeVJpQndoT2kyWk5iRlpJMEtkY3oyb212QQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "MRVL::mrvljan2027180000putmrvl270108p00180000stockpricenewsquoteandhistory": {
+  "ticker": "MRVL",
+  "date": "2026-11-30",
+  "title": "MRVL Jan 2027 180.000 put (MRVL270108P00180000) stock price, news, quote and history",
+  "source": "Yahoo Finance UK",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6WXJFanVQNV8xTlZyYnNHV1NOelcxVjNPS09vTTdFeE9qSW9OMFhxUEU5eWFYZ2RsbERULVh4dElRaXNoV0J2WGNVenotX184d0pfUUphNTZIbnN4RW5TME43SDFyUQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "MRVL::mrvldec2026165000callmrvl261224c00165000stockpricenewsquoteandhistory": {
+  "ticker": "MRVL",
+  "date": "2026-11-30",
+  "title": "MRVL Dec 2026 165.000 call (MRVL261224C00165000) stock price, news, quote and history",
+  "source": "Yahoo Finance UK",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CVTZNZ0g3Q3d1d2NmUFN2dDdVVEVZOVo3Ry1Jb05wTXZIQV8zNlYyYnpCOXA3c1U5SDlVU2VIcHJMakgtRHMwRDhoQXBsbVAyWUxHRjhvelNDaFRaUE12ZHhUamR4Zw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "MRVL::mrvldec2026133000putmrvl261204p00133000stockpricenewsquoteandhistory": {
+  "ticker": "MRVL",
+  "date": "2026-11-30",
+  "title": "MRVL Dec 2026 133.000 put (MRVL261204P00133000) stock price, news, quote and history",
+  "source": "Yahoo Finance UK",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5USGliOFhLaVVVQkl0cmNwWkJRbnhkaVN5QlMwVlF2UE5vdWtrUHhvZEtKZVdpMjVnSF9vdDRGSEh6dkMwaTlDb1RBVk5iczVodnFkMFo4LXRKX3hGRXhQYWhXUFJ6dw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "MRVL::mrvldec2026135000callmrvl261231c00135000stockpricenewsquoteandhistory": {
+  "ticker": "MRVL",
+  "date": "2026-11-30",
+  "title": "MRVL Dec 2026 135.000 call (MRVL261231C00135000) stock price, news, quote and history",
+  "source": "Yahoo Finance UK",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tRlgydl9nUHIwT2NObVBDbnlDN01jQkx2VkdjeFg3YUNNcXhBN0tYLWJWaDEtRl80MUw3MTR2VXdQVGE2SUFZbERERG9UM3BLay16UnRsTkV5Vy1xa0hsSklmaHcwUQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "MRVL::mrvldec2026160000callmrvl261204c00160000stockpricenewsquoteandhistory": {
+  "ticker": "MRVL",
+  "date": "2026-11-30",
+  "title": "MRVL Dec 2026 160.000 call (MRVL261204C00160000) stock price, news, quote and history",
+  "source": "Yahoo Finance UK",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05bXdtTjRJaUw0dnhhbmpuMVhCb0x1dTRjZVFEYWZ5OUlydkVrZGNsUl9TRmZJekI0OTdHTTljLXh4b1BrZGtoN1NYVGl3WmU0VXZxQ2szRDhZbzNTNlVaNkFaOHd2QQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "MRVL::isjensenhuangsweekinwashingtonaclearingevent": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "Is Jensen Huang's week in Washington a clearing event?",
+  "source": "Yahoo Finance Video",
+  "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html",
+  "summary": "Market Hang previews Jensen Huang's testimony before Congress and debates whether a 6-12 month overhang on Nvidia opens the door for AMD, Amazon's chips, and Huawei.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::reviewpreviewgoodbyenovember": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "Review & Preview: Goodbye, November",
+  "source": "Barrons.com",
+  "url": "https://www.barrons.com/articles/stocks-today-indexes-rise-end-november-fe3a4117?siteid=yhoof2&yptr=yahoo",
+  "summary": "A volatile month ended on a high note.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::5mustseeaistockearningscharts": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "5 Must-See AI Stock Earnings Charts",
+  "source": "Zacks",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/5-must-see-ai-stock-222000900.html",
+  "summary": "Earnings season isn't over yet. It's a big week for the AI Revolution stocks.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::marvellvscredotechnologyiseitheraistockabuyasearningsapproach": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "Marvell vs. Credo Technology: Is Either AI Stock a Buy as Earnings Approach?",
+  "source": "Zacks",
+  "url": "https://finance.yahoo.com/technology/ai/articles/marvell-vs-credo-technology-either-214600417.html",
+  "summary": "Marvell and Credo stock are trading more than 50% below their 52-week highs. Could Tuesday's earnings make either AI stock worth buying on the dip?",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::thenasdaqhadaterriblenovemberhowthistechstockbuckedthetrend": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "The Nasdaq Had a Terrible November. How This Tech Stock Bucked the Trend.",
+  "source": "Barrons.com",
+  "url": "https://www.barrons.com/articles/applovin-stock-price-market-74b60ce6?siteid=yhoof2&yptr=yahoo",
+  "summary": "AppLovin is the best S&P 500 stock in November, having surged nearly 83% across the month.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::3growthstockstoowninnovember2026": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "3 Growth Stocks To Own In November 2026",
+  "source": "Simply Wall St.",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/3-growth-stocks-own-november-211019017.html",
+  "summary": "AI related stocks have driven a powerful rally that helped Wall Street recover from its toughest November since 2008, putting fast growing, financially solid companies firmly back on investors’ radars. When optimism returns this quickly, high quality growth stories can get re rated before most people react. This article highlights ...",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::keyearningsreportstowatchaichipsenterprisesoftwareandconsumerhealth": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "Key earnings reports to watch: AI chips, enterprise software and consumer health",
+  "source": "Investing.com",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-ai-203739446.html",
+  "summary": "Investing.com -- The calendar is light on mega-caps but heavy on read-throughs. We get AI infrastructure on Tuesday, enterprise software on Wednesday and a consumer-health check on Thursday. Consensus figures are from the calendar as of Mon, Nov 30, 2026, 3:02 PM EST.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::teslaandspacexstocksriseonmergerchatterbecarefulwhatyouwishfor": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "Tesla and SpaceX Stocks Rise on Merger Chatter. Be Careful What You Wish For.",
+  "source": "Barrons.com",
+  "url": "https://www.barrons.com/articles/tesla-stock-price-spacex-merger-049ea4ff?siteid=yhoof2&yptr=yahoo",
+  "summary": "Elon Musk would be the big winner from an all-stock merger, but the math may not work for investors.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::appliedmaterialsisup32thisyearcanamatstockgetbackto400": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "Applied Materials Is Up 32% This Year. Can AMAT Stock Get Back to $400?",
+  "source": "24/7 Wall St.",
+  "url": "https://247wallst.com/investing/2026/11/30/applied-materials-is-up-32-this-year-can-amat-stock-get-back-to-400/",
+  "summary": "Record earnings and a surging memory business could not stop Applied Materials from sliding in November. Now the chip-equipment giant is clawing back, but a checklist of bullish conditions and a few stubborn risks stand between it and its old high.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::owncoherentstockbraceformarvellsreportday": {
+  "ticker": "MRVL",
+  "date": "2026-12-01",
+  "title": "Own Coherent Stock? Brace For Marvell's Report Day",
+  "source": "Trefis",
+  "url": "https://www.trefis.com/stock/cohr/articles/629630/own-coherent-stock-brace-for-marvell-s-report-day/2026-11-30",
+  "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::whymicronstockisgainingtoday": {
+  "ticker": "MU",
+  "date": "2026-12-01",
+  "title": "Why Micron Stock Is Gaining Today",
+  "source": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGNrWHVOXzhVRVlJOGxDVWNQbGFuNEVGbEFBajBYV3BEZ3Ftb25MOFM5Y25Rc0Zpd1dlVFlBRTRuZHh5b3h2TFBBanNJVXBtbG9tbFlIYTdTbzRxU1pxZlZac21WZ01BbzlXRTdjdzVKRnRYMng3bUMybkxZVEM2X0lfRkp4eFFsRjhBbll2bUVyYl9hX3Z0ZGxTOA?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::howmuchmorecouldyouloseinmicronstock": {
+  "ticker": "MU",
+  "date": "2026-12-01",
+  "title": "How Much More Could You Lose In Micron Stock?",
+  "source": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSTZ2Q0RidlFKUHNYakxaQVVoTl8yNzhhUHkwTTVNTFkzLTY1YkZfV0pZM2ZVMzBCeDg0VFdEdDNRR2NGaDdEZ3VzQXE0Rk4wejZubzZmRWY0S0l3WkRia0QwcGF1Y1lwOXV3b1NzYTR3ZXpROEFaaVBYdm40bWUwZjEyRUt4ck5icjNhRWNVOW5XMGxpX29J?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::whymicronstockmovedonmonday": {
+  "ticker": "MU",
+  "date": "2026-12-01",
+  "title": "Why Micron Stock Moved on Monday",
+  "source": "Yahoo Finance",
+  "url": "https://www.fool.com/investing/2026/11/30/why-micron-stock-moved-on-monday/",
+  "summary": "Citi sees no slowdown in NAND demand -- which is good news for Micron.",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::appliedmaterialsvsmicrontechnologywhichstockisabetterbuyfor2027": {
+  "ticker": "MU",
+  "date": "2026-12-01",
+  "title": "Applied Materials vs. Micron Technology: Which Stock Is a Better Buy for 2027?",
+  "source": "The Motley Fool",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRVRRWDdwR1NYSGp4UERZZlVlVWNQc2ZxTE4xRGFWVUpBY3RCb3pKRTFTbmJwVlduSzF1aVdycldBd3k0VWlYLXJXRU5DNzdqTnB5bW1YTXVGaW5SbXVkOGFtX1NDeXhWaDlWU0U2a0Y2MHFvV3hNbENST3U4LVVDc01xRHItX3lmTkdtdmx3NGdXX1VMbkpuV3RiNGI4dXcyTXpSc3hNTXNsSkFPaGwtbEt6TEwwZDJpV2J4VkZLQXhIYWQyalVJ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::microntechnologymuisofficiallythe10stockamonghedgefunds": {
+  "ticker": "MU",
+  "date": "2026-12-01",
+  "title": "Micron Technology (MU) is Officially the #10 Stock Among Hedge Funds",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-officially-10-224340092.html",
+  "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Micron Technology, Inc. (MU) ranks #10. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting ...",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::micronsstocktookabeatinginnovemberhereshowdecembercouldchangeitsfortunes": {
+  "ticker": "MU",
+  "date": "2026-12-01",
+  "title": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
+  "source": "MarketWatch",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMC02emdwMVpjb3psbWpxa3BnNVg1WW5xLXZSZE54Ml8xRHVjdm80U1hTMEI4cExVTjE0LWtwek5oSGFMTHczdHAtbzhyS2xaU1BfTk55OFRKdHlDMjZTZU9mWUNyQ0pTOGUyRHlnYWlUWGhDR1hrMHZpMElvYVFqeERTbGc0ZWRKbHZuNC1GMC11YVBMeVZ0TjdqejFwa0JEU0hVaHBuLTFBYkNfaUR4VjVhT2hCQWtXdllneHhzakJtbjkza1Ew?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::thisisbadnewsformicrontechnologysstock": {
+  "ticker": "MU",
+  "date": "2026-12-01",
+  "title": "This Is Bad News for Micron Technology's Stock",
+  "source": "The Motley Fool",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdS1UUC1aQ1hNeV9MMHNiMmhXMUFOTDVSaGtOaTBOa2Y2UlkxbE1wcWplX21hc01DWXd4VmxLQzdWVWZaOHowRTJvVzdGOGVtVHF0aldKeHBxNFc5N1d5R0pNd3ZScHo3VUFDTWlvZ1FVUTliY0F1VzBGNEFoN1h2MmRadjRlYTA5Q3pnejE0YTE0Vk0?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::micronstockisreboundingbutarivaliscomingfortheusmemorymarket": {
+  "ticker": "MU",
+  "date": "2026-11-30",
+  "title": "Micron Stock Is Rebounding but a Rival Is Coming for the U.S. Memory Market",
+  "source": "Barron's",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NU0tIMEVIcm55UFBBQ3NGSFh5OFNCQlNlYTRXOVBxYXJObUJRaFRDbXZaUWdubEk0VHRmazlRRVFnZktQUFAxcHo5R0hiX1p5VEZ3b2xZS3A4dmJjZnFhUjcxallHcW9sN0pYRFp4TjVFTm1sY0E?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::ismicronstockcheaporarecordmargintrap": {
+  "ticker": "MU",
+  "date": "2026-11-30",
+  "title": "Is Micron Stock Cheap Or A Record-Margin Trap?",
+  "source": "Trefis",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEdpVEY5bkY5eHd6VmdhUmY2UjRraU44S21SR2tTLTRXZjhqdGl3VjBnOU9HNXp3WHFLbndPbXZBSkluQ1V2QlBPMEZXRGFhTDVXRXg3eHJLUmdGbUZUUG5LMnpFTVY4alAzeVZaYVlMY054Yi13OW42Tm1OT0lxYmVCdlo5cTBISzlualY1TjNob21LVEdsNGJ5akxoOURrNUU1UkJiRQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::micronstockrises4aschipmakersreboundaheadofkeydecemberearnings": {
+  "ticker": "MU",
+  "date": "2026-11-30",
+  "title": "Micron Stock Rises 4% as Chipmakers Rebound Ahead of Key December Earnings",
+  "source": "Benzinga",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONmRVM05UekM0Z3VoS2hRSm1BQWJ1WmlNM0hpV21hczFKNkt3WlAyams5MlJ0ZTkzNkk4bUtKWjlPaWFJbDZiU2d6RnJQQ08tczV2UUhhUDV4VDMzR0VJUTJ2bmJCQ2dzb08xcDk2azViWS1TQ2N4QllSemQ5a0hHa1ZPa0FEbktBVHZaM0NIbnFFMl9KdUVOWFlIUTZSUE1EcXAxMkZJR2ZwbngweUJkRHJLMjZoQy1FRHZKYTZ1c3FjcENY?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::microntechnologyincmutc34saseasonalreturnschartyahoofinance": {
+  "ticker": "MU",
+  "date": "2026-11-30",
+  "title": "Micron Technology, Inc. (MUTC34.SA) Seasonal Returns Chart - Yahoo Finance",
+  "source": "Yahoo! Finance Canada",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qd3NmMkV5SHJjcVQyYTJrRllrUjVweEpTeHRVS1pickpmMF9DNWVndGJyWXNPNm91cnBuMXNmMDNtM2FNZ25qWVNOaTNlNUEyUFRYekIycS1QSmsxSnhQNno0NUVydE54?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::microntechnologymuispartofnewlongtermdramsupplytalks": {
+  "ticker": "MU",
+  "date": "2026-11-30",
+  "title": "Micron Technology (MU) Is Part Of New Long Term DRAM Supply Talks",
+  "source": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM1pMZkIxRXl6Q3VNVmcxSDNiMzVNb3RiZW9hZUdVcEVGMGpBR3hSSlFyUjFaR2liRHBjWU5VMmhMeDNIQU5wWTJPWHNRYjFHdWc0Z2MyT3NfSjJhSVh4UXY3Sjlxak5EVm12VlA0aVJBNHNDSTl2R0tUc19Oa3BFYkFoR2FfVmh4eUJ5c3c1M3RSQ3hrTFE?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::micronstockhasfallenabout47sincejuneheresmypricetargetfortheendof2030": {
+  "ticker": "MU",
+  "date": "2026-11-29",
+  "title": "Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030.",
+  "source": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN0x2VkQ0d05NZDUybEdaQ0tGc0hYSGdURVZnYnRwZnZIMG85SXhIcC1rNC01dENZMG45bWRZLWtBdlFHc1ZfeDhrYWZQZE9YbHkxcm5XZDVEX2dtQnNkeTRqVGRwcF9JOE54cVlIMHVwYXNwX05fYURPTlRpT0pMek93aWpFWEM1dFF3OTdZdXFqaG5pZnIxMQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::billionaireledhedgefundskeptgobblingupmicronstockinq3": {
+  "ticker": "MU",
+  "date": "2026-11-29",
+  "title": "Billionaire-Led Hedge Funds Kept Gobbling Up Micron Stock in Q3",
+  "source": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaEZ6LWNxYU4tRUdUM2tPLVdvVkFsb3lrcHM0dWdKNV9fbVdOYnlsNGYta0hXa3gwelhwaF9DcVB1clNtME9tM0tJT09IVTRzNzUyOEtTU3lkZ3pYMkZjZldNeGN0YjFLOHZsUEJ4ai01NjVobmphU2wxaHZxZDZQYTgtTlN3clVZdVFwQmRlUG1YRUpOTWx1Y21XSUtpdw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::micronstockatriskasgfflags2027drampricecutsandadeathcrossnears": {
+  "ticker": "MU",
+  "date": "2026-11-29",
+  "title": "Micron Stock at Risk as GF Flags 2027 DRAM Price Cuts and a Death Cross Nears",
+  "source": "Benzinga",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ3ZNQTh4bFpwcnNrVndzSHNyRWhMOUdJVmhpR3RDMzR2SThNZjBsbXMxYWhON05zaXZkR2hvYVZaaGlZWlRsd2xWUnNEX015ZWNWV1YydjExdGpLU1IwRXpJUUVJZzlEWFpkYmVoVUxObDl1c3NBNG1PU0E1UHVQTl9La0RoQ0JpS1BhMG03Y2pSeGIzME5qWjcwamNybmJSWEx5dUh0am0wZENvclEyUjNaS1B6ejdRNEx5TmdyNlJ3dTFaNGpJalQ2ZzFCQU0?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::howchinesecloudordercutsatmicronstockhaschangeditsinvestmentstory": {
+  "ticker": "MU",
+  "date": "2026-11-27",
+  "title": "How Chinese Cloud Order Cuts At Micron Stock Has Changed Its Investment Story",
+  "source": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVXA5S05BYnRIcElJTjY0b1hNaUFVWTFydmZRamxzN0JDUXlqcjNad2pDTDhmNGJtWW1ESFEzbWM4dTRlLW8tRTZCdHZUejJaMzNxUjRlSEJCc3JLa0l3SWppUk01MkRJaHB3V1JSUmFxVC00MU9FZVUteEtUckVvTEtfUmplM1lfUTVhd3hNNXQ0cEljSm9HOVdBTEc?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::micronstockisjumpingbuttheresbadnewsonmemorypricesbarrons": {
+  "ticker": "MU",
+  "date": "2026-11-27",
+  "title": "Micron Stock Is Jumping but There’s Bad News on Memory Prices - Barron's",
+  "source": "Howl.Link",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9WcUxPVndwTHpSeVJrVzRJR0lSbDEyYUR1elllV1pWcUc4ZHRiQTR5Z1oyUER1MzVmdUpR?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "MU::memorychipstocksmicronskhynixandsandiskextendgainsaheadofnvidiashuanghearings": {
+  "ticker": "MU",
+  "date": "2026-11-30",
+  "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html",
+  "summary": "Chip stocks rallied as Nvidia shares climbed into green territory on Monday.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::gavinbakersaysfastmemoryexpansionwouldbeterriblemicronscapexisexpectedtorise78": {
+  "ticker": "MU",
+  "date": "2026-12-01",
+  "title": "Gavin Baker Says Fast Memory Expansion Would Be “Terrible.” Micron’s Capex Is Expected to Rise 78%",
+  "source": "TIKR",
+  "url": "https://www.tikr.com/blog/gavin-baker-says-fast-memory-expansion-would-be-terrible-microns-capex-is-expected-to-rise-78?ref=yahoofinance&tlnk=yf-261130-4xpx5jmr",
+  "summary": "Key TakeawaysAtreides Management’s Gavin Baker said a quick 300% to 400% capacity expansion at chipmakers like Micron and TSMC would be bad news, since shortages keep AI from overbuilding. Analysts expect Micron’s capital spending to rise 78% to $54.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::stockpicksthatbillionaireslove": {
+  "ticker": "MU",
+  "date": "2026-12-01",
+  "title": "Stock Picks That Billionaires Love",
+  "source": "Kiplinger",
+  "url": "https://www.kiplinger.com/investing/stocks/stocks-to-buy/604302/stock-picks-that-billionaires-love",
+  "summary": "Billionaire investors are scooping up tech stocks, whether they're on sale or riding the AI wave.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::broadcomreplacesnvidiaasmorganstanleystopchippicksees617upside": {
+  "ticker": "MU",
+  "date": "2026-12-01",
+  "title": "Broadcom Replaces Nvidia as Morgan Stanley’s Top Chip Pick, Sees 61.7% Upside",
+  "source": "TipRanks",
+  "url": "https://finance.yahoo.com/technology/articles/broadcom-replaces-nvidia-morgan-stanley-213200980.html",
+  "summary": "Morgan Stanley has named Broadcom (AVGO) its new Top Pick in the chip sector, replacing Nvidia (NVDA). Analyst Joseph Moore set a $505 price target on Broadcom, which implies 61.7% upside from the November 27 closing price. In a note to clients on Monday, Moore said Broadcom has less risk ...",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::5bestdatastoragestockstobuyfor2027": {
+  "ticker": "MU",
+  "date": "2026-12-01",
+  "title": "5 Best Data Storage Stocks To Buy for 2027",
+  "source": "Insider Monkey",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-data-storage-stocks-211421582.html",
+  "summary": "Data is piling up faster than ever. AI models are trained on enormous data sets. And every chatbot answer, AI agent task, and generated video creates more data that has to be stored somewhere. That has turned storage into one of the market’s hottest trades. Memory makers sold out their ...",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::5beststockstobuyfor2027accordingtojimsimonsrenaissance": {
+  "ticker": "MU",
+  "date": "2026-12-01",
+  "title": "5 Best Stocks to Buy for 2027 According to Jim Simons’ Renaissance",
+  "source": "Insider Monkey",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-stocks-buy-2027-210715642.html",
+  "summary": "Jim Simons proved that a computer could beat Wall Street. A mathematician and former codebreaker, he founded Renaissance Technologies in 1982 and replaced human judgment with models that sift huge data sets for small, repeatable patterns in prices. He staffed the firm with mathematicians, physicists, and computer scientists rather than ...",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::twopairstradestowatchmemoryvsaiandtwobanksatthesamepe": {
+  "ticker": "MU",
+  "date": "2026-12-01",
+  "title": "Two pairs trades to watch: memory vs. AI and two banks at the same P/E",
+  "source": "Investing.com",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/two-pairs-trades-watch-memory-205625233.html",
+  "summary": "Investing.com -- Both screens covered US-listed companies above $50B market cap, looking for same-industry names whose returns have split apart while their valuations haven’t. These are watchlist ideas, not recommendations. Screener values are snapshots as of Nov 30, 2026 and may lag live prices.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::wallstreetisbouncingbackfromitsworstnovembersince2008butaibubbleandfedfearsarentgoinganywhere": {
+  "ticker": "MU",
+  "date": "2026-12-01",
+  "title": "Wall Street is bouncing back from its worst November since 2008, but AI bubble and Fed fears aren't going anywhere",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/article/wall-street-is-bouncing-back-from-its-worst-november-since-2008-but-ai-bubble-and-fed-fears-arent-going-anywhere-194220630.html",
+  "summary": "November has been a brutal month for investors. Don't lose sight of that in December.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::howthenvidiascandalheightensscrutinyofchineseaccesstoamericanchiptechnology": {
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "title": "How the Nvidia scandal heightens scrutiny of Chinese access to American chip technology",
+  "source": "PBS",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc3dOQkxqQU9iYWNwb2pwY1FBY2ZEVF9kT2lBOXBoejliLU9JWVBFaWxqaExrd2hRTUl0WnktaGROSTQ5Zm92SlNpaEhGMlM1U2tONVU3Z3ViM2NvLTFPbFphZTljM3B5Ni1ta0VCMU5iQ0g3b0hPeUxEY0RKMU82TGxPY3ZfSUJkWjc2SGhmZ2I5VWRwNmsyeW9ScTk0UU9vQjhLU21HUlZMWVB2a05MSFhxZzZNUDZVdE0wSm9HONIBxAFBVV95cUxOM1R4dmhuVkRPdm5ZNk42TWx6aUR6UUdZUllOTG9GYVdseFVja1FoQ2JEWWRMNlFzX1FqWUNjalRJc2tPUGh5WnI3THJjbV9aNlRJQ1NBQnNWeWY3Uk5iUTBnVU0zZmgtSVNYT2lvWDUyelpwTmc1MkJWZ1RZT0hGQ0ozNnlTZmNaVEZPMWlFUHRxa3YyZV95OUZVTVJ1TkpTYVIwb3VQbk1xbW5RbEp1N3Vna0NRWWx1Mm41NFFuaW9SSHVW?oc=5",
+  "summary": "The scandal surrounding Nvidia CEO Jensen Huang The chips made by the Santa Clara, California-based company are prized for their ability to carry out thousands of complex calculations at the same time ... [summary from The Mercury News]",
+  "via": "google",
+  "borrowed": true,
+  "tag": "CORROBORATED"
+ },
+ "NVDA::trumpfamilystiestonvidiadrawquestionsandcriticism": {
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism",
+  "source": "The New York Times",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWWNzd29NMGh0dXY2TDN1SGpad1NpdlgxYWJ6NVRWWHhUOEtHZTBRWTM1NGZMdDJTOGNHbG04LUlTdi1ORjJuYXcyRW0tR0lxM285dVlzUmlsYTJLN2huZm1BU28wRVE5SWdabDZuR0syMEVlZEw5bVFGTkJPRThfcFJXNzdUUW9pN3hxZ1hORzRUWjRVTEtXYQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::nvidiagetsanothertrumpboostitsnotenoughtoovercomethecongressionaloverhang": {
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "title": "Nvidia Gets Another Trump Boost. It’s Not Enough to Overcome the Congressional Overhang.",
+  "source": "Barron's",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pdVAySm9hblJGNzR4dUZYMnJtMnZzbnI4YkhmVmxyaVVLVVZuZ0pkaV9qY01sX09tbmNqTUp4VzVVWnhtNEZXVHFhamJQMjBveUNhWWxNX290dVROODNjc0lNTENFd0h0NldWTjNlX3FRU1E4WVdzQTV5alA?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::wantednvidiacomplianceofficerwillingtostanduptotheboss": {
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "title": "Wanted: Nvidia compliance officer willing to stand up to the boss",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZXZMVThOUTBuendHSFM0TFluR29YdU5Zb18tZThvakVhZjlrX1AwMTF1Qmtoc09EbXFqSHNsOENNLU1SV0w1TzVGY0cyRzVJRzJha0gxOFhzVmM0NFRnaVV0bHIyRC1ERW5DR1NNSjFfRExwcWtYT1VQVzVqMEw2U0V0WExJdEtkS3V5bEZSVmxxRWdlMkhVOFlndWhlSFlPUi1Bcg?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::nvidiaputsnewcompliancechiefunderceohuangraisinggovernanceconcerns": {
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::nvidiasaysmorethan200000gpustobedeployedataisitesinisraelby2030": {
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "title": "Nvidia says more than 200,000 GPUs to be deployed at AI sites in Israel by 2030",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOW9TT1l0VFZlTlRZb3JObWJrSXR4QlVLcDJleVBTMXJtSGJqekFVazlNSkdMR3ZpMjdaMWs2eWFwczF1TDBTb2dRM0xGV3gzbnpuYk0yV3o3REplVVVyWTZ0Zk9zV1BfdEZNWGZ5MWx5Yll1SXlCNExiU285ZTA1MW1BQ1VkY0txWV9UbXIwWVlLWnBVT0FuSWV3ZmY1OVVDTlVYa1hNV2UzenNQcHdFT01fSFVFVHpmbDNMalpMbjM?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::nvidiastrengthensaichipexportcontrolsasjensenhuangheadstocongress": {
+  "ticker": "NVDA",
+  "date": "2026-11-30",
+  "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+  "source": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQVBSY0E4bzUwc2k5aWZKWXZuSWVPbVBHUmloaURmSEtDUlp2YXNHZmhyeFNWZmxRN2c5cnRwTWY3VGwyN3MwNUhRTnlDa0FERzU3a3dhd0JGMDZDR043WWxhT3p0dE8wZzdIaEx6M1pPSGphZktWSWlJVUx1MDBqVFBKRF9WaGfSAYwBQVVfeXFMT3cxUDJoQ1pQVUJ3di1QME95SEF0dTRBdjVCZDRnb1VFN2laUmI5ZUI1LWtKQXVJZ2NVT2VFV0pkMnFkNHhNMk1WSEtyWWZBNDdQMktralFsb25LOWloRkZVbVpRUlA4RU1SYUdCZEhmMEJmUm9yaU44RW1jUWZoSlNiUDBLUmVoMFRaOUQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::toptrumpeconomicadviserdownplayssecurityriskofhuangaffairasnvidiaceoheadstodc": {
+  "ticker": "NVDA",
+  "date": "2026-11-30",
+  "title": "Top Trump economic adviser downplays security risk of Huang affair as Nvidia CEO heads to D.C.",
+  "source": "PBS",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMjRFaVBwdHljdjkzZHV3Ymc1NnEtRXdEemZqS0hSeFN4czhaaGZwNklZTGduTHZUSjRoX1AwTUZCWXlNNkc4aDNvUHBacGVpSXBIUklxZ1JQbktscnhWd2FCNVRGUFR4SUhHYVVxMTR5YkNYSzEzMWtON1dmZXJ5alJLMXFtVlBBSTJ5cGt5M3pLaHg3MVlpSnFXbXVPMXhiMmVHdmcySmZyVTE0T05JMGhMbW5uWkhYM2c2MGNaWEYtMHE2RWh6ZmpXVdIB0AFBVV95cUxOUjZ3ckc3cFZCbXlTVGNxQXAxODVDR2FOUGZPUWozNGlMMlBEcDVoR1ZFTG5nUmR5NVBJcVdEOWFGRnF3WlpEUERJWlRRUHhxN2E5MlBXVGpDa2lGRnFjQldhR3BPeFliQ3F4eF9QZVBLS0h2N1Jqc0I3amcxclJ0MlN3cUFlWXlhWnZFZzAxb1ktUDRHT2czS2U5NjFYQXFHek5id0VQZE1SZWo4WTNkRUxfSno3X3B4dHRfVk14anktaVdkaWE4OGlqREJ1ZEZs?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::techonatearbutnvidiaceotestimonyloomsovertheaitrade": {
+  "ticker": "NVDA",
+  "date": "2026-11-30",
+  "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
+  "source": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQkRmRi1weWZOek9xT3ZrZHBjM1ZuZUo1SWl2OFNVcFZEcDFxalFMdlZEQVdSNWFYdXpKRlFWSG40T25CTWpjMHRqYW5WWFg0bkFDVEpHNjZsZnRDY3FIWElIZzJDVWhZNUZQaV91cDBTSUlWRzM4MGNuYWI5U2lMVmhiVEN6ekx2MkNxTC0xS2o5dVNpQ01FZ21aemhtQklGZGfSAacBQVVfeXFMUDFnM2pzWGw2UjBzdGVfQTZzNUdrb2VkNWVsS1d6SXZHeVkyc0F6SWVTVTRUckJlTldoaDFsUERCRmlKSFdubTZ1UUx6TzZNRmpnMnZpckp6MFBVVnF3SDAxSzhVYjNZT3UyV2lYMmhPa0MyekRuaXlKM1VSR0E2QTdRMjF6aVFiX0ttaWxzdWtySkZxRTRteUpER2MwNXcwTVR2ZzYtNWc?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::khannadeniesknowinghuangallegationsbeforesellingnvidiastock": {
+  "ticker": "NVDA",
+  "date": "2026-11-30",
+  "title": "Khanna denies knowing Huang allegations before selling Nvidia stock",
+  "source": "The Hill",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOUtxNHF6ZUw5ZnFxdUNOcUhTSWFxNHdlcXltel9vM1VOWGpmTHRYbEZETUFxYTlOQ0lHVENmMUc4ZmN0OVQ5LVlDeHRtSjd0bUN3bi1xeGFsWWRhOTNjVHM1X29fa25ieUNpU3pyN1FKbV91TGttaVBrVzRnd3JicUxEOHByQlHSAYwBQVVfeXFMTWdGUjBLWUVVMk9HOHRpdEZjaklQWkFmZnF4Q09sUC1qUVNYSHBwOWpCcDlMZDZkS3g0VEtpa1JwOXRoZGJpZ3B1SVl2Ym9JR0FudGw3cDBGWkRWam5BOGN6d2VmclBlTnVta0s4LVN1VmJBM1g3S2MwbDZLc3pwZmdfbFhXS0s1aExZNTY?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::reprokhannasaysheplanstopressnvidiaceoonhowchinaacquiredaichipsduringcongressionalhearings": {
+  "ticker": "NVDA",
+  "date": "2026-11-30",
+  "title": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings",
+  "source": "NBC News",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclE5WEE1WmQyd09ld054RHJoTFg5T0dOejRuN3BfV0xlRVhpTjJHc2NfRWJ4WG9zSGdxc2d5bUg1SUpUOHRja0lSU1BKcHQ1NkZyS1QzYnY0Zjc1VS1RRlFBYkV2Y3hhR19relhESUVRVFg0d0VySEtPclFxNkp3VzZidDV1QTB6Qy1HTkNBVTREOHhRYmgwM3pGNWh1TThXZk9sNUFMY2FuWkxRR0NhNERKZVFTX3RpMEIw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::nvidiachipbuyerstoldtoruleoutchineserenterstopurchasegpussourcessay": {
+  "ticker": "NVDA",
+  "date": "2026-11-26",
+  "title": "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say",
+  "source": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ydHdQWUpYRU16SjgyRXBibzZ6UFN4RThEMUV3VkRJV0NCNmk1Nm1wTFlvTnpsLS1VVHdmczlIQjZRN0RKZnlBdm5oSmFUY0lCaWV5dTY2bDBiRHcyV0lfMjk3ZS1TQW1oM3F0TTJFRdIBdEFVX3lxTE1hb0dnX1V6U3RzcVduQUhNcHBONFFMMVVaaThOcEc5dy1EOVMwUXBVM1lSMWljNm12aTJXT0FvMWdkaUdyTEZyZGY0dHJ0R3kxQllKQ2RaMl9MYmxIY2pHcTh6TWVDRkhCSkVqUVUtbVFOam81?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::trumprejoicedinthemarketsnvidiasurgeitdidntlastlong": {
+  "ticker": "NVDA",
+  "date": "2026-11-26",
+  "title": "Trump Rejoiced in the Market’s Nvidia Surge. It Didn’t Last Long.",
+  "source": "The New York Times",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVVJKQzVEUVhZQkxHM28yQ1paU3Y2ZVhGT25aMFpyYmN6akhuOEVxTVpVT1hpeVk3ZkV1MWNjNlA2NjdZZ3ZMLVlGZVFVbEdqNjlmQ0FodV9mb0lLanNiSVhyX2o2WUdZaXNGSEdWWWFnUnptRG03QXM4N253RkYxXzNKVQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::gopsenatorsettogrillnvidiaceosaysjensenhuanghasnocredibility": {
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "title": "GOP senator set to grill Nvidia CEO says Jensen Huang has no credibility",
+  "source": "Newsweek on MSN",
+  "url": "https://www.msn.com/en-us/news/other/gop-senator-set-to-grill-nvidia-ceo-says-jensen-huang-has-no-credibility/ar-AA2iA3wL",
+  "summary": "The DOJ says it has no evidence of wrongdoing by Nvidia or Jensen Huang as Republican lawmakers prepare to question the CEO.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::nvidiaandothersunveilplansforaifactorybuildoutinisrael": {
+  "ticker": "NVDA",
+  "date": "2026-11-30",
+  "title": "Nvidia and others unveil plans for AI factory build-out in Israel",
+  "source": "Boston Herald",
+  "url": "https://www.bostonherald.com/2026/11/30/nvidia-israel/",
+  "summary": "Nvidia already has a sizeable footprint in Israel, where it runs some of its biggest operations outside of the U.S. The company has a lab in Tel-Aviv, and recently selected the town of Kiryat Tivon as ...",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::nvidiasjensenhuangisabouttotestifybeforecongresshereswhatinvestorsneedtoknow": {
+  "ticker": "NVDA",
+  "date": "2026-11-30",
+  "title": "Nvidia's Jensen Huang Is About To Testify Before Congress. Here's What Investors Need To Know.",
+  "source": "The Motley Fool",
+  "url": "https://www.fool.com/investing/2026/11/30/nvidia-s-jensen-huang-is-about-to-testify-before-congress-here-s-what-investors-need-to-know/",
+  "summary": "Nvidia's CEO heads to Capitol Hill Dec. 1-3 for the first time since his ouster and reinstatement. Here's what the hearings cover, and what would need to happen for investors to breathe easy.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::nvidianamesnewcompliancechiefrolereportingtojensenhuang": {
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+  "source": "CNBC on MSN",
+  "url": "https://www.msn.com/en-us/money/markets/nvidia-names-new-compliance-chief-role-reporting-to-jensen-huang/ar-AA2iASNB",
+  "summary": "Nvidia said its new chief compliance officer will report directly to CEO Jensen Huang as the chipmaker strengthens oversight of export control.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::weaskedreadersifjensenhuangdeservedasecondchanceasnvidiasceomostsaidno": {
+  "ticker": "NVDA",
+  "date": "2026-11-30",
+  "title": "We asked readers if Jensen Huang deserved a second chance as Nvidia's CEO. Most said no.",
+  "source": "Insider",
+  "url": "https://www.businessinsider.com/jensen-huang-reinstatement-business-insider-readers-poll-2026-11",
+  "summary": "A Business Insider reader survey reveals a deep divide over Nvidia CEO Jensen Huang's ouster and reinstatement.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::thenvidiascandalbringsscrutinyofchineseaccesstoamericanchiptechnology": {
+  "ticker": "NVDA",
+  "date": "2026-11-30",
+  "title": "The Nvidia scandal brings scrutiny of Chinese access to American chip technology",
+  "source": "The Mercury News",
+  "url": "https://www.mercurynews.com/2026/11/30/nvidia-scandal-china-american-microchips/",
+  "summary": "The scandal surrounding Nvidia CEO Jensen Huang The chips made by the Santa Clara, California-based company are prized for their ability to carry out thousands of complex calculations at the same time ...",
+  "via": "bing",
+  "tag": "CORROBORATED"
+ },
+ "NVDA::nvidiasjensenhuangtoappeartuesdayforcloseddoortestimonywithhousecommittees": {
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "title": "Nvidia's Jensen Huang to appear Tuesday for closed-door testimony with House committees",
+  "source": "CBS News on MSN",
+  "url": "https://www.msn.com/en-us/news/other/nvidia-s-jensen-huang-to-appear-tuesday-for-closed-door-testimony-with-house-committees/vi-AA2izPro",
+  "summary": "A big week is ahead for Nvidia CEO Jensen Huang in Washington, facing questioning from lawmakers over that alleged Chinese spy scandal. There will also be questions about President Trump's role in ...",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::4claimsaboutnvidiaandjensenhuangweveexamined": {
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "title": "4 claims about Nvidia and Jensen Huang we've examined",
+  "source": "Snopes",
+  "url": "https://www.snopes.com/collections/nvidia-jensen-huang-claims/",
+  "summary": "We compiled our reporting on claims about the embattled CEO's relationship with Trump and Nvidia's supposed connection to a Russian attack on Ukraine.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::whitehousedownplayssecurityriskofjensenhuangsaffairasthenvidiaceoheadstocapitolhill": {
+  "ticker": "NVDA",
+  "date": "2026-11-30",
+  "title": "White House downplays security risk of Jensen Huang’s affair as the Nvidia CEO heads to Capitol Hill",
+  "source": "The Baltimore Sun",
+  "url": "https://www.baltimoresun.com/2026/11/30/white-house-jensen-huang-security-risk/",
+  "summary": "President Donald Trump’s top economic adviser downplayed the risk that potential security lapses at the chipmaking giant Nvidia have led to the most advanced U.S. computing chips getting into the ...",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::nvidiatriestogetaheadofjensenhuangsweekfromhellinwashington": {
+  "ticker": "NVDA",
+  "date": "2026-11-30",
+  "title": "Nvidia Tries to Get Ahead of Jensen Huang’s Week From Hell in Washington",
+  "source": "Gizmodo",
+  "url": "https://gizmodo.com/nvidia-tries-to-get-ahead-of-jensen-huangs-week-from-hell-in-washington-2000846829",
+  "summary": "Nvidia unveils new security and export-control measures as CEO Jensen Huang prepares to face Congress over a Chinese espionage scandal.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::chippingawaynvidiaceoheadstocapitolhill": {
+  "ticker": "NVDA",
+  "date": "2026-11-30",
+  "title": "CHIPPING AWAY: Nvidia CEO heads to Capitol Hill",
+  "source": "Fox News",
+  "url": "https://www.foxnews.com/video/6409068590112",
+  "summary": "Embattled Nvidia CEO Jensen Huang is expected to address his affair with a suspected Chinese spy, national security concerns and more behind closed doors with lawmakers on Tuesday.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::nvidiaintroducesnewcompliancemeasuresamidcongressionalscrutiny": {
+  "ticker": "NVDA",
+  "date": "2026-11-30",
+  "title": "Nvidia Introduces New Compliance Measures Amid Congressional Scrutiny",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html",
+  "summary": "The chip maker will hire a chief compliance officer and begin requiring overseas chip buyers to track the location of its technology.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::nvidiahostsgtcdceventasceojensenhuangtestifiesacrosstown": {
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "title": "Nvidia hosts GTC DC event as CEO Jensen Huang testifies across town",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/technology/article/nvidia-hosts-gtc-dc-event-as-ceo-jensen-huang-testifies-across-town-192355142.html",
+  "summary": "Nvidia is hosting its GTC event without CEO Jensen Huang.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::isjensenhuangsweekinwashingtonaclearingevent": {
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "title": "Is Jensen Huang's week in Washington a clearing event?",
+  "source": "Yahoo Finance Video",
+  "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html",
+  "summary": "Market Hang previews Jensen Huang's testimony before Congress and debates whether a 6-12 month overhang on Nvidia opens the door for AMD, Amazon's chips, and Huawei.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::nvidiaceojensenhuangheadstodctofacelawmakersamdslisasupostsherthanksgivingturkey": {
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "title": "Nvidia CEO Jensen Huang heads to D.C. to face lawmakers. AMD's Lisa Su posts her Thanksgiving turkey.",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-heads-to-dc-to-face-lawmakers-amds-lisa-su-posts-her-thanksgiving-turkey-185236420.html",
+  "summary": "AMD CEO Lisa Su is closing out 2026 like a champ.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::aistocksfaceanuncomfortablerealitydespitewallstreetsrecentrally": {
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "title": "AI stocks face an uncomfortable reality despite Wall Street's recent rally",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/article/ai-stocks-face-an-uncomfortable-reality-despite-wall-streets-recent-rally-183936897.html",
+  "summary": "The AI trade is still one of the most volatile in the game, with one month left in the year.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::amazoniscomingfornvidiadoesitstandachance": {
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "title": "Amazon is coming for Nvidia. Does it stand a chance?",
+  "source": "Yahoo Finance Video",
+  "url": "https://finance.yahoo.com/video/amazon-is-coming-for-nvidia-does-it-stand-a-chance-182212724.html",
+  "summary": "Kevin Kelly and his panel of experts weigh in on Amazon's (AMZN) recent AI chip announcement.Today's panel includes Wealth Consulting Group chief market strategist Talley Léger, KraneShares chief investment officer Brendan Ahern, and Futurum chief market strategist Shay Boloor.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::whatlawmakerssaytheyllaskjensenhuangduringhisappearancesthisweek": {
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "title": "What lawmakers say they'll ask Jensen Huang during his appearances this week",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/article/what-lawmakers-say-theyll-ask-jensen-huang-during-his-appearances-this-week-165342254.html",
+  "summary": "Jensen Huang could face questions from over 100 lawmakers this week as he faces four congressional committees across two days of testimony.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::whynvidiascredibilityproblemcouldlingerforanotheryear": {
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "title": "Why Nvidia's credibility problem could linger for another year",
+  "source": "Yahoo Finance Video",
+  "url": "https://finance.yahoo.com/video/why-nvidias-credibility-problem-could-linger-for-another-year-175240085.html",
+  "summary": "Kevin Kelly and his panel of experts weigh in on Nvidia (NVDA) CEO Jensen Huang's big week ahead.Today's panel includes Wealth Consulting Group chief market strategist Talley Léger, KraneShares chief investment officer Brendan Ahern, and Futurum chief market strategist Shay Boloor.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::wallstreetgoescybermondayshoppingforchipstocksjustnotnvidia": {
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "title": "Wall Street goes Cyber Monday shopping for chip stocks — just not Nvidia",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/article/wall-street-goes-cyber-monday-shopping-for-chip-stocks--just-not-nvidia-160538333.html",
+  "summary": "A week after the S&P 500's best week since April 2025, bargain hunters went back to the chip aisle on the last day of November, scooping up memory makers and Broadcom and walking right past Nvidia.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::asianstocksriseaschipdemandliftskoreataiwanchinashareslag": {
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "title": "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag",
+  "source": "Investing.com",
+  "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-chip-demand-035044793.html",
+  "summary": "Investing.com -- Most Asian stocks advanced on Tuesday, extending a technology-led recovery as strong semiconductor demand and improving appetite for artificial-intelligence shares supported regional markets, although mainland Chinese and Hong Kong equities struggled to join the rally.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::dowjonesfuturesanthropicelonmuskledspacexteslarallynvidiasjensenhuangsettotestify": {
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
+  "source": "Investor's Business Daily",
+  "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-spacex-tesla-nvidia-jensen-huang/?src=A00220&yptr=yahoo",
+  "summary": "Dow Jones Futures: Anthropic, Elon Musk-led SpaceX and Tesla rallied Monday. Nvidia's Jensen Huang is set to testify Tuesday.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::whypalantirstockjustcaught2morebullishcalls": {
+  "ticker": "PLTR",
+  "date": "2026-12-01",
+  "title": "Why Palantir Stock Just Caught 2 More Bullish Calls",
+  "source": "Barron's",
+  "url": "https://www.msn.com/en-us/news/other/why-palantir-stock-just-caught-2-more-bullish-calls/ar-AA2iz28O",
+  "summary": "New price targets imply upside of 22% and 63%, respectively.",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::polandpickspalantirsmaventopowermilitarydecisionmakingwithai": {
+  "ticker": "PLTR",
+  "date": "2026-12-01",
+  "title": "Poland picks Palantir’s Maven to power military decision-making with AI",
+  "source": "Defense News",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbWN4TWxNNzRpUFhqUHktN3VibXowMlB1Wmp4VFh3bjh5VFNwRlNUNlV3YTVLemJWN3d4WXFlamRCRTV5Tzh4UHdJcm8xVTBKMzU2NElleFRqZjRTc1ZxczhCRnhQeWhPcWNVTGt2VWFlNnlJaHlxSnlvZVdhMkNNaFhRXzYwM205ZGYzSFpxQTB4TlBPOV9xdXhvYkppVDBnSDZHR0hDNWZlR2xiV3J0bDFfUG5UczcyeDljNjVvTUNpZw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::palantirtechnologiesstockisitabuyatlessthan175": {
+  "ticker": "PLTR",
+  "date": "2026-12-01",
+  "title": "Palantir Technologies Stock: Is It a Buy at Less Than $175?",
+  "source": "Yahoo Finance",
+  "url": "https://www.msn.com/en-us/news/other/palantir-technologies-stock-is-it-a-buy-at-less-than-175/ar-AA2izdVF",
+  "summary": "The tech stock is down this year, despite posting some impressive quarterly results.",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::palantirstockhas40upsidepotentialaccordingtowallstreet": {
+  "ticker": "PLTR",
+  "date": "2026-12-01",
+  "title": "Palantir Stock Has 40% Upside Potential, According to Wall Street",
+  "source": "Yahoo Finance",
+  "url": "https://247wallst.com/investing/2026/11/30/palantir-stock-has-40-upside-potential-according-to-wall-street/",
+  "summary": "Palantir just posted the fastest growth in its history as a public company, yet the stock keeps sliding while insiders quietly buy. What does the gap between record results and a shrinking share price signal, and where are the real risks hiding?",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::palantirs300millionpolanddealexpandsmilitaryaifootprint": {
+  "ticker": "PLTR",
+  "date": "2026-12-01",
+  "title": "Palantir’s $300 million Poland deal expands military AI footprint",
+  "source": "SpaceNews",
+  "url": "https://spacenews.com/palantirs-300-million-poland-deal-expands-military-ai-footprint/",
+  "summary": "WASHINGTON — Poland’s $300 million deal with Palantir Technologies extends the reach of a military artificial intelligence program that began nearly a decade ago as a Pentagon experiment. Or get ...",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::palantirgetstwowallstreetbuycallsbernsteinsees100baiopportunitystifelbetsonsovereignai": {
+  "ticker": "PLTR",
+  "date": "2026-12-01",
+  "title": "Palantir Gets Two Wall Street Buy Calls: Bernstein Sees $100B AI Opportunity, Stifel Bets On Sovereign AI",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-gets-two-wall-street-031746906.html",
+  "summary": "Learn more Bernstein initiated coverage of Palantir with an 'Outperform' rating, suggesting 63% upside. The firm sees PLTR's AI software supporting a $100 billion annual recurring revenue business.",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::palantirshockerq3spendingfromuscommercialcustomerssurges88": {
+  "ticker": "PLTR",
+  "date": "2026-12-01",
+  "title": "Palantir Shocker: Q3 Spending from U.S. Commercial Customers Surges 88%",
+  "source": "Cloud Wars",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObS0taHhiSGxTYzFRRjNxNThNZElhM253Wmo5S3RPSUc1WXpJY09wdnI4VjBiNFQxMUVDamViSVA2amFUNkV4QjJFNTFlakNqejNvbWgzc09TZjlyWGEzTjM2S3Z5a0prZmNoLWJ6dVNCSzMtbmwxMXpFYlprQ0dod0JadDlzU2pqUHFablZIcFJlNmFyWkN1SWtB?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::palantirinfocusasbernsteinseespotentialfor100binarrpltrnasdaq": {
+  "ticker": "PLTR",
+  "date": "2026-12-01",
+  "title": "Palantir in focus as Bernstein sees potential for $100B in ARR (PLTR:NASDAQ)",
+  "source": "Seeking Alpha",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYUthdDdVNGM1YjZIeUkwTDE2Ung4NWdHSU1rSlJRV25JWlhVTUt0akVXVld1ZndFekJoSDZ1YXd4cDVrblkxbmJ5MnJuXzE2NU1BTUZwNjdnSGpjTTBVeDNkR1laQjFQazZsZ3pWYWtnRHJmMHhJdzVkUDdRWVcxUkFIbnl3VEw0dkg5d0JfOGZyQ2tkTWNIRXRINUNLRFBz?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::bernsteininitiatescoverageofpalantirtechnologiesatoutperformsetspricetargetat274": {
+  "ticker": "PLTR",
+  "date": "2026-12-01",
+  "title": "Bernstein initiates coverage of Palantir Technologies at Outperform, sets price target at $274",
+  "source": "TradingView",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQc2Qxa0hFZEFXTVlfbS16S0pHdVJ5Z2wwOTVrSmo3V21GbXZPR1h0MDFfWkprSFFva01EcmdVcGxKMlhtOGxDTFBialJTZjFQQnlxT1Y3TGhfUV93WXRJaWxHWmJvQ0xXd2x4bG1STmNwX3lnR1JERmliOGRYbnJWdWUtUFBYbkkwaHgxM3lVbDY2dk56YlhsVmZYVjRfWVNhblRSMDJZcVVLTkE5V0tXNmJ3LXlFS2k4NEV3blFDc3JJZjFvN3F5WUtkRUVFR2hmeHZVS1ZrRGgxdGtmWTYzM3Rlay15Q1p3V3c?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::palantirceosaysonlytwokindsofpeoplewillsurviveai": {
+  "ticker": "PLTR",
+  "date": "2026-12-01",
+  "title": "Palantir CEO Says Only Two Kinds of People Will Survive AI",
+  "source": "Business Chief",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcng0dFEtS0lXSjlWRGdwYks2WGFPRlJBSUFXc2FvR0RaSVkyb3U3dVE5SlFINFFHOFZkVko0RTVBbXNMM2xBNmFDbUFQZUNRTXd6WmhBcnZteU9wV3UwZ3J0REhQa3ZtZXVzWnEtaEZqZTBSSldGeTVVSGpjb00zVjJRb0FKeTJhdVBoZzlaNGVONzlpQ25Idg?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::1000investedinpalantirtechnologies5yearsagowouldbeworththismuchtoday": {
+  "ticker": "PLTR",
+  "date": "2026-12-01",
+  "title": "$1000 Invested In Palantir Technologies 5 Years Ago Would Be Worth This Much Today",
+  "source": "Benzinga",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY2tpOXV5WkZhTUNfV010MVFOUjZwdlZ2eVZXMGw1ZVc3QTR5Vk5ybk95NGlBQVlKVkN2RDNKSXN5WFJ4ZmlEckVsT2J6eVp0bzF5dGo5aUV3cFdTTEFrT1l5cldRV0llMEVkNUtSN1dYRzJXbFd1UHl2Wkk5WW5nbkUzTnRuczlRdC1XQnFsdWhfZE9tR3Njc2dleEM5Z2R6ejVlUXVQc2hfRzU0eXFjTEFNNkV6c2VNUnc?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::threatenedtoexecutepalantirctoshyamsankarrecallsfathersjourneyfromindiatoamerica": {
+  "ticker": "PLTR",
+  "date": "2026-12-01",
+  "title": "‘Threatened to execute’: Palantir CTO Shyam Sankar recalls father's journey from India to America",
+  "source": "The American Bazaar",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNDBlMHJ2YTNkOUkxendVZTEtVEtBUm1DdzhWaVd6TjNaMWg0UE9xVElKVXdfT056eW5SN29SODRPOXNsNTFlOVBuWXYxMUFOdlZTekY3SlFtdHJONkNqTk5ZUmZvNmJ5TmY5R0M4bXVvbldzQmJGNEQ5NlJaT0VfQ2pqbzhsYkg1cnNmeXBfN3pUN2xRQ2lfc2tvTFFrbU9fcVdCRGM3RThUR1ZiN3hSVEFhLVNCNmJ5?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::billionairestanleydruckenmillersoldnvidiaandpalantirstockearlierintheaiboomhejustbought1ofthemback": {
+  "ticker": "PLTR",
+  "date": "2026-11-30",
+  "title": "Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back.",
+  "source": "The Motley Fool",
+  "url": "https://www.fool.com/investing/2026/11/30/billionaire-stanley-druckenmiller-sold-nvidia-and-palantir-stock-earlier-in-the-ai-boom-he-just-bought-1-of-them-back/",
+  "summary": "With this in mind, Stanley Druckenmiller is one to watch. Previously, as founder and chief of Duquesne Capital Management, he led the fund to a 30% average annual return over 30 years, without ...",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::palantirstocksandiskandotherbigaiwinnersonchatgptsbirthday": {
+  "ticker": "PLTR",
+  "date": "2026-11-30",
+  "title": "Palantir Stock, Sandisk, and Other Big AI Winners on ChatGPT's Birthday",
+  "source": "Barron's",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb2ZlbkxqYzd1eVlydjgtQm5zQkNMVUVGMDlqdlFfX2xuRTh2QTJYZHk5aUdUUkpFNW1XVV9MTzdiNllCeDVYdmN5by1ZeEU1Mmhkc044OHU4TnE1dVBMRkNtVEsyZkgzdzBCMkdQNlpadnRfdEpzVlhPeFZpSVJTbzEyZjcyN3o0WUZQXw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::palantirwentfromdefensecontractortoaipowerhousehereswhatearlyinvestorsmade": {
+  "ticker": "PLTR",
+  "date": "2026-11-30",
+  "title": "Palantir Went From Defense Contractor to AI Powerhouse. Here’s What Early Investors Made",
+  "source": "Yahoo Finance",
+  "url": "https://247wallst.com/investing/2026/11/29/palantir-went-from-defense-contractor-to-ai-powerhouse-heres-what-early-investors-made/",
+  "summary": "Palantir's revenue nearly doubled and its AI platform won over corporate America, yet some buyers from a year ago are trailing the market. Find out what five years of patience paid, and why the next ...",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::palantirssalesmultiplehasnearlyhalvedthisyearrevenuenotthestockdidthework": {
+  "ticker": "PLTR",
+  "date": "2026-11-30",
+  "title": "Palantir's Sales Multiple Has Nearly Halved This Year. Revenue, Not the Stock, Did the Work.",
+  "source": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdFZaaUxyX1dhZFVEMC1DSk5BWEgwOTB4dDlsSUNEME5rLVBZMGRTNnMxZXhYb0J6Z1RwWEp2ZEdpbURhWGRxYXVTa01reWRGOHUtYmNISzhQaUJhV1RqSjhnZjVCSi1YNGJ2d3lYY0xaMXFNaXRQVU1Ga2JOdU9hM3RtenVWcTRSYV9nMy1KV0NQd0xVV19jcFJnc1ZZWnR5MHZBYkdR?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::palantirlookingbeyondthemultiplesnasdaqpltr": {
+  "ticker": "PLTR",
+  "date": "2026-11-30",
+  "title": "Palantir: Looking Beyond The Multiples (NASDAQ:PLTR)",
+  "source": "Seeking Alpha",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObktuRElEVS0zTzlYMnBocWRNbVlhRDNqU1Q3M1RXMVU1UXN6bk5MZVRSR2lLYTF0cm0zUW9odFJ5THN4TjdkakQzWU9IaTNRejBOelBHYlhFSC1oaGVXYnhfRVRRSDdUN2NGdFpXay0zekFpQkhwY0xkSHVrM09sdjdxN04?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::bigbearaivspalantirwhichdefenseaistockisthesaferbet": {
+  "ticker": "PLTR",
+  "date": "2026-11-30",
+  "title": "BigBear.ai vs. Palantir: Which Defense AI Stock Is the Safer Bet?",
+  "source": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcm5VbDkxLThLVDZ1amt2X1gzczgyTmxnOHpnZ3dyd1NPNmNRV04wblFjYXYtWWxUU19BY0tRUzM3bEUwRXNZbFFUU2hncmZNeFlSaHNZbDFUbWdQSWRuVVdsR2hEV3hQV0JqSk40cTV1dFlDbEtMUERiSHRUdmZkV041QUl2dnNBb3BqdzdoZkJDd3Z6d3VEbVpn?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::palantirstockhasbecomeexpensiveforareasonheresmypricetarget": {
+  "ticker": "PLTR",
+  "date": "2026-11-30",
+  "title": "Palantir Stock Has Become Expensive for a Reason. Here’s My Price Target",
+  "source": "24/7 Wall St.",
+  "url": "https://247wallst.com/investing/2026/11/30/palantir-stock-has-become-expensive-for-a-reason-heres-my-price-target/",
+  "summary": "Palantir just posted a record quarter, then watched its shares slide nearly 19% in a month. With dilution rising and bookings slowing, one model weighs whether this pullback is a warning or a rare ...",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::palantirpoweruscommercecustspendingjumps88": {
+  "ticker": "PLTR",
+  "date": "2026-11-30",
+  "title": "Palantir Power! U.S. Commerce Cust. Spending Jumps 88%!",
+  "source": "Cloud Wars",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOazd4U09GNG5ubmZmSzNveVpGWng4NTBYallOYnlEOGdIanBSSmVfQ1puUmRabERyZjZEbVp5UUVEZlJYLW83ZkdKRWFXbkE4MS1Wa3VpbjhINXp1TTlUWTJCb2dMRGhUZXdlU1hDR3dTcjdsb0dpQWktZ2htWFFQM0kzcHBzbThKQnNpZk5YX2lYVnpoUEE?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::polandadoptspalantirmavenaionclosednetworkswhilekeepingkeysanddata": {
+  "ticker": "PLTR",
+  "date": "2026-11-30",
+  "title": "Poland Adopts Palantir Maven AI on Closed Networks While Keeping Keys and Data",
+  "source": "The SOFX Report",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV3dJLWFOdmpGTHI2d0pmTWtLcGp0Mi1fajFQWlFuT3hNNG5WZWFUZ2dZWXI3SmEtUGN2S0Y0TV9yckpxRUdWRUpWX1p2WC1qMDZRSmpnUFYyR3F0YVZ2cmdRWk1DU0s3d2N6Uk9oSVNXcmFWZWhxTmtVdXl3ZW9EaG9zSzRzS0NHY0NFbUFKODhDTTZKWXZoRmFjNlV3OUNfNnc?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::predictionpalantirandnvidiawillbeworththismuchbyyearend2027hintonly1isabuy": {
+  "ticker": "PLTR",
+  "date": "2026-11-28",
+  "title": "Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 2027 (Hint: Only 1 Is a Buy)",
+  "source": "The Motley Fool",
+  "url": "https://www.fool.com/investing/2026/11/28/prediction-palantir-and-nvidia-will-be-worth-this-much-by-year-end-2027-hint-only-1-is-a-buy/",
+  "summary": "Investors looking to choose one of these AI stalwarts for their portfolios have an easy choice to make right now.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::isjensenhuangsweekinwashingtonaclearingevent": {
+  "ticker": "PLTR",
+  "date": "2026-12-01",
+  "title": "Is Jensen Huang's week in Washington a clearing event?",
+  "source": "Yahoo Finance Video",
+  "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html",
+  "summary": "Market Hang previews Jensen Huang's testimony before Congress and debates whether a 6-12 month overhang on Nvidia opens the door for AMD, Amazon's chips, and Huawei.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::themarketjustgaveupallofitsgainsfromthisyearisamarketcrasharoundthecorner": {
+  "ticker": "PLTR",
+  "date": "2026-12-01",
+  "title": "The Market Just Gave Up All of Its Gains From This Year. Is a Market Crash Around the Corner?",
+  "source": "Motley Fool",
+  "url": "https://www.fool.com/investing/2026/11/30/the-market-just-gave-up-all-of-its-gains-from-this-year-is-a-market-crash-around-the-corner/",
+  "summary": "The market just entered correction territory.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::shouldyoupickpalantirstockoveritscompetitors": {
+  "ticker": "PLTR",
+  "date": "2026-11-30",
+  "title": "Should You Pick Palantir Stock Over Its Competitors?",
+  "source": "Trefis",
+  "url": "https://www.trefis.com/stock/pltr/articles/629637/should-you-pick-palantir-stock-over-its-competitors/2026-11-30",
+  "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::happybirthdaychatgptpalantirandaiwinnerssinceitslaunchandthelosers": {
+  "ticker": "PLTR",
+  "date": "2026-11-30",
+  "title": "Happy Birthday ChatGPT. Palantir and AI Winners Since Its Launch, and the Losers.",
+  "source": "Barrons.com",
+  "url": "https://www.barrons.com/articles/chatgpt-bithrday-palantir-stock-ai-winners-2fb3f73c?siteid=yhoof2&yptr=yahoo",
+  "summary": "OpenAI launched the large-language model on Nov. 30, 2022. The rest is history.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::whatdoespalantirstocksfridayjumptellholders": {
+  "ticker": "PLTR",
+  "date": "2026-11-30",
+  "title": "What Does Palantir Stock's Friday Jump Tell Holders?",
+  "source": "Trefis",
+  "url": "https://www.trefis.com/stock/pltr/articles/629799/what-does-palantir-stock-s-friday-jump-tell-holders/2026-11-30",
+  "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+  "via": "yahoo",
   "tag": "SINGLE-SOURCE"
  }
 }
