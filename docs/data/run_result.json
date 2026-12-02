@@ -1,10 +1,12 @@
 {
- "run_stamp": "2026-12-02 20:25 SGT",
+ "run_stamp": "2026-12-02 20:50 SGT",
  "markets": [
-  "SGX"
+  "SGX",
+  "US"
  ],
  "expected": {
-  "SGX": "2026-12-02"
+  "SGX": "2026-12-02",
+  "US": "2026-12-01"
  },
  "critical": [
   "US 1-year Treasury yield: Treasury (no response after 3 tries (HTTPError)) and FRED (no response after 3 tries (ReadTimeout)) both failed"
@@ -29,16 +31,24 @@
   "BS6.SI: 5-year P/E range - accounts are in CNY but the price is in SGD, so the ratio can't be built from this feed",
   "U96.SI: 5-year P/E range - no positive annual figures in Yahoo's statements",
   "Z74.SI: 5-year P/E range - no positive annual figures in Yahoo's statements",
+  "SPCX: only 119 daily bars (less than a year of history)",
+  "SPCX: 5-year P/E range marked UNRELIABLE (covers only 7 months; high above 100 means earnings were near zero in part of the period)",
+  "MRVL: 5-year P/E range marked UNRELIABLE (covers only 9 months)",
+  "MU: 5-year P/E range marked UNRELIABLE (covers only 27 months; high is 26x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)",
+  "NVDA: 5-year P/E range marked UNRELIABLE (high is 17x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)",
+  "PLTR: 5-year P/E range marked UNRELIABLE (covers only 35 months; high is 6x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)",
   "No peers in peers.txt for: BS6.SI, U96.SI, Z74.SI - the harness will suggest some",
+  "No peers in peers.txt for: SPCX, MU, PLTR - the harness will suggest some",
   "US real GDP growth y/y: fetch failed (no response after 2 tries (ReadTimeout))",
   "US manufacturing PMI (ISM): ISM data is licensed and not on a free feed; add from the ISM release",
   "Singapore MAS core inflation: feed not yet connected; see the MAS core inflation page",
   "Singapore real GDP growth: feed not yet connected; see SingStat GDP releases",
   "Singapore manufacturing PMI (SIPMM): published as a press release, not a data feed",
-  "News: 1786 items have no summary (paywall or site blocks automated visits)"
+  "News: 1889 items have no summary (paywall or site blocks automated visits)"
  ],
  "stale": {
-  "SGX": []
+  "SGX": [],
+  "US": []
  },
  "retries": 2,
  "retry_wait_min": 15.0

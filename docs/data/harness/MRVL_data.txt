@@ -1,16 +1,15 @@
 Run the Individual Stock Harness v3.4 (saved in this chat or project) on the inputs below. If the harness is not saved here, paste the harness first, then these inputs.
 
-=== RUN INPUTS for the Individual Stock Harness v3.4 - from the user's own GitHub pipeline (fran8c/stock-data), run 2026-12-01 11:55 SGT ===
-as of: 2026-11-30
+=== RUN INPUTS for the Individual Stock Harness v3.4 - from the user's own GitHub pipeline (fran8c/stock-data), run 2026-12-02 20:50 SGT ===
+as of: 2026-12-02
 ticker: MRVL on NASDAQ
 mode: A
 depth: STANDARD
 output: STANDARD
-last_results_date: 2026-08-27 (source: Yahoo Finance via yfinance, https://finance.yahoo.com/quote/MRVL/, retrieved 2026-12-01)
+last_results_date: 2026-12-01 (source: Yahoo Finance via yfinance, https://finance.yahoo.com/quote/MRVL/, retrieved 2026-12-02)
 
 raw_market_data (MRVL, 251 daily bars from Yahoo Finance via the pipeline; Close is the real close, not adjusted):
 Date,Open,High,Low,Close,Volume
-2025-12-01,89.14,92.74,88.3,91.1,18143400
 2025-12-02,92.66,93.86,91.46,92.89,38231100
 2025-12-03,100.04,102.11,95.79,100.2,52833700
 2025-12-04,99.41,102.77,97.18,98.19,23981800
@@ -260,11 +259,11 @@ Date,Open,High,Low,Close,Volume
 2026-11-24,139.54,140.75,128.14,131.57,28181700
 2026-11-25,122.84,131.14,117.8,130.93,28713100
 2026-11-27,139.46,141.82,132.32,140.54,18352700
-2026-11-30,144.7,148.23,141.78,144.93,33880400
+2026-11-30,144.7,148.23,141.78,144.93,34094400
+2026-12-01,149.52,155.57,146.78,153.67,52612000
 
 benchmark_data (S&P 500, ^GSPC, last 90 daily closes, Yahoo Finance via the pipeline):
 Date,Close
-2026-07-24,7411.98
 2026-07-27,7413.1802
 2026-07-28,7428.7798
 2026-07-29,7316.1499
@@ -354,10 +353,10 @@ Date,Close
 2026-11-25,7182.7798
 2026-11-27,7297.4902
 2026-11-30,7344.73
+2026-12-01,7404.2002
 
 benchmark_data (Nasdaq Composite, ^IXIC, last 90 daily closes, Yahoo Finance via the pipeline):
 Date,Close
-2026-07-24,24975.8203
 2026-07-27,24932.0801
 2026-07-28,24876.9102
 2026-07-29,24442.9395
@@ -446,11 +445,11 @@ Date,Close
 2026-11-24,23733.5391
 2026-11-25,23585.8008
 2026-11-27,24129.5
-2026-11-30,24479.207
+2026-11-30,24479.2109
+2026-12-01,24800.0508
 
 benchmark_data (Dow Jones Industrial Average, ^DJI, last 90 daily closes, Yahoo Finance via the pipeline):
 Date,Close
-2026-07-24,51947.25
 2026-07-27,52210.0781
 2026-07-28,52747.3203
 2026-07-29,51594.1406
@@ -540,10 +539,10 @@ Date,Close
 2026-11-25,50182.9492
 2026-11-27,50774.9414
 2026-11-30,50823.7305
+2026-12-01,50935.3281
 
 peer_data (AVGO, AVGO, last 90 daily closes, Yahoo Finance via the pipeline):
 Date,Close
-2026-07-24,381.92
 2026-07-27,383.22
 2026-07-28,380.91
 2026-07-29,370.32
@@ -633,10 +632,10 @@ Date,Close
 2026-11-25,300.86
 2026-11-27,312.34
 2026-11-30,324.3
+2026-12-01,341.86
 
 peer_data (Nvidia, NVDA, last 90 daily closes, Yahoo Finance via the pipeline):
 Date,Close
-2026-07-24,206.84
 2026-07-27,196.51
 2026-07-28,197.01
 2026-07-29,190.01
@@ -726,6 +725,7 @@ Date,Close
 2026-11-25,149.3
 2026-11-27,150.49
 2026-11-30,152.55
+2026-12-01,156.67
 
 corporate_actions (dividends and splits, last 12 months, Yahoo Finance via the pipeline):
 Date,Type,Amount
@@ -739,21 +739,20 @@ Date,Type,Name
 none in this period
 
 overnight_snapshot (latest extended-hours trade after the regular-session close; context only, never a daily bar):
-Price: 146.969 | Time: 2026-11-30 19:55 ET | Session: AFTER-HOURS | Regular close: 16:00 ET | Volume since close: not available | Source: Yahoo Finance 5-minute bars with extended hours (prepost=True), via the pipeline
+Price: 143.65 | Time: 2026-12-02 07:50 ET | Session: PRE-MARKET | Regular close: 16:00 ET | Volume since close: not available | Source: Yahoo Finance 5-minute bars with extended hours (prepost=True), via the pipeline
 
 github_ledger:
 INDICATOR LEDGER - MRVL (US, USD) - official figures computed by the pipeline
-as of 2026-12-01 | last bar 2026-11-30 | expected session 2026-11-30 | bars used 1254 | excluded none
-comparator ^GSPC ends 2026-11-30 (same as stock)
-comparator ^IXIC ends 2026-11-30 (same as stock)
-comparator ^DJI ends 2026-11-30 (same as stock)
-comparator AVGO ends 2026-11-30 (same as stock)
-comparator NVDA ends 2026-11-30 (same as stock)
+as of 2026-12-02 | last bar 2026-12-01 | expected session 2026-12-01 | bars used 1254 | excluded none
+comparator ^GSPC ends 2026-12-01 (same as stock)
+comparator ^IXIC ends 2026-12-01 (same as stock)
+comparator ^DJI ends 2026-12-01 (same as stock)
+comparator AVGO ends 2026-12-01 (same as stock)
+comparator NVDA ends 2026-12-01 (same as stock)
 ex-dates in last 60 days: 2026-10-09 0.06
 
 --- LAST 10 BARS ---
       date     open     high      low    close        volume  avg_vol20_prior     clv      vol_delta  chg_raw_pct  chg_pct  gap_pct  vol_ratio
-2026-11-16 147.5600 149.1600 144.0400 145.3600 23235500.0000    30213345.0000 -0.4844 -11254695.3125      -7.2723  -7.2723  -5.8688     0.7690
 2026-11-17 150.2000 150.9500 140.9000 148.7400 27118700.0000    30474895.0000  0.5602  15191868.7562       2.3253   2.3253   3.3297     0.8899
 2026-11-18 151.9100 152.3900 142.6200 145.5400 19526300.0000    30993585.0000 -0.4023  -7854489.1505      -2.1514  -2.1514   2.1312     0.6300
 2026-11-19 151.3200 154.5100 138.3500 138.4700 30063800.0000    31249870.0000 -0.9851 -29617307.9208      -4.8578  -4.8578   3.9714     0.9620
@@ -762,68 +761,69 @@ ex-dates in last 60 days: 2026-10-09 0.06
 2026-11-24 139.5400 140.7500 128.1400 131.5700 28181700.0000    33994500.0000 -0.4560 -12850497.6209      -9.0991  -9.0991  -3.5926     0.8290
 2026-11-25 122.8400 131.1400 117.8000 130.9300 28713100.0000    34630945.0000  0.9685  27809089.3553      -0.4864  -0.4864  -6.6353     0.8291
 2026-11-27 139.4600 141.8200 132.3200 140.5400 18352700.0000    35249485.0000  0.7305  13407130.3158       7.3398   7.3398   6.5149     0.5207
-2026-11-30 144.7000 148.2300 141.7800 144.9300 33880400.0000    34065720.0000 -0.0233   -787916.2791       3.1237   3.1237   2.9600     0.9946
-CVD10=-35,389,433
-VWAP10 = 139.0840; Close vs VWAP 4.20%
-Volume ratio = 33,880,400 / 34,065,720.0 = 0.9946
-UDVR10 (adjusted classification): up 4 vol 116,242,100 | down 6 vol 170,203,800 | ratio 0.6830 selling-dominated
-VT5/20 = 0.8883 quieter than usual; 5-bar chg raw 18.5231% adj 18.5231%
-ATR14 (Wilder) = 15.6257; last 14 TR: 10.81, 20.14, 13.61, 15.28, 12.72, 10.05, 9.77, 16.16, 17.91, 27.70, 16.60, 13.77, 10.89, 7.69
-ATR14 one-step check: previous ATR14 16.2361; latest TR = max(H-L, |H-prevC|, |L-prevC|) = 7.6900; (13 x 16.2361 + 7.6900) / 14 = 15.6257
-Expected 5-day range = 144.9300 +/- 15.6257*2.236 = 109.9910 - 179.8690
-MACD=-20.4971 Signal=-22.8000 Hist=2.3029; prev hist 1.2425 
-Momentum proxy (substitute only): SMA20 148.5015 -> bearish
-10-bar change raw -7.5466% adj -7.5466%; Divergence: None
-Tenkan=136.1550 Kijun=185.7300 SpanA=254.9250 SpanB=250.9450 | Kumo Below | TK Bearish | Chikou Bearish Unobstructed | score -3 -> Strong Bearish
-Darvas: ceiling 301.2700 on 2026-10-06, floor 265.7900, status Breakdown Below, age 38 bars; crossing day 2026-10-14 (32 bars ago) vol ratio 1.3285 inconclusive
-RS20: stock 20-bar change raw -26.2067% adj -26.2067%
-  ^GSPC: -3.1047% ; RS20 = -23.1020 pts lagging  [^GSPC to 2026-11-30]
-  ^IXIC: -3.7654% ; RS20 = -22.4414 pts lagging  [^IXIC to 2026-11-30]
-  ^DJI: -1.8284% ; RS20 = -24.3783 pts lagging  [^DJI to 2026-11-30]
-  AVGO: -0.5459% ; RS20 = -25.6608 pts lagging  [AVGO to 2026-11-30]
-  NVDA: -25.4545% ; RS20 = -0.7523 pts in line  [NVDA to 2026-11-30]
-52w: high 329.8800 (2026-06-18) low 70.6900 (2026-02-05); from high -56.0658% from low 105.0219% (bars in window 251)
-20-bar HH 192.3100 LL 117.8000; 60-bar HH 301.2700 LL 117.8000; 120-bar HH 329.8800 LL 117.8000
-Levels above: Kijun 185.7300 (+28.15%) | 20-bar high 192.3100 (+32.69%) | Kumo bottom 250.9450 (+73.15%)
-Levels below: VWAP10 139.0840 (-4.03%) | Tenkan 136.1550 (-6.05%) | 20-bar low / 60-bar low / 120-bar low 117.8000 (-18.72%)
-Signals: VWAP 1 Ichimoku -1 MACD 1 CVD -1 -> CONFLICTING (2 bull / 2 bear of 4); Volume Confirmation NOT APPLICABLE; final CONFLICTING
+2026-11-30 144.7000 148.2300 141.7800 144.9300 34094400.0000    34065720.0000 -0.0233   -792893.0233       3.1237   3.1237   2.9600     1.0008
+2026-12-01 149.5200 155.5700 146.7800 153.6700 52612000.0000    33610935.0000  0.5677  29867335.6086       6.0305   6.0305   3.1670     1.5653
+CVD10=5,727,621
+VWAP10 = 140.7171; Close vs VWAP 9.20%
+Volume ratio = 52,612,000 / 33,610,935.0 = 1.5653
+UDVR10 (adjusted classification): up 5 vol 169,068,100 | down 5 vol 146,968,300 | ratio 1.1504 buying-dominated
+VT5/20 = 0.9528 normal; 5-bar chg raw 6.1697% adj 6.1697%
+ATR14 (Wilder) = 15.2696; last 14 TR: 20.14, 13.61, 15.28, 12.72, 10.05, 9.77, 16.16, 17.91, 27.70, 16.60, 13.77, 10.89, 7.69, 10.64
+ATR14 one-step check: previous ATR14 15.6257; latest TR = max(H-L, |H-prevC|, |L-prevC|) = 10.6400; (13 x 15.6257 + 10.6400) / 14 = 15.2696
+Expected 5-day range = 153.6700 +/- 15.2696*2.236 = 119.5273 - 187.8127
+MACD=-18.2845 Signal=-21.8969 Hist=3.6124; prev hist 2.3029 
+Momentum proxy (substitute only): SMA20 147.6145 -> bullish
+10-bar change raw 5.7168% adj 5.7168%; Divergence: None
+Tenkan=136.6850 Kijun=185.7300 SpanA=252.7075 SpanB=250.9450 | Kumo Below | TK Bearish | Chikou Bearish Unobstructed | score -3 -> Strong Bearish
+Darvas: ceiling 301.2700 on 2026-10-06, floor 265.7900, status Breakdown Below, age 39 bars; crossing day 2026-10-14 (33 bars ago) vol ratio 1.3285 inconclusive
+RS20: stock 20-bar change raw -10.3495% adj -10.3495%
+  ^GSPC: -1.8193% ; RS20 = -8.5302 pts lagging  [^GSPC to 2026-12-01]
+  ^IXIC: -1.4475% ; RS20 = -8.9019 pts lagging  [^IXIC to 2026-12-01]
+  ^DJI: -2.0173% ; RS20 = -8.3322 pts lagging  [^DJI to 2026-12-01]
+  AVGO: 6.0919% ; RS20 = -16.4414 pts lagging  [AVGO to 2026-12-01]
+  NVDA: -22.4636% ; RS20 = 12.1142 pts leading  [NVDA to 2026-12-01]
+52w: high 329.8800 (2026-06-18) low 70.6900 (2026-02-05); from high -53.4164% from low 117.3858% (bars in window 251)
+20-bar HH 177.3100 LL 117.8000; 60-bar HH 301.2700 LL 117.8000; 120-bar HH 329.8800 LL 117.8000
+Levels above: 20-bar high 177.3100 (+15.38%) | Kijun 185.7300 (+20.86%) | Kumo bottom 250.9450 (+63.30%)
+Levels below: VWAP10 140.7171 (-8.43%) | Tenkan 136.6850 (-11.05%) | 20-bar low / 60-bar low / 120-bar low 117.8000 (-23.34%)
+Signals: VWAP 1 Ichimoku -1 MACD 1 CVD 1 -> LEAN BULLISH (3 bull / 1 bear of 4); Volume Confirmation CONFIRMS; final LEAN BULLISH
 Calibration (past year): 5d 203/246 = 82.5203% ; 10d 186/241 = 77.1784%
-Outlook: start day 2026-12-01; missing sessions after last bar none; closures none; early closes none
-  Week 1 (to 2026-12-04) d=4.0: 144.9300 +/- 15.6257*2.0 -> 113.6786 - 176.1814
-  Week 2 cumulative (to 2026-12-11) d=9.0: 144.9300 +/- 15.6257*3.0 -> 98.0530 - 191.8070
+Outlook: start day 2026-12-02; missing sessions after last bar none; closures none; early closes none
+  Week 1 (to 2026-12-04) d=3.0: 153.6700 +/- 15.2696*1.732 -> 127.2231 - 180.1169
+  Week 2 cumulative (to 2026-12-11) d=8.0: 153.6700 +/- 15.2696*2.828 -> 110.4877 - 196.8523
 
 --- SCORES (statistics only, not advice: the readings behind the harness's pillars) ---
-Microstructure: MIXED (1 bullish / 2 bearish of 4) - close vs VWAP10 bullish, CVD10 bearish, UDVR10 bearish, divergence/volume trend neutral
-Momentum: MIXED (1 bullish / 2 bearish of 3) - Ichimoku bearish, MACD bullish, RS20 bearish (-23.10 pts vs main benchmark)
-Structure: Darvas Breakdown Below; nearest support -4.03% (0.37 ATRs); nearest resistance +28.15% (2.61 ATRs)
+Microstructure: BULLISH (3 bullish / 0 bearish of 4) - close vs VWAP10 bullish, CVD10 bullish, UDVR10 bullish, divergence/volume trend neutral
+Momentum: MIXED (1 bullish / 2 bearish of 3) - Ichimoku bearish, MACD bullish, RS20 bearish (-8.53 pts vs main benchmark)
+Structure: Darvas Breakdown Below; nearest support -8.43% (0.85 ATRs); nearest resistance +15.38% (1.55 ATRs)
 Broker rating changes, last 14 days: 0 upgrade(s), 0 downgrade(s)
 
 --- WEEKS (last 4) ---
 Week 2026-11-09 bars 5: O 143.75 C 156.76 H 174.53 L 142.25 prevC 141.2 chg raw 11.0198% adj 11.0198% up 2 dn 3 volx 0.9587 CVD 33,435,859 UD 0.9646 pos 0.4495 standout 2026-11-11 V 33,939,800 chg 9.3335% CLV 0.0474
 Week 2026-11-16 bars 5: O 147.56 C 122.28 H 154.51 L 120.56 prevC 156.76 chg raw -21.9954% adj -21.9954% up 1 dn 4 volx 0.9296 CVD -63,793,141 UD 0.2393 pos 0.0507 standout 2026-11-20 V 40,483,400 chg -11.6921% CLV -0.7474
 Week 2026-11-23 bars 4: O 145.97 C 140.54 H 149.98 L 117.8 prevC 122.28 chg raw 14.9329% adj 14.9329% up 2 dn 2 volx 0.8527 CVD 29,191,624 UD 0.9710 pos 0.7067 standout 2026-11-23 V 36,890,300 chg 18.3677% CLV 0.0224
-Week 2026-11-30 bars 1 (incomplete): O 144.7 C 144.93 H 148.23 L 141.78 prevC 140.54 chg raw 3.1237% adj 3.1237% up 1 dn 0 volx 0.9946 CVD -787,916 UD n/a pos 0.4884 standout 2026-11-30 V 33,880,400 chg 3.1237% CLV -0.0233
+Week 2026-11-30 bars 2 (incomplete): O 144.7 C 153.67 H 155.57 L 141.78 prevC 140.54 chg raw 9.3425% adj 9.3425% up 2 dn 0 volx 1.2726 CVD 29,074,443 UD n/a pos 0.8622 standout 2026-12-01 V 52,612,000 chg 6.0305% CLV 0.5677
 
 news_payload:
-NEWS PACK - from the user's own GitHub pipeline (fran8c/stock-data), run 2026-12-01 11:55 SGT. Collected by keyword rules from news feeds (Google News, Bing News, Yahoo Finance): every item is a candidate to check under news_rules D to I.
+NEWS PACK - from the user's own GitHub pipeline (fran8c/stock-data), run 2026-12-02 20:50 SGT. Collected by keyword rules from news feeds (Google News, Bing News, Yahoo Finance): every item is a candidate to check under news_rules D to I.
 Company: Marvell Technology (MRVL on NASDAQ; US) | sector words searched: semiconductor stocks | peers: Broadcom, Nvidia | home index: S&P 500 | region: US/global
-Window: 2026-11-16 to 2026-11-30
+Window: 2026-11-16 to 2026-12-02
 SEARCH LOG
-COMPANY | Google News: "Marvell Technology" OR MRVL (daily, last 30 days kept) | 289 | 181
+COMPANY | Google News: "Marvell Technology" OR MRVL (daily, last 30 days kept) | 312 | 215
 COMPANY | Bing News, 3 queries: "Marvell Technology" OR MRVL; "Marvell Technology" shares OR stock; "Marvell Technology" results OR earnings OR dividend OR guidance (daily, counts combined) | 0 | 0
-COMPANY | Yahoo Finance news feed for MRVL (daily) | 144 | 85
-COMPANY | C5: "Marvell Technology" results date OR ex-dividend date 2026 | 25 | 18
-SECTOR | S1: semiconductor stocks news November 2026 | 25 | 18
-SECTOR | S2: Broadcom Nvidia Marvell Technology shares November 2026 | 25 | 19
-COUNTRY/MACRO | K1: US stock market S&P 500 30 November 2026 | 25 | 14
-COUNTRY/MACRO | K2: US Federal Reserve OR economy OR inflation November 2026 | 25 | 13
-COUNTRY/MACRO | K3: Federal Reserve next policy meeting date 2026 | 25 | 23
-COUNTRY/MACRO | K3: US GDP release date 2026 | 25 | 24
-GLOBAL/REGIONAL | G1: global markets central banks oil November 2026 | 25 | 21
-GLOBAL/REGIONAL | G2: Wall Street markets 30 November 2026 | 25 | 0
-DATE-SPECIFIC | D 2026-11-23: "Marvell Technology" OR "S&P 500" 23 November 2026 | 25 | 21
+COMPANY | Yahoo Finance news feed for MRVL (daily) | 154 | 105
+COMPANY | C5: "Marvell Technology" results date OR ex-dividend date 2026 | 21 | 21
+SECTOR | S1: semiconductor stocks news December 2026 | 25 | 25
+SECTOR | S2: Broadcom Nvidia Marvell Technology shares December 2026 | 25 | 25
+COUNTRY/MACRO | K1: US stock market S&P 500 1 December 2026 | 21 | 21
+COUNTRY/MACRO | K2: US Federal Reserve OR economy OR inflation December 2026 | 25 | 25
+COUNTRY/MACRO | K3: Federal Reserve next policy meeting date 2026 | 25 | 25
+COUNTRY/MACRO | K3: US GDP release date 2026 | 25 | 25
+GLOBAL/REGIONAL | G1: global markets central banks oil December 2026 | 25 | 25
+GLOBAL/REGIONAL | G2: Wall Street markets 1 December 2026 | 25 | 25
+DATE-SPECIFIC | D 2026-11-23: "Marvell Technology" OR "S&P 500" 23 November 2026 | 23 | 23
 DATE-SPECIFIC | D 2026-11-20: "Marvell Technology" OR "S&P 500" 20 November 2026 | 25 | 25
-DATE-SPECIFIC | D 2026-11-24: "Marvell Technology" OR "S&P 500" 24 November 2026 | 25 | 22
+DATE-SPECIFIC | D 2026-11-24: "Marvell Technology" OR "S&P 500" 24 November 2026 | 25 | 25
 ITEMS
 COMPANY | 2026-11-17 | Marvell Technology (MRVL) Adds Three Directors After AI Memory Reveal At SC26 | Yahoo! Finance Canada | https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-adds-three-191207405.html | SINGLE-SOURCE | NEW/RECYCLED not checked | MANAGEMENT; reaction day 2026-11-17: chg +2.33%, gap +3.33%, vol 0.89x BIG MOVE; Marvell Technology (NasdaqGS:MRVL) unveiled new memory and connectivity solutions for AI and high performance computing at Supercomputing 2026. The company introduced what it described as industry first photonics based HBM class memory appliances aimed at easing AI memory bottlenecks. Marvell announced three new independent directors with semiconductor, finance, and talent ... | none stated
 COMPANY | 2026-11-17 | Marvell Technology stock falls 6% as chip selloff deepens after Nvidia CEO exit | Crypto Briefing | https://news.google.com/rss/articles/CBMidEFVX3lxTE5sbkZBeVVCeUJOREVkZnQyY2dKN08zMElwbjFmQm9zaC1pakd2UGpvLXc0R0VNTEZtSjc1Nl83cXktWkltUTM0d0xDQkhXd0lZdGFab1lMODBJOGk2Rk12NEQ2b09kdVJnVGhoazExbXVEOGFZ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | MANAGEMENT; reaction day 2026-11-17: chg +2.33%, gap +3.33%, vol 0.89x BIG MOVE; headline only (no summary in the feed; open the link before relying on it) | none stated
@@ -835,39 +835,38 @@ COMPANY | 2026-11-19 | Credo Technology Stock Jumps After Reaching Major Patent 
 COMPANY | 2026-11-20 | Lumentum’s CEO Admits “Shareholders Are Not Happy” About the Marvell Deal | 24/7 Wall St. | https://247wallst.com/investing/2026/11/20/lumentums-ceo-admits-shareholders-are-not-happy-about-the-marvell-deal/ | SINGLE-SOURCE | NEW/RECYCLED not checked | DEAL; reaction day 2026-11-20: chg -11.69%, gap -4.03%, vol 1.28x BIG MOVE; A fixed exchange ratio chained Lumentum to Marvell's slide, and now the CEO is courting angry investors. Three upcoming events could decide whether his promise of a stronger combined company holds up or unravels. | none stated
 COMPANY | 2026-11-21 | Marvell Technology (MRVL) Shares Plunge Nearly 11% Amid Tech Sec | GuruFocus | https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ3RkM2Nwd2pYb1VXS1dkLTFEWjMtVVJ5UEJuSHB3dEVTZ0RlbEZQRFIySTI1NXFqUHhleURlVkZ4dmVLcTZQUDBoRUhra2tNZnZ3NzJzNlU3aHJZVkcxZjlERkZLNW9NbWRKQkhMQzEyOWVvVUNlZFBOMlVPdmxBb1M1QzNLY0Z3WFc2cUQxZ1h6UXJXeV8xMzJYYUxSTmw4OEF4VzN3a1dwSzhRNE8yZA?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | REGULATORY / LEGAL; reaction day 2026-11-23: chg +18.37%, gap +19.37%, vol 1.12x BIG MOVE; headline only (no summary in the feed; open the link before relying on it) | none stated
 COMPANY | 2026-11-21 | Marvell's $115 Billion Lumentum Deal Creates a New Valuation Test | GuruFocus.com | https://finance.yahoo.com/technology/articles/marvells-115-billion-lumentum-deal-214112963.html | SINGLE-SOURCE | NEW/RECYCLED not checked | DEAL; reaction day 2026-11-23: chg +18.37%, gap +19.37%, vol 1.12x BIG MOVE; The semiconductor company's pending Lumentum acquisition and data center growth remain central to its investment outlook. | none stated
-COMPANY | 2026-11-23 | Marvell Technology and Lumentum Selloff Raises Questions Over Pending Merger | Benzinga | https://news.google.com/rss/articles/CBMizgFBVV95cUxQUG9rMlpETGVhQUZ2czVXNFdRLUtFb3NQVENUNGNCTksxcUJkTExtMWxtZ0tfVk1tRHJub1NLQWRSd0x0c0JQRU1XZWU0R3pmTDNtQ1FKQ1ROTnMwQzJOSHljNThaRVlLSU1SamZUMHB0bGpXdlBuUjh1X3g2SXFNSElSSDNPWXdyMHJzbGhKczlsOEdYaDltR0kzWlQxVmRSSVEtWmV4YjQ2dXg2Y1ItMENQQnNyS1BPNGE4Y25hNlo3VlFLUTlzVTdCWklFQQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | DEAL; reaction day 2026-11-23: chg +18.37%, gap +19.37%, vol 1.12x BIG MOVE; headline only (no summary in the feed; open the link before relying on it) | none stated
 COMPANY | 2026-11-25 | Form 4 Marvell Technology Inc: Matthew J. Murphy (Director, Chairman of the Board and CEO) For: 22 November | Investing.com Australia | https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNjBJSy1IaGdmYjFRVloyY0xxVjR2VXEtRXpIb0x2enVRSzVla1piZUxlZjAxdTdNamlmQWN2YzlPbWkxTU1iSmExSnFzZDJOU1o5RHR0UkFJTG9wZGc1UXlfcE1aNVl2SXhOZERHUUxLWFVvM2pTZUlsWDlGY3hoUkVpaXd0RnkyMjhsWlNMdTZCWWdyUnczZVlibUdaVS15X2FSb2ZhMjAyNjRIM3paaEhyWGUwcDBlMER0SlZqMXhtMWJsUDAzd1BpSTVvd0Fzal9kN2VIVUhrMXVDTEJxakRMRGp0b3drVnM1NjNYT214T0ll?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | MANAGEMENT; reaction day 2026-11-25: chg -0.49%, gap -6.64%, vol 0.83x BIG MOVE; headline only (no summary in the feed; open the link before relying on it) | none stated
-COMPANY | 2026-11-25 | Marvell Technology Q3 FY2027 earnings conference call | Moomoo | https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMkRTRl80dXdkNF9lWlh0SWVZbXRnel9QdTZlNHBiQWxBM09Hb1NZZXJKbEZncnFHM2R5ekZydXVSQXVNLUkzSGpJTEhfa190eUVSMUF5MGNOWnNxaUlSQkdSVFlNaHJsT29fY1BXUEw4X3ptSERtTDdGbGlOM3htcnlkY19kNTBaVjdiLThHa2h5TmxDQWh4Y1FSeEJzMTBacUJYbERpdjVjc1E?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | RESULTS; reaction day 2026-11-25: chg -0.49%, gap -6.64%, vol 0.83x BIG MOVE; headline only (no summary in the feed; open the link before relying on it) | none stated
 COMPANY | 2026-11-26 | Marvell's Most Important Earnings Call Has Nothing To Do With Earnings (Preview) (NASDAQ:MRVL) | Seeking Alpha | https://news.google.com/rss/articles/CBMirwFBVV95cUxQd3c3VWF1UVNRaVdXNFFEUF9EV2U0NWxFZ0pobDhGWHlTRnNxVkFfOGdOOWZOVUt0YnR3RTlZSFU2NWt1dkNfZE9OWFc2TnF6T19TczBGRFJjX2E4RDROXzViRl9Da1Y0S0NaNDViRzQzNEJKNzJ1cVc0WTFvNm9DQ0RxeHB2TkhDendwbHR5SW5zVjFydWFqc2lPZ0liSHNvM21Ma3ZnQTJNUllHb1pZ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | RESULTS; reaction day 2026-11-27: chg +7.34%, gap +6.51%, vol 0.52x BIG MOVE; headline only (no summary in the feed; open the link before relying on it) | none stated
-COMPANY | 2026-11-29 | Salesforce Could Swing By $17.3 Billion After Earnings | Benzinga | https://news.google.com/rss/articles/CBMizwFBVV95cUxOWGxrUmhJc2dmVks0cVRPRjVVd0pWbE5xcVFsNmFrUFVLREYwNG5zN1gwWFpmanUyRUVCMXRkYXJDdlNQaU5OM1ZEOWdsVnNEV3B0dHZveG1GOWpZRWJHWjlMZVdQMEEzSnZ3VVNCY3ByNTUxQnk0VFdKbXNSY09zd2NfRFg2UmpMWEhpREdtdm1xMjZFNnJZQ2JZeUxpQ18waVJtT3pqNnQ5UGxiRW5TVFIxR2Ntd3pWR0M1UkNndTlnLVhQMzZtWm5kSkNGNGc?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COMPANY | 2026-11-30 | MRVL Stock Quote Price and Forecast | CNN | https://news.google.com/rss/articles/CBMiUEFVX3lxTE40VFZrblZ3RzNzZVM3Y01XNVNTV3hNTGpjbGRhZ1dHUGRSNDMwOVh4VC12Z0FKeDdlOTVxcnlPX25Pb1hYZ3c2RXlJWTVKUzh6?oc=5 | CORROBORATED | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COMPANY | 2026-11-30 | Can Broadcom Sustain Its AI Semiconductor Revenue Momentum Now? | TradingView | https://news.google.com/rss/articles/CBMiugFBVV95cUxPdDV6VmZlZWdEV0Zrem00RGp0dHZ2ZVJvVjBCVEpPeTRGeWtRRXdxc3M2SXNnTkNWNFZJMzEwWDhJWERtT2d5eFROZV9GOXh4QzhVNUdFNXluN3V3UGRRUmdEd1FlOW40ZHAyX01CSllvOTZMaV93WmZ6elI5dkZhVlJpMzM5cjlXTGQxcTR0N0wySkNMd0xtTXpXVGhlYVNTSzVEUEhENmNoX2E0ZHBGYUlzajZWX01nZkE?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COMPANY | 2026-11-30 | Marvell Technology stock rises 9.42% as AI demand signals boost tech sector | scanx.trade | https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT0Q5TDhtb0MweWxkdmFtV3NDZ2h6ZnJ4dWtxUjJjZEFWNFlvTzFvLUQ0Ri1HREw2bFF0OERwcFNiZUliOWJGVjlqZEZ0VGtocTM5NkdMVjk4TkxzOEt2NUIzYmRsMkJZdmlneFNuY1pxZ01TbW9EVzNzN01CZHdkNWVjX1hQRDRxNzdsdVdXX1VveVg0WG5SbVlsUEFybnQtdzRlZEt2WFo0Mmo0SDE0Q2ppZ2Q3NWtnNklRQkFlT3dRcmM?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COMPANY | 2026-11-30 | Marvell Technology Latest Results: Implied volatility jumps to 133.5% | scanx.trade | https://news.google.com/rss/articles/CBMivgFBVV95cUxOXzUxUkVpMzdINDF2Ql92Zl95cHd4UldCY3ZYTklLQUFHcUVMb21pRDhOaEJQQVZvMFdtOTBXVFRLQV9LdTM4UW51eDhOc19HSnQ0Qk01c0cwZkxETVlrOExxRWwzNmRjWDU0bnFzUThKMmw1ZHhYamtZSXFtX0laM2l3Y2VKU3EtOGVyaWxpVWhGUVZibWFpNUd0RjMwQ2I4ZjZoeFczcEdGdVN2Qm1uVkVZaVQ3cUJUQVBfLVB3?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COMPANY | 2026-11-30 | Credo Technology Q2FY26 Results: Analysts eye $531.95M revenue | scanx.trade | https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVjZvajRSLXlwS3F5aWN3Y3BxczE3SU83cGJzQTloWVV5Mm5FOWJ2a01qdkluSVh6a2RvNUh2UlVIMEVlem5wb1dvRXd3SGZRM1lQX1NLNGVJbTd1b25aUGVjRHcxejl4djJGRGVtTlhGcnhtMTNNVHpuNGxaWGZkNDFsRmZpWXhwdWlJaS1BYkZKY0hXMXJmT3J1dy1MdV9fMWYxRmREUzF4TThucVRVRVVVY0hjUzAt?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COMPANY | 2026-12-01 | MRVL Stock Prep: What to Expect From Marvell’s Q3 Earnings | Barchart.com | https://news.google.com/rss/articles/CBMiogFBVV95cUxORjdIMGlPNENRQ1k4RFo4cVhJVG5pQ2ZsZGo3Ulp1b1hXQ3N0T1VLUnlNUjB2c2s5cnRNdHN2cUM0bll5ZFBDeV9ISklXR01BUllER2t1VkRkX1VXVnRJcG95VkZiSjRJRlF3MDJUbkhYUUwyd05RYTBXODVWdlR5ckJTbGhWZ1JjN0lEWjRNekhGemZXazVEZXdJNWhzWXVhT3c?oc=5 | CORROBORATED | NEW/RECYCLED not checked | RESULTS; reaction day not in the data; headline only (no summary in the feed; open the link before relying on it) | none stated
-SECTOR | 2026-11-29 | Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027. | The Motley Fool | https://news.google.com/rss/articles/CBMiygFBVV95cUxONDFyT0FJdTl3enp0ckFRYVM2aVlrS3V6X0xyUzFsMHBKTzZxWFh6UWQ1aFh0Q3Y4TmNKT3JEQk80ZzNTdDFyOS1zQUlsV2pZREloV01YZHBCeFA5eS1hQmo1V0RhUXBzNHJicVcwMktQaGgwd0J1dWVzaTA1MkZQSFhFNWpSREd1bUcxWk5EQkY0d2pqUDdMM0tnYjI2UnpjR2NfUDdUSGExUEhoY0hMR3UzRTRhQzBWNUY4QXlFVzlOUFdCdkZjTWJn?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-SECTOR | 2026-11-30 | Kioxia Shares Rebound Sharply From 80% Decline on Nvidia Collaboration Announcement, Reflecting "Multipolarization" of Semiconductor Market | BigGo Finance | https://news.google.com/rss/articles/CBMidkFVX3lxTE9XcDZEZjVUUjNtQXhFaHdHR3h6aUhPejRvUkhhcnJPR29VLVQ0UGVrY2pRTDYwTXlGYVhQTEhNLTRiUTJMVWx6bXo0bzZGaXlqYVp2RnFESDJwLVV6d215ZnpvNm1TMEkxb2dXcTg4bVV6bVVpbHc?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-SECTOR | 2026-11-30 | Asian Markets Recover As Semiconductor Shares Lift Technology Stocks | DirectorsTalk Interviews | https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQnB5MWVKeUR3LXBZOUVxVWZ3YzVlX1k2T0k4TmRTelY3RGZHS0FPTjEzQnlZRGxZOUhYeWJBbW43R0x0U2VsSE0zVVJGWU5CVjdpMEJULXNaWGNmQ3ZCNEpFck1Ob3NDdlNBd3oxUU9tY1NxNFltekZQOWtkYXltMDJpRmhYajd4bmRCdjR5d3dIYU5OSWwyVzBiWmZBWXdMeFJKamxCbzIwWFhYczNBelJyTFFhRnBCZHY0?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-SECTOR | 2026-11-30 | PHLX Semiconductor Index nears first back-to-ba... | Pluang | https://news.google.com/rss/articles/CBMikAFBVV95cUxOWkM2WEQtanRXQWJKdXk4TUtpaDNYVGlQMFZyazRldlA5d1BFQWZ6WEowc29kLVdxdnd4M0ZFVkI5Wk9tMEJlVjBxSk5hZTdWSWZ6dGhuNU5fQmpVNjA4UE5FeW5MbHVvTTZkTnJ4Y3RUdHhBMUM4eTFvbXU2QnJNOF93TUcyNTF5OFI2YmR4eVU?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-SECTOR | 2026-11-30 | SK Hynix outpaces Samsung with an 8% rally: what are investors betting on? | Invezz | https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLThxbHRTeEY2QUNraUs2WGlLX1Z1UF8zcWhGOWw1Ujg4Nl8ySGpuVjQtNndrTEZIeU5iRFh2UDUyRDJ2VkJKcS1kOFFMUmtmZTByOWt5WHZ1bTUxaXBUS0lLcllZSEV5MWRZRThwLTZ4WFh3Vi1GekVBQWJEb1VXMFNMSXRMbExoWjhRbVlpSnZlRnlNakpGa3lyYlRubHVzbGpUQ3drXzg4RUFLSG5JVFBYWHlfQmpo?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-SECTOR | 2026-11-30 | Why AMD and Intel stocks are climbing nearly 3% in premarket trading | Invezz | https://news.google.com/rss/articles/CBMiswFBVV95cUxNV1Rpc0g4a2ZHdk1Pam1SbHJVc1IxTW1GTVhHbFN0alpYMGl4RTNhQ2sxemNtZnMtU0NfTnUycW9FdTZyeVNrS3RpZ01uNy0zOThUa1FDZ21Sd0dha05WeEhFWXBXMXRaRS15c3NxbXVvalFXdkNQeXlINkY2bDQ5YWVIVWp3cEJwZlVGYURqMW9yS2RjYkI4YUxwNEdDcnczTWMxbVdCVkNpeWx0R2FtcmlzVQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COUNTRY/MACRO | 2026-11-30 | Stock Market News for Nov 30, 2026 | Yahoo Finance Singapore | https://news.google.com/rss/articles/CBMifkFVX3lxTE1kZEVzOWZDY1dscE0zazNCLXptdnFtQ2JubnhycnNXMGR6dDJFLVB1bjV2MW5lclZEUlEwZThoYkY2MlNoXzl2M05EVVBsNFA0V3I1UmRybFYyYUQyWmVPaF9UdEphM1Jqams2aUEwclpGeWw1QjA5VktoT2NGZw?oc=5 | CORROBORATED | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COUNTRY/MACRO | 2026-11-30 | Global Macro and Markets Briefing – 30 November 2026 | FXCM Markets | https://news.google.com/rss/articles/CBMikwFBVV95cUxNeXZyd1kyODI5U2tRbi1vT19mZm5wUTJZYmdXQnZESlhYdnhZNUlNRU1KZXdKOW8xT2NCMTh0TS1wb2J4SS14YzJ3UC1zZEE0aXBPdTNaeHNmM3V6TWNtQXpJN3JjRVBOZjk0a1pRd0paS0RFMFladjJ2S2puWDRZZ0ZoRVRzZmFlQWxjbUtWU2NjNHc?oc=5 | CORROBORATED | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COUNTRY/MACRO | 2026-11-30 | Wall Street Says the Stock Market's Return Will Crush the Long-Term Average in the Next Year | The Motley Fool | https://news.google.com/rss/articles/CBMilgFBVV95cUxNUWpDaWlwOEltYTl2cjFneHZ1dXlQUXRSbDk5bGM5QzNlVHRWNDhyYmNSVEFDem1sbDNMbHo2X1BtRXdEWnQzUXlZTXRaNXJBYWdHS0pkQ0kzWVg0RlhjNDRfdmt0bjR6TGZSVzNYcEIyeV9MbHIxY3pBZEpyeXA1TTEzdHRlZTEtemhYZjRyUzZHZm5aOFE?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COUNTRY/MACRO | 2026-11-30 | Our Top Five Russell 2000 Stocks To Watch In 2027 | The Armchair Trader | https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSzhRYXduRWtPMVVuczFSWk1NWENnRkJYQUJIN2NtR2l0dEJ5N1VVanN2b1REMHpEc29qY1A1a0NHOVFrMmVEbEpVZG1EcExLUFlzWXlkaVZ3T2RtTlZiNEMxTExnVVBGckdKLXQtVnJ1bW8xMTVkUUhhZmlWUk5IM2tsLUt2dnBRQi1SX09WUVZKYWFkRDktZ1otSTNOemk0WVpJZWhQeGQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COUNTRY/MACRO | 2026-11-30 | All three major US stock indices close higher as dip-buyers snap up tech and chip stocks | 联合早报 | https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLWJwenZscVUwRHppVkVSWERMN0hjRnRtdXV0bVFwS2xaMUtPeUdmM05VNURWTDVnNU85RDAyS3Jyc3hjT2ZSSUdaOVFWaWRGUWFfY3hESkhLZDN5eC1RTFlBby1kaWRULTlJNXJsNlg0b3VJTUhNeTR1Mm1MdlhReUR6OUt5YVpDcFlWMjZ3U2V6eTgwVl91cVBLeHRrck1ySlRpOTNaWlBZQWZjbUZKbENWdW9qMWhPMk05eXlOQW4tLXFja2NVZA?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COUNTRY/MACRO | 2026-11-30 | S&P 500 Recovery Tests Whether the November Selloff Has Truly Stabilised | kalkine.ca | https://news.google.com/rss/articles/CBMirAFBVV95cUxPTjlvYmZrbi1TY1pDOFBzTWI1TUFCZmdyakI1YkhQaW41eFVFaVRta21MSHVmaktQbHFxUzJhUFVMd1lVZFV1M0tVdmRqeFF6UXo5cVdrcDVVVmFsNG1yMk13TGVXX0R0emI1S2NwTXI1N0FTLUdjWGdKdE94UWFYeDFTTTRUUnV0NXcwNDRRQTg0b29qNGtDVDNqMWZrS3I1Yy1hNG1obDFfci1N?oc=5 | CORROBORATED | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-GLOBAL/REGIONAL | 2026-11-28 | Plunging Fuel Prices Bring Relief for Drivers and Central Banks | Bloomberg.com | https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFF0a1JMSzd6S0h6Ull2bUUxSmlfTW5NTnp3UnFrRmN2V3ItUnk5NTFuWWtHNlJwMVNMN3NmQkFLVUlqN2pTUmNrY1B6X0p3NkZIcGx3SVhHWV9vV1pnVUsxdEFfeGJJTUotMm4tTDVXUnVKNjNvdVduVF9rUjc1Mjl2TThOaGlPUlZtMXZSOXZsZFU3dHNySF83ZXo0NGpneGlwZWZPbW5sMkRla1FoQlluNW8?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-GLOBAL/REGIONAL | 2026-11-30 | Asian Markets Rebound as Nvidia Faces Scrutiny and Investors Brace for Fed Rate Hikes | Modern Diplomacy | https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQk1YRHhaSzF1X05Ia0NrQ1RhNWY3UTNRc29ENl84b3lrMlo1cmNMLW5fUzZTWkZQNGplcS1RTmpRQ2t5ZkZjdzBkLWQwbkJFMF8zZWMwU2ttV3FKSkt2U1ZYUUNUVnYySnRNc2FMMnpjOFlCMHdkQ0luSDhHWkREemNfUGZuaDJuNGlNQnhtZkpJNFBLSzVKSHNvZTdDR291SDZ0dy12Z1Foby02YXdFWUl3cDJtQmtmTzFqZ2p5R2Nydw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-GLOBAL/REGIONAL | 2026-11-30 | Indian rupee awaits RBI rate call as oil prices, foreign flows stay in focus | Reuters | https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTHhBeFdkSUpDWGRiQkdxLU5CNnQzSzFwRnh1R09aTng2b25GeVJkVzJ0U2tyZ0tfRERwS0FhbndTRV9ZWTFjbVNnN1hUN2M3VmJrVDZJbmZLNUpuRm5fQmtzLWFXX2VsSjFQLXVnSzJWU08ySjQ3Q1lSeVd4NUFxYTZnZk9LTDMyLXZBZlBxWjRjSWstdWxFQzlZWVRyWFJNRGRYMUxxOFY4VTB3b0ZFdmVHeXlYb1V2?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-GLOBAL/REGIONAL | 2026-11-30 | Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint | Reuters | https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY0M5M1o3am1oVU9wUGRWZ09zVGJqR2tWNU44ZG9aSkFBOE5FemE1UnkzT29SS1ZoRjNuS202N1c1djFaX29aMUZyY01SR3VmWjFZZkl6cHZjQTZqNkQ1YUVIdnA3QWdNeHozVzBIbTJHR0dQdkdGRUlrWmdzUUR0cHhCS1ViNTlNYnRhdExWeE04bEdtOUhyNTlRNkpXekN4MGY2MnhrSEhRcjR2NXpYS2VnUmhfODRF?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-GLOBAL/REGIONAL | 2026-11-30 | OPEC+ Uncertainty Leaves the 2027 Oil Supply Outlook in Focus | kalkine.ca | https://news.google.com/rss/articles/CBMingFBVV95cUxPWlQ5cGoxN0RZcVdLcl9LNkNVZHBtNy01eVBkN2xlZmtKbUVPY3BWSE55Um8xN0N0U1E3Q1RxMGZUdUp2bkZ3MnpadVplZWRuOWVaV0Z5SmpMNlgzM3MwS1FTYXZDZHQtUW1hTDRrMEJSN0NjMzZhNFBCTTRWSHVyOEgtdnYzZmJtcS1OdFVVVm5yQzZkbldoSDl0bU5Idw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-GLOBAL/REGIONAL | 2026-11-30 | UAE fuel prices for December 2026 announced | Gulf Business | https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU2x2WEdzMWVKNXlObzJEamgtMUUweG4ySFJkZm9UVTJ5N3ZSWG43ODA2WjJIYXMyYVpCcWNkVFBicGFxRHFMMzI3LXZ3MTlhVEo3UFQzYmNOaHBaaEIySjE1Vy1PR3NpUURMZTE2M2xzNXVrMm9kMWZGbEFwVDduQmMtSUgyZk1h?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COMPANY | 2026-12-01 | MRVL Stock Prep: What to Expect From Marvell’s Q3 Earnings | Barchart.com | https://news.google.com/rss/articles/CBMiogFBVV95cUxORjdIMGlPNENRQ1k4RFo4cVhJVG5pQ2ZsZGo3Ulp1b1hXQ3N0T1VLUnlNUjB2c2s5cnRNdHN2cUM0bll5ZFBDeV9ISklXR01BUllER2t1VkRkX1VXVnRJcG95VkZiSjRJRlF3MDJUbkhYUUwyd05RYTBXODVWdlR5ckJTbGhWZ1JjN0lEWjRNekhGemZXazVEZXdJNWhzWXVhT3c?oc=5 | CORROBORATED | NEW/RECYCLED not checked | RESULTS; reaction day 2026-12-01: chg +6.03%, gap +3.17%, vol 1.57x BIG MOVE; headline only (no summary in the feed; open the link before relying on it) | none stated
+COMPANY | 2026-12-02 | Marvell Technology, Inc. Reports Third Quarter of Fiscal Year 2027 Financial Results and Provides Update on Lumentum Transaction | Business Wire | https://news.google.com/rss/articles/CBMikgJBVV95cUxNTjdJUC1IeGt5U01iTW1rSWRUTnFmXzVTU2V4LXJ2UUJoeVg2X0ZVQUZMbU9qWUVZdTNKN1pLb2pEUV9EWEZhNzNXMHJwdW5LN3AweENkdEFXQ2hVZ0dXM1JYSzJET0NUWjU1ejlRUllGS2RMSU5zekJvdjVreURXVU9IdnA2NjMxRU9UQk9vQXdUTnlNU2k1b01UWGdJT0RURjdHRDd6RXo0LXNzeFo2WWVNQVg4eTZnSGctTkF2cFlYZGpEUWt3OHNSS0N3OWNDLXk4emZMdnVMZmZMVnpqTEVKTHJYaENBamdibFBacEMxaWg5ZUlvZ0JJb25WWVpNQUVxNFdRUEFyZGpjeWFlTkp3?oc=5 | PRIMARY | NEW/RECYCLED not checked | RESULTS; reaction day not in the data; headline only (no summary in the feed; open the link before relying on it) | none stated
+COMPANY | 2026-12-02 | Marvell Technology Q3 27 Earnings Conference Call At 4:30 PM ET | Nasdaq | https://news.google.com/rss/articles/CBMilwFBVV95cUxPSGdfYUZyMWN6NEhUdy0zRzEyelhxdzZNMUo4aEJuOUJMMkFiRXdlVnFsMDhVZ1hNcXJfYXMyei0yekpNWXF2ODZFYTdWMXZXekxQQ3NvUFJXN2s1NG5iaHdZWFhaTEp0VGNoUXVURVZlTHh1dTJ6TWRJbFZlTjBFR044NUNVY2ZJX3hjRjFkZFVhVEQ5NzhJ?oc=5 | CORROBORATED | NEW/RECYCLED not checked | RESULTS; reaction day not in the data; headline only (no summary in the feed; open the link before relying on it) | none stated
+COMPANY | 2026-12-02 | Earnings Calendar and Analysis for This Week (November 30-December 4) | Kiplinger | https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT2JlZjF1QU9yZTBqNVJ4aXJUUjVFMDA4SWxPdEVienI3d2dFcFF4Z3BVNE40LWxmOHV1REljUVFaSFY3X2FrQm1xV2NMYWY3SHRoOFdhMXc2ZWFyZGtYTGV3Ul9lY1htRExZOFpMLXJGRWVRSWU1dTBUcjVSc0lEckdXTEhkck45Ujh3?oc=5 | CORROBORATED | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COMPANY | 2026-12-02 | Marvell Expects Data Center Sales to More Than Double From a Year Ago | Stock Titan | https://news.google.com/rss/articles/CBMioAFBVV95cUxQcl9RZGV6cng3YVVBWVBpSlluQjNOOTVCNW5HTU1iaHRVeTBkYjEyMGczOFoyc3RBa0l5ak5TZDVhc1c2MndwZ01OMldZeWg2bEplWEhwcjJnWkdlaXp0ZlU0dm1KVEh4M0J1WWt3NHV4SEVLbXJ2dkp1aEtwbHRYQm80cHlrZEJ4aW41UThhLWRwa2MtemhXS3RoVERYWjVx?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COMPANY | 2026-12-02 | Form 8K Marvell Technology Inc For: 1 December By Investing.com | Investing.com Canada | https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVTlHelB3NlRibThRUnhEbWQ0cHNCMUp1Q1AzZE9TT0FRUWh3X011bkZZMmxXZEx0SlJ1aHJ3ZlNNNjNfLTNvMWNCeU8wMkppd3ZEd1JkYkE5eXJtWnB2Und5NXBVNmtnR1JOQVlYa0NFQUZwQ1VBYnJQTWpjQjFTUkRtNkpXWDJiZElIQWtiRkRnVTFfeE1wQzlSaEt6VXpFOW9ISVpRN3dJZw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COMPANY | 2026-12-02 | Marvell Stock Falls Even as Its CEO Sees "Over $22 Billion" in Fiscal 2028 Sales | 24/7 Wall St. | https://news.google.com/rss/articles/CBMivgFBVV95cUxOaTBORzhveC1Cd1RFZWpKcXoyOG9peXBhWXJKRUhlV3JUeEMtQXZSN0p6T0p0TklRZmYxckZXdHBqZ2JZY1JtV001aFRQcExaaDRkVHBobTRydG10RjBmTndrNGRDbk1jTloydklncEw4NlpCRElOc25BWktNaWwzVEtGSkRpc2t2UzNwclVjbEdiOFJCenNjRXlrZ3l2clJFQmh5eWZockhjcUpscy0wY2ZIdXlLQk5vS0U0Uy1n?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COMPANY | 2026-12-02 | Marvell Results Q3 FY2027: Outlook Up, Shares Slip | Admirals | https://news.google.com/rss/articles/CBMigAFBVV95cUxNc3FPN2lGZWdzNGl0X21oczdxVjhSSXBkZndGcUZUeDNIUXJad1kyUDF1VjVaWTc0SzNaM0hReHJIY2RJdTdTaUNmS3l6WmNRemlDOXlETkRzR2NmUU1qYktGX0hUSHZ2NHBoMFByS1hKUXNHLVZUaWxmY29wa1NCSQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+SECTOR | 2026-12-02 | TRT vs. DAIO: Which Semiconductor Equipment Stock Is a Better Buy Now? | Zacks Investment Research | https://news.google.com/rss/articles/CBMirAFBVV95cUxPWTJGSm9fdjJ0VjhBR3hRd1JTT3gyZGd0VGYtbFBaUGd0VXIyd0E1TXFKN0UyZ3lHdG8zOXdfUnRWbDlVVGU2azJELUYxU0hOaV9vMXdZSm1ZMmJIbDh6cUxQamtpcTFtalZBbGotR0xpeTZlVzdRZlQ5SjIwWXRjdGREdkE1Sm14QmpQVU93TmV0YklaSGpyZ1JEamM2Y1ZZdzhxSXNUVGppX3ZX?oc=5 | CORROBORATED | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+SECTOR | 2026-12-02 | Nasdaq 100 Rises 1.69% to 27,523.77 as Nvidia, AMD and Other AI Stocks Extend Wall Street Recovery | Kotak Neo | https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFU2aWxBaHFFdjhiY1J2Zm1hN0JOUzFlNWFkNEZqajZkR3V4enNjQWoyZU1ENE90d1hSMU8tZzBqVVJwZ2dWYkc3ekt1akc1aWF3WnZRSENqblJYeGVkbVRYWm1RVmVkRjB3M3Q1X1E1ZzBuckNOQ2xueXNReGdQSGxaMTFTVlpHeDdSOXhwYWRfX3ZHRk1ETVpiaHZuLS1PTWVxRGgtbndpc1M5bUlQeFByYjJBQVpPTXc?oc=5 | CORROBORATED | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+SECTOR | 2026-12-02 | Semiconductor Crash: 3 AI Chip Stocks I'd Buy Instead of Nvidia | The Motley Fool | https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdUVjQktXa3Q1cUdkaklDX0ZBbGhPUnAwZFY5ay02VFpGOW9aRllJOHdHVVpsajBWMjFOZmlmWEx1dlJVS3VBaGMtWmhOWk5xN2NlOVAtVVJRMU1XSEtUNFVTc3hlTXROWVRFTU9aMDFiaUQyUnlrT0Vrakl0eEpYb0kxVUU0SXdnZWtzVWkwR1ZFc3ZBNjdOYVhFbVI5Z1l4b1JMNmtSdnU?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+SECTOR | 2026-12-02 | Billionaire Peter Thiel Recently Dumped Most of His Utility Stocks and Loaded 35% of His Fund Into an Exchange-Traded Fund Betting Big on Artificial Intelligence (AI) Infrastructure | The Motley Fool | https://news.google.com/rss/articles/CBMiwwJBVV95cUxOVFRpUE9JekxDWGEtSkVhRzhFUnc0Z2ItZFR4V3lPVEFkY0RlVElBdENpS2tMSTBPenJtRUtHbk9UOG5qYnVzSnpHNW01RXpCanBubHdCZTlRNjhtRFRSNWpNaXdYWHE1Um5TUGtFUVJPRkJkaGtTVUkxZlRPSWs3VzJSZTlaQ3VKTDU4Zzh2QXA0SC10ejNfRmNyQjh2d1U1d196RUpMNnUxd2N1R0dvc3F3eXJRQUhIX2Y0a2xTSHVfZW5HMGNGeDNLZGlNWVZwVHRnMXg2RTlRRkVvQjZxSjl2b2pyYVIyLVNQNjJLVzdpamhEQzd6UUlhbmswRE80bHpTWlFvTExQYUtaM1dDN2FmbHNJUEV2anlsWjRRTXg0a1NEWGFNWUtnV2dlNmJ2TTRsbzYwNXpMOG5xX2JPRmJMZw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+SECTOR | 2026-12-02 | VanEck Semiconductor ETF downgraded to Sell after 17% bounce | Crypto Briefing | https://news.google.com/rss/articles/CBMifEFVX3lxTFBHczBTZ0JCN28tRXJTcVk3MzhLRVJJaVhNZ2FqUlF4Njd5eHpaVlVDYjNYZkVBWXFtOURRaEdmU2NBRnoxRmcyOE9qSmp4cFhVbk1XOF91Z0NhU0hXaGJHSjhCS3NlVk1sVzZ2UVNkaV9zX1JsOTJaQ0xOTmI?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+SECTOR | 2026-12-02 | Asian Stock Market Today: Kospi Surges Over 3% and Nikkei Rises 2.25% as AI and Semiconductor Stocks Rally | Kotak Neo | https://news.google.com/rss/articles/CBMimAFBVV95cUxOc3F6dXNPN3o3R1J1cnlVNHdqbGFLRzZOY05tQlNTTGJMMGpCbW5pOEo5cDRyaWZqZjFXWVZhWTN2emFtVk5ZS2lIUm9YREpPZ1pzNGw1S2Z2NUhGSzZBcG9Jc2lyZzZGXzJiTHF0b1ZaUnhhRzFGSU5GQlBQaTNkOXZiNTJ0dTl6bFczZEktdnRwTnJJUjY0TA?oc=5 | CORROBORATED | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COUNTRY/MACRO | 2026-12-02 | Did the Markets Just Suddenly Decide the Economy is Great Again? | tastylive | https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXpwQU04U3JOSkpDMW5OcTI4MW0wZm9qLUxqVTRlSXZIc043bTFQU2RQNDBMSVFfbWRZaWZKcldQM0NYaGI5WGo0Ukk4LTNLQkFTT1dnNHBGWmE0UmxFeTZvb25OOU9PQ3VlU0hNbUdqT1oybUxmOWFWQUxhdkswR01GSmx3ak4zeVJuMTA1ellxbER0NU4xbzJLM2NSRkIxLTN4WXdCaw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COUNTRY/MACRO | 2026-12-02 | Stock Market Today: S&P 500 & Nasdaq Rally as Nvidia Gains Over 3% | Coinpaper | https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0hZanZ6Y2F6QWZJQTlval8tZXZkWjVyTUJaZUIza1owS1ZHWndFWmljYVdubjkxWGtETGVPRXBRSkZTYm95RDRmVVJBT2ZxNVdST01uZUVfYk92ZlY1dTJXT1ZXZ2JPY0NxVDlsVm9vMHZMZU4xckhtbURBSnpWTVJNTzBmeTFDd3FpaE5HYVhwNE1nMnQtak1OazJoWEU?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COUNTRY/MACRO | 2026-12-02 | Nasdaq and S&P 500 notch gains as bruised AI trade steadies | Yahoo Finance | https://news.google.com/rss/articles/CBMikgFBVV95cUxQQy1HNEt6VVlpNVMtZ3J0TnItWV9NMngzVzhBUkQ0cktmMWNfSnZZVDRoRjdoQ2ZLTW94djdvd1ZxNzVsbWZ5ZDk5VzVOd2pGaVJHbXBkXzdxaU9fcG1IR1A0N0Z2MDdaeTZ0Nk1fQWtkaEtoLXFhMFJHLTRBNzNZVUtmcmJjeVhLWG15ejBzN3Iwdw?oc=5 | CORROBORATED | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COUNTRY/MACRO | 2026-12-02 | Rocket Companies Joins the S&P 500 on Dec. 4. Should You Buy Before Index Funds Do? | The Motley Fool | https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVlEWGgzZ096VGJHdnhUMFBNd3RQcjdITC1vajIzc1VMa0xxSVlCSmRSUU5CMmM1UHplOWFrU0dqMDBoYUlpSWRkWEhzR1BCQ3BPZmVjSXNvRTdEOUwwUElaSEQtWFB4UGd3czZ4R3JYQWxpOXc3ODJNRlIyZ29WWlpaRlFvdFUydURnWHNIOG9ZeFQ1RkMwQjJlc01IaWlmaTFVNkR2dzhsQWcwUkt3RXRmQWVDUGtVOUJOekhlN2EyU2pxLWc?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COUNTRY/MACRO | 2026-12-02 | S&P 500 & Nasdaq Forecast 2027: BlackRock Turns Bullish on US Stocks | Coinpaper | https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHVucHFVRWFtUDI0b0xRaUQtb3BkRDg1WnBMN0hqWTUyaDVHNHFGVFVOdDZfUEhsa1IwT0pOYzlmZUx4UURrQ25Xb0NIRDZpZW5YWU0ydjhCb2lvZEQzRlhselpLNW1ub0xqZVZnQ19OSElZdE50UjhLZUQ0czduWDJqU01yMnBXR2tmZjZMRGFFdFFWa1BrSk0tT3dIZ282MnlXcw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COUNTRY/MACRO | 2026-12-02 | Could a tech sell-off leave most of the S&P 500 in the green? | The Armchair Trader | https://news.google.com/rss/articles/CBMitgFBVV95cUxORERqTEE5ZDJYSzR6ZlE1RThscUFoUjM1RktiRWpldG5aNnJjak9UMXZwOTRveElrbG4tbk1mUFJPenZpXzVsYTE3Q21sR1RISENXYmtWNTA2TkVLcWhOYkM5Y1dKbmREdFVIX014N29pTlU4cU1rSnpfTHdBSTAybFBLYTV5SG84ZE05WEpTQUtldEMxMUhkWTNvZGcxbXhoaTByaUdxaXhMUi10UVRYNXZMeEE4QQ?oc=5 | CORROBORATED | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+GLOBAL/REGIONAL | 2026-12-02 | Gregor Semieniuk / Stranded Assets, Princely Profits | Phenomenal World | https://news.google.com/rss/articles/CBMifkFVX3lxTE85LTlQX0g1VjdjNm1qX0NTZkMyX1ZrNTR1Z2dSQzNSWU9rcUpyWmFneWFwaWVkTkZPX1lveXBXemg0V3phSi13elRZV1dmRlA3VjBEaTM0ZUpKYVF1MlljdjFKbTMteVRqcW1ibVJBNVhTbXZJbXZEWEZBY0k2QQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+GLOBAL/REGIONAL | 2026-12-02 | Sterling holds near 20-month low ahead of BoE, Fed rate decisions this month | Global Banking & Finance Review | https://news.google.com/rss/articles/CBMilwFBVV95cUxNU2hpMkY0UWlvWTNMaXhib0laOVplcUhZakpaYW81TUFpMTQ1bGdOOXEwTTViOWJ1U0N0UHV5Z3ZsRXZzUkxWcVJxU24yb2R2VHNmREtJVTBxWHM4Q0hDanRHdTM4eGpHQmJvUXdQRHJqMHJqUE02OFdwVVQxNEw1djBmcGxOMnVUb0VVS2FfbDJzcnUzRjRj?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+GLOBAL/REGIONAL | 2026-12-02 | Surveys to guide Russia's next key rate decision after cyberattac | Global Banking & Finance Review | https://news.google.com/rss/articles/CBMinwFBVV95cUxNbVpwN3NHWmNOcmdaenZrcUtYOXl6d0RNQXh6Qzc3MFBLbDEwVnJuSGFfSjF6TXd6N0g5QXczd2wwV1YxOTZ4eXRlRDNIY09mSEc1YWNaM09Sa3pNQ0hrQU1NeFA3cnVhcFRfb0J2MzJ1Mmpfb3kxVHBXcDR2YXdUOWhCYVhiSnJKcGNQWF9UZDJ1cVNWTjJHakEwblZjb3c?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+GLOBAL/REGIONAL | 2026-12-02 | Central Bank of Armenia: exchange rates and prices of precious metals - 02-12-26 | Armenpress | https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OY2dnMW8xbHpmRVhUMVlPVkFHRm1nM0poVlUwYVhGVkh5SlBYd1lPQ0lrTTNuQWNiSTBLQ1BzTE5GamdBeTQ1OHVZRHpQaW9lbEHSAVdBVV95cUxOSlo0VDRQTUljM19xcGdnTGMyc0Z2X1Yxc2RGQ054RmJGZXdPbXpRdDY0Rlp0X3dzdUFnQWNJdVBDRi1nZDVabWJVR3RyYjVfZTMyZEhjYVk?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+GLOBAL/REGIONAL | 2026-12-02 | Rupee drops 55 paise to settle at 92.97 against U.S. dollar | The Hindu | https://news.google.com/rss/articles/CBMirwFBVV95cUxPZTA0OXl1UGxNdlVwMGFXRXk3SVZMT1g4UmpSZ212b2FoUk1mNVdTNTJRdm42RGtrOEtXTldncnpLN2NBM0tOQVY4ejdLNTEwbTlnczZjTnJnOG9NVE9tc2tsZkg2V2tWb2VJZ2pBUlVmOFFKVnFXNVkzVVlQcHp0R3EtT3E5Rjc0U3k2U294R3FCM0lSSFk2TUt3WlpxY3V2b2lvbmZBaEs0dElRbkUw0gG2AUFVX3lxTFBQdklzSmlmN1ZoZGlaZVVLaTI4ZmdDODJ2WFFJTWVmOUNETzZkUlJMOXJSSUs2RDJxVnBTS0RUVzE2RF9zTHlNY2xNUWdncHVtbmFkYlNzdlJuQUlkbXJZaFVfR0tUN2pQNTRiNVpyZW0taUk3NnBGLTFFN0JOMzhvcm9HZGY1M3VRWlpUclk2OVlqZ0E3UVlXdnpiOE14cWUwbFpuNXlCb2tHalNiU3NOVUNJVXJB?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+GLOBAL/REGIONAL | 2026-12-02 | India's Central Bank Adjusts Dollar Support for Oil Refiners | India News Network | https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmJXTGZQQ2NmZHg0RWJSVWZwZnJVLWhSV2NuQ0dnSHhSN2pBYXpJaVpjQm5Zdm1zVmZjYTFjUU5IUWV5X1ZvckdZY1p4UjZtR1NLYkQyd0hKNE9jeE1aNjNYckRNRUtpOVQyTHR6SUZTcUtLZTJHd1FDYnlYS2p0LWE0cmhJQU5BNGMycDRnV2tNMXFpcEdHZ3p0ZDQ2anpp?oc=5 | CORROBORATED | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
 BACKGROUND (up to 2: dated up to 30 days before the window and still in force)
 none collected (the pipeline does not search for background items)
 CATALYSTS (future-dated events)
-2026-12-01 | results release (Yahoo date; estimated if the company has not confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/ | retrieved 2026-12-01
+2027-03-04 | results release (Yahoo date; estimated if the company has not confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/ | retrieved 2026-12-02
 NOT FOUND
 none
 

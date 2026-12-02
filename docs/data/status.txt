@@ -1,8 +1,8 @@
 RUN STATUS: FAILED - see CRITICAL below
-Run time: 2026-12-02 20:25 SGT
+Run time: 2026-12-02 20:50 SGT
 Market data from (each market runs about 5 hours after its close):
-  - SGX: 2026-12-02 20:25 SGT, latest SGX session expected 2026-12-02
-  - US: 2026-12-01 11:55 SGT, latest US session expected 2026-11-30
+  - SGX: 2026-12-02 20:50 SGT, latest SGX session expected 2026-12-02
+  - US: 2026-12-02 20:50 SGT, latest US session expected 2026-12-01
 
 CRITICAL (1): these gaps break the harnesses
   - US 1-year Treasury yield: Treasury (no response after 3 tries (HTTPError)) and FRED (no response after 3 tries (ReadTimeout)) both failed
@@ -28,16 +28,16 @@ GAPS (33): expected, marked NOT RETRIEVED in the files
   - [SGX] U96.SI: 5-year P/E range - no positive annual figures in Yahoo's statements
   - [SGX] Z74.SI: 5-year P/E range - no positive annual figures in Yahoo's statements
   - [SGX] No peers in peers.txt for: BS6.SI, U96.SI, Z74.SI - the harness will suggest some
-  - [US] SPCX: only 118 daily bars (less than a year of history)
-  - [US] SPCX: 5-year P/E range marked UNRELIABLE (covers only 6 months; high above 100 means earnings were near zero in part of the period)
-  - [US] MRVL: 5-year P/E range marked UNRELIABLE (covers only 8 months)
-  - [US] MU: 5-year P/E range marked UNRELIABLE (covers only 26 months; high is 26x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)
+  - [US] SPCX: only 119 daily bars (less than a year of history)
+  - [US] SPCX: 5-year P/E range marked UNRELIABLE (covers only 7 months; high above 100 means earnings were near zero in part of the period)
+  - [US] MRVL: 5-year P/E range marked UNRELIABLE (covers only 9 months)
+  - [US] MU: 5-year P/E range marked UNRELIABLE (covers only 27 months; high is 26x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)
   - [US] NVDA: 5-year P/E range marked UNRELIABLE (high is 17x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)
-  - [US] PLTR: 5-year P/E range marked UNRELIABLE (covers only 34 months; high is 6x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)
+  - [US] PLTR: 5-year P/E range marked UNRELIABLE (covers only 35 months; high is 6x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)
   - [US] No peers in peers.txt for: SPCX, MU, PLTR - the harness will suggest some
   - US real GDP growth y/y: fetch failed (no response after 2 tries (ReadTimeout))
   - US manufacturing PMI (ISM): ISM data is licensed and not on a free feed; add from the ISM release
   - Singapore MAS core inflation: feed not yet connected; see the MAS core inflation page
   - Singapore real GDP growth: feed not yet connected; see SingStat GDP releases
   - Singapore manufacturing PMI (SIPMM): published as a press release, not a data feed
-  - News: 1786 items have no summary (paywall or site blocks automated visits)
+  - News: 1889 items have no summary (paywall or site blocks automated visits)
