@@ -1,5 +1,5 @@
 INDICATOR LEDGER - U11.SI (SGX, SGD) - official figures computed by the pipeline
-as of 2026-12-02 | last bar 2026-12-02 | expected session 2026-12-02 | bars used 1256 | excluded none
+as of 2026-12-04 | last bar 2026-12-02 | expected session 2026-12-03 | bars used 1255 | excluded none
 comparator ^STI ends 2026-12-02 (same as stock)
 comparator D05.SI ends 2026-12-02 (same as stock)
 comparator O39.SI ends 2026-12-02 (same as stock)
@@ -41,7 +41,7 @@ Levels below: Tenkan 35.7000 (-0.86%) | VWAP10 35.6742 (-0.93%) | 20-bar low / 6
   nearest resistance is distant: 3.4 ATRs
 Signals: VWAP 1 Ichimoku -1 MACD 1 CVD -1 -> CONFLICTING (2 bull / 2 bear of 4); Volume Confirmation NOT APPLICABLE; final CONFLICTING
 Calibration (past year): 5d 197/246 = 80.0813% ; 10d 177/241 = 73.444%
-Outlook: start day 2026-12-03; missing sessions after last bar none; closures none; early closes none
+Outlook: start day 2026-12-04; missing sessions after last bar ['2026-12-03']; closures none; early closes none
   Week 1 (to 2026-12-04) d=2.0: 36.0100 +/- 0.6934*1.414 -> 35.0296 - 36.9904
   Week 2 cumulative (to 2026-12-11) d=7.0: 36.0100 +/- 0.6934*2.646 -> 34.1754 - 37.8446
 

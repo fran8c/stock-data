@@ -1,10 +1,10 @@
 {
  "symbol": "BS6.SI",
  "market": "SGX",
- "as_of": "2026-12-02",
- "expected_session": "2026-12-02",
+ "as_of": "2026-12-04",
+ "expected_session": "2026-12-03",
  "last_bar": "2026-12-02",
- "bars_used": 1256,
+ "bars_used": 1255,
  "bars_excluded": [],
  "currency": "SGD",
  "tick": 0.01,
@@ -158,10 +158,12 @@
   "notes": []
  },
  "outlook": {
-  "start_day": "2026-12-03",
+  "start_day": "2026-12-04",
   "week1_end": "2026-12-04",
   "week2_end": "2026-12-11",
-  "missing_sessions": [],
+  "missing_sessions": [
+   "2026-12-03"
+  ],
   "closures": [],
   "early_closes": [],
   "d1": 2.0,

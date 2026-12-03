@@ -1,5 +1,5 @@
 INDICATOR LEDGER - Z74.SI (SGX, SGD) - official figures computed by the pipeline
-as of 2026-12-02 | last bar 2026-12-02 | expected session 2026-12-02 | bars used 1256 | excluded none
+as of 2026-12-04 | last bar 2026-12-02 | expected session 2026-12-03 | bars used 1255 | excluded none
 comparator ^STI ends 2026-12-02 (same as stock)
 ex-dates in last 60 days: 2026-11-30 0.09
 
@@ -36,7 +36,7 @@ Levels above: Kumo bottom / Kijun 4.1575 (+0.42%) | VWAP10 / Tenkan 4.1960 (+1.3
 Levels below: 20-bar low / 60-bar low / 120-bar low / 52-week low 3.9800 (-3.86%)
 Signals: VWAP -1 Ichimoku 0 MACD 1 CVD 1 -> LEAN BULLISH (2 bull / 1 bear of 4); Volume Confirmation NEUTRAL; final LEAN BULLISH
 Calibration (past year): 5d 226/246 = 91.8699% ; 10d 220/241 = 91.2863%
-Outlook: start day 2026-12-03; missing sessions after last bar none; closures none; early closes none
+Outlook: start day 2026-12-04; missing sessions after last bar ['2026-12-03']; closures none; early closes none
   Week 1 (to 2026-12-04) d=2.0: 4.1400 +/- 0.0992*1.414 -> 3.9997 - 4.2803
   Week 2 cumulative (to 2026-12-11) d=7.0: 4.1400 +/- 0.0992*2.646 -> 3.8775 - 4.4025
 

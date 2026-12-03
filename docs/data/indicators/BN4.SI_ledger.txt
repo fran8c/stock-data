@@ -1,5 +1,5 @@
 INDICATOR LEDGER - BN4.SI (SGX, SGD) - official figures computed by the pipeline
-as of 2026-12-02 | last bar 2026-12-02 | expected session 2026-12-02 | bars used 1256 | excluded none
+as of 2026-12-04 | last bar 2026-12-02 | expected session 2026-12-03 | bars used 1255 | excluded none
 comparator ^STI ends 2026-12-02 (same as stock)
 comparator U96.SI ends 2026-12-02 (same as stock)
 comparator C07.SI ends 2026-12-02 (same as stock)
@@ -40,7 +40,7 @@ Levels above: VWAP10 / Tenkan 8.5213 (+0.13%) | Kijun 9.2450 (+8.64%) | 20-bar h
 Levels below: 20-bar low / 60-bar low / 120-bar low / 52-week low 8.0500 (-5.41%)
 Signals: VWAP -1 Ichimoku -1 MACD -1 CVD 1 -> LEAN BEARISH (1 bull / 3 bear of 4); Volume Confirmation NEUTRAL; final LEAN BEARISH
 Calibration (past year): 5d 191/246 = 77.6423% ; 10d 184/241 = 76.3485%
-Outlook: start day 2026-12-03; missing sessions after last bar none; closures none; early closes none
+Outlook: start day 2026-12-04; missing sessions after last bar ['2026-12-03']; closures none; early closes none
   Week 1 (to 2026-12-04) d=2.0: 8.5100 +/- 0.2659*1.414 -> 8.1340 - 8.8860
   Week 2 cumulative (to 2026-12-11) d=7.0: 8.5100 +/- 0.2659*2.646 -> 7.8065 - 9.2135
 

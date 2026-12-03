@@ -1,0 +1,246 @@
+{
+ "symbol": "U11.SI",
+ "market": "SGX",
+ "as_of": "2026-12-04",
+ "expected_session": "2026-12-03",
+ "last_bar": "2026-12-02",
+ "bars_used": 1255,
+ "bars_excluded": [],
+ "currency": "SGD",
+ "tick": 0.01,
+ "main_comparator": "^STI",
+ "comparators": {
+  "^STI": {
+   "last_date": "2026-12-02",
+   "sessions_behind_stock": 0,
+   "rs20_pts": -5.3708,
+   "chg20_pct": -5.6277,
+   "label": "lagging"
+  },
+  "D05.SI": {
+   "last_date": "2026-12-02",
+   "sessions_behind_stock": 0,
+   "rs20_pts": -4.8896,
+   "chg20_pct": -6.1089,
+   "label": "lagging"
+  },
+  "O39.SI": {
+   "last_date": "2026-12-02",
+   "sessions_behind_stock": 0,
+   "rs20_pts": -7.0214,
+   "chg20_pct": -3.9771,
+   "label": "lagging"
+  }
+ },
+ "values": {
+  "date": "2026-12-02",
+  "open": 36.29,
+  "high": 36.45,
+  "low": 36.01,
+  "close": 36.01,
+  "volume": 3289062,
+  "dividend": 0.0,
+  "chg_raw_pct": -0.1387,
+  "chg_pct": -0.1387,
+  "gap_pct": 0.6378,
+  "clv": -1.0,
+  "vol_delta": -3289062.0,
+  "cvd10": -12127362.448,
+  "vwap10": 35.6742,
+  "close_vs_vwap10_pct": 0.9412,
+  "avg_vol20_prior": 4252888.7,
+  "vol_ratio": 0.7734,
+  "up_days10": 6,
+  "down_days10": 4,
+  "up_vol10": 19588160.0,
+  "down_vol10": 15983622.0,
+  "udvr10": 1.2255,
+  "udvr10_label": "buying-dominated",
+  "vt5_20": 0.7231,
+  "vt5_20_label": "quieter than usual",
+  "chg5_raw_pct": 2.3011,
+  "chg5_pct": 2.3011,
+  "chg10_raw_pct": -0.3321,
+  "chg10_pct": -0.3321,
+  "chg20_raw_pct": -10.9985,
+  "chg20_pct": -10.9985,
+  "divergence": "None",
+  "true_range": 0.44,
+  "atr14": 0.6934,
+  "atr14_pct_of_close": 1.9254,
+  "range5_low": 34.4597,
+  "range5_high": 37.5603,
+  "macd": -1.1859,
+  "macd_signal": -1.3222,
+  "macd_hist": 0.1363,
+  "macd_note": "",
+  "sma20": 36.508,
+  "momentum_proxy": "bearish",
+  "hh20": 39.5,
+  "ll20": 34.9,
+  "hh60": 43.75,
+  "ll60": 34.9,
+  "hh120": 45.15,
+  "ll120": 34.9,
+  "high52w": 45.15,
+  "high52w_date": "2026-07-15",
+  "low52w": 33.95,
+  "low52w_date": "2025-12-10",
+  "bars_in_52w_window": 251,
+  "from_high52w_pct": -20.2436,
+  "from_low52w_pct": 6.0677,
+  "tenkan": 35.7,
+  "kijun": 38.355,
+  "span_a": 41.5675,
+  "span_b": 41.575,
+  "kumo_top": 41.575,
+  "kumo_bottom": 41.5675,
+  "price_vs_kumo": "Below",
+  "tk_state": "Bearish",
+  "chikou": "Bearish Unobstructed",
+  "ichimoku_score": -3,
+  "ichimoku_regime": "Strong Bearish",
+  "darvas_ceiling": 45.15,
+  "darvas_ceiling_date": "2026-07-15",
+  "darvas_floor": 41.84,
+  "darvas_status": "Breakdown Below",
+  "darvas_age_bars": 98,
+  "darvas_old_box": true,
+  "darvas_crossing_date": "2026-08-13",
+  "darvas_crossing_bars_ago": 78,
+  "darvas_crossing_vol_ratio": 1.1063,
+  "darvas_crossing_volume_label": "inconclusive",
+  "rs20_STI": -5.3708,
+  "chg20_STI_pct": -5.6277,
+  "STI_close_date": "2026-12-02",
+  "rs20_D05_SI": -4.8896,
+  "chg20_D05_SI_pct": -6.1089,
+  "D05_SI_close_date": "2026-12-02",
+  "rs20_O39_SI": -7.0214,
+  "chg20_O39_SI_pct": -3.9771,
+  "O39_SI_close_date": "2026-12-02",
+  "rs20_main": -5.3708,
+  "rs20_main_label": "lagging",
+  "signal_vwap": 1,
+  "signal_ichimoku": -1,
+  "signal_macd": 1,
+  "signal_cvd": -1,
+  "confluence": "CONFLICTING",
+  "bull_signals": 2,
+  "bear_signals": 2,
+  "signals_available": 4,
+  "volume_confirmation": "NOT APPLICABLE",
+  "confluence_final": "CONFLICTING",
+  "outlook_d1": 2.0,
+  "outlook_week1_low": 35.0296,
+  "outlook_week1_high": 36.9904,
+  "outlook_d2": 7.0,
+  "outlook_week2_low": 34.1754,
+  "outlook_week2_high": 37.8446,
+  "nearest_resistance": 38.355,
+  "nearest_support": 35.7
+ },
+ "reference_levels": {
+  "above": [
+   {
+    "name": "Kijun",
+    "price": 38.355,
+    "dist_pct": 6.5121
+   },
+   {
+    "name": "20-bar high",
+    "price": 39.5,
+    "dist_pct": 9.6918
+   },
+   {
+    "name": "Kumo bottom / Kumo top",
+    "price": 41.5675,
+    "dist_pct": 15.4332
+   }
+  ],
+  "below": [
+   {
+    "name": "Tenkan",
+    "price": 35.7,
+    "dist_pct": -0.8609
+   },
+   {
+    "name": "VWAP10",
+    "price": 35.6742,
+    "dist_pct": -0.9324
+   },
+   {
+    "name": "20-bar low / 60-bar low / 120-bar low",
+    "price": 34.9,
+    "dist_pct": -3.0825
+   }
+  ],
+  "notes": [
+   "nearest resistance is distant: 3.4 ATRs"
+  ]
+ },
+ "outlook": {
+  "start_day": "2026-12-04",
+  "week1_end": "2026-12-04",
+  "week2_end": "2026-12-11",
+  "missing_sessions": [
+   "2026-12-03"
+  ],
+  "closures": [],
+  "early_closes": [],
+  "d1": 2.0,
+  "d2": 7.0,
+  "sqrt_d1": 1.414,
+  "sqrt_d2": 2.646,
+  "week1_low": 35.0296,
+  "week1_high": 36.9904,
+  "week2_low": 34.1754,
+  "week2_high": 37.8446
+ },
+ "calibration_past_year": {
+  "5d_inside": "197",
+  "5d_windows": 246,
+  "5d_share_pct": 80.0813,
+  "10d_inside": "177",
+  "10d_windows": 241,
+  "10d_share_pct": 73.444
+ },
+ "ex_dividends_last_60_days": [],
+ "scores": {
+  "note": "Statistics only: the readings behind the harness's pillars. Not advice; GitHub sets no entries, stops, targets or trade labels. The AI harness does the trade reasoning.",
+  "microstructure": {
+   "label": "MIXED",
+   "bullish": 2,
+   "bearish": 1,
+   "readings": "close vs VWAP10 bullish, CVD10 bearish, UDVR10 bullish, divergence/volume trend neutral"
+  },
+  "momentum": {
+   "label": "MIXED",
+   "bullish": 1,
+   "bearish": 2,
+   "readings": "Ichimoku bearish, MACD bullish, RS20 bearish (-5.37 pts vs main benchmark)"
+  },
+  "structure": {
+   "darvas_status": "Breakdown Below",
+   "darvas_old_box": true,
+   "support_dist_pct": -0.8609,
+   "support_dist_atr": 0.4471,
+   "resistance_dist_pct": 6.5121,
+   "resistance_dist_atr": 3.3821
+  },
+  "ratings_14d": {
+   "upgrades": 0,
+   "downgrades": 1,
+   "items": [
+    {
+     "date": "2026-11-18",
+     "title": "Autonomous Research Downgrades United Overseas Bank to Neutral, Adjusts Price Target to SG$41.50",
+     "source": "marketscreener.com",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVk0yT29RZDFETHJfSDZpWmVZT01YclNBNVN2VkpudkJoXzJ5cW82M1V5OE1KbVhtamc2RENvUG5uMFZTSkg3VngzWjZLa2QzaW1yZGk4MFlCWTZ1Uk40QU5XWmtSMzFyYVpfWDJZTFZVaVZldW9PMUJWQjZWSzNCNVYya3hILS1hUlhmRWhUWDdHRkpmMHR4TGY0UEJUX1hkdDZUbk9jMDJWZXp5Vm9sVFE1QWExWnFaUzNNZHhwaDdVcWZjN2lUSzEzUzlRMUJ1UDQtS2RLQ1NFSHdqSXJKUjl3?oc=5",
+     "direction": -1,
+     "change": "downgrade"
+    }
+   ]
+  }
+ }
+}

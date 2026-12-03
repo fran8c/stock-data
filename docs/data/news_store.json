@@ -720,16 +720,6 @@
   "via": "google",
   "tag": "SINGLE-SOURCE"
  },
- "U11.SI::unitedoverseasbanklimitedu11sistockpricenewsquotehistory": {
-  "ticker": "U11.SI",
-  "date": "2026-11-03",
-  "title": "United Overseas Bank Limited (U11.SI) Stock Price, News, Quote & History",
-  "source": "Yahoo! Finance Canada",
-  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XTkw3NTdJXy16UzBDdkhReUxnV1h6Q1BxcHI3eGFjM0dpRHJVZGhJV2I0OXZsdXN1M2hzWThSSW5CWWJFdlkxZ1d0U21JTkp2WGZ2YQ?oc=5",
-  "summary": "",
-  "via": "google",
-  "tag": "SINGLE-SOURCE"
- },
  "U11.SI::uobshareshitfourmonthlowasq3profitmissesanalystestimates": {
   "ticker": "U11.SI",
   "date": "2026-11-04",
@@ -810,26 +800,6 @@
   "via": "google",
   "tag": "SINGLE-SOURCE"
  },
- "BN4.SI::keppelcompletesvoluntaryliquidationoffourwhollyownedsubsidiaries": {
-  "ticker": "BN4.SI",
-  "date": "2026-11-03",
-  "title": "Keppel completes voluntary liquidation of four wholly owned subsidiaries",
-  "source": "VZ VermögensZentrum",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeS1IMnRNQUszVEE2NVhBaHFwMDh6QkpQT0VtLXVQWmxSbk5xOVU4a21aTWhIZE1teTBhTmdnYVdsUFBZN2lhZlNHM1ZVVHdlVVdNQlc1N0FkeWF4UWpIVkhvUzZwRVQ0U2ZWTFFRS0ZVY0l6QTdtQ0JPYzZVdS05enE2aHR0RzRGb2k2cmE3dUNZQzJyS0hscVE2MDZsTE1NVE9FV0NKRGxoTkdFLWJfTlA3bDFPWEhtN3l2Ul9iemJhZw?oc=5",
-  "summary": "",
-  "via": "google",
-  "tag": "CORROBORATED"
- },
- "BN4.SI::keppelcompletesliquidationoffourwhollyownedsubsidiaries": {
-  "ticker": "BN4.SI",
-  "date": "2026-11-03",
-  "title": "Keppel Completes Liquidation of Four Wholly Owned Subsidiaries",
-  "source": "TipRanks",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOG1ic1hyRnVqMHY4RWtNWUt1V0tOU0JGRFlLYVY1TkRxWFpHYm9lNUNDR05xVlhlYnZDaDVjQVFuemhDVDN5UXJGSjQ5TEtIYXhrTDZqb1RIa2cwZWlSLU9BRXA1MG9haXlndEJ1ZEUxOUQ3Tl9nRkNVb2ZWR0J1cGpDU0hqd3hjN1drOVl0cU9reG93ZnVYbDdrLUF4NkNjdmNUU2dubjZTd0JkMjMzOHZ0VG4?oc=5",
-  "summary": "",
-  "via": "google",
-  "tag": "CORROBORATED"
- },
  "BS6.SI::yangzijiangshipbuildingholdingsltdb8ohaseasonalreturnschart": {
   "ticker": "BS6.SI",
   "date": "2026-11-07",
@@ -898,7 +868,7 @@
   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LMHM0YkpidV9HNl9QSlpjc2xydThoT3VDay0yRjgzeW5HYkRVLUhQY3pQX2gza0t0TXdCVEpESGE4dC1rLXg3VG5ab2ZOaVd2VGpfQXZQYVNPbmVKelBHUmlnRDE?oc=5",
   "summary": "",
   "via": "google",
-  "tag": "CORROBORATED"
+  "tag": "SINGLE-SOURCE"
  },
  "BS6.SI::yangzijiangshipbuildingmarksthirdvlecdeliveryinfivevesselseriesforspchemicals": {
   "ticker": "BS6.SI",
@@ -909,46 +879,6 @@
   "summary": "On November 4, Yangzi Xinfu Shipbuilding, a subsidiary of Yangzijiang Shipbuilding Group, delivered the “ACS SP OCEANUS,” the third 100,000 m³ Very Large Ethane Carrier (VLEC) built for SP Chemicals.",
   "via": "google",
   "tag": "SINGLE-SOURCE"
- },
- "BS6.SI::yangzijiangshipbuildingsgxbs6stockmaybe20belowfairvalue": {
-  "ticker": "BS6.SI",
-  "date": "2026-11-03",
-  "title": "Yangzijiang Shipbuilding (SGX:BS6) Stock May Be 20% Below Fair Value",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/yangzijiang-shipbuilding-sgx-bs6-stock-171557610.html",
-  "summary": "Yangzijiang Shipbuilding (Holdings) has seen its share price climb sharply over several years, so the natural question now is whether the current valuation can be backed up by the cash it is expected to generate. With the stock’s recent pullback after a strong multi year run, investors are increasingly asking ...",
-  "via": "google",
-  "tag": "SINGLE-SOURCE"
- },
- "BS6.SI::samuderashippingsignscontractswithyangzijiangshipbuildingfor3000teunewbuilds": {
-  "ticker": "BS6.SI",
-  "date": "2026-11-03",
-  "title": "Samudera Shipping Signs Contracts with Yangzijiang Shipbuilding for 3,000 TEU Newbuilds",
-  "source": "iMarine",
-  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNQVc0VzRYNWlkY19ueXZmTmpxdWRvUEFGOEpPbUlhOHZFcUFMc01oaDI3R3NYc212Xzc4TWl5aWg0WFAxcUxmVFVZY1QzSFE?oc=5",
-  "summary": "",
-  "via": "google",
-  "tag": "SINGLE-SOURCE"
- },
- "BS6.SI::yangzijiangshipbuildingholdingsltdb8ohmstockpricenewsquoteandhistory": {
-  "ticker": "BS6.SI",
-  "date": "2026-11-03",
-  "title": "Yangzijiang Shipbuilding (Holdings) Ltd (B8O.HM) stock price, news, quote and history",
-  "source": "Yahoo Finance UK",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DTGdLSFJEcHp5dklFNFdOb0RuZzdNZ1lzbm5lNDBBQ2JONk5qMnFkUlh5OXoxUDZXbFczUUF2MXVma0FYWTNtS2xVTEpSdFZoMlg4aUsxZnhISkdCNGJXLXQzUjg?oc=5",
-  "summary": "",
-  "via": "google",
-  "tag": "SINGLE-SOURCE"
- },
- "BS6.SI::yangzijiangshipbuildingholdingsltdbs6siseasonalreturnschart": {
-  "ticker": "BS6.SI",
-  "date": "2026-11-03",
-  "title": "Yangzijiang Shipbuilding (Holdings) Ltd. (BS6.SI) Seasonal returns chart",
-  "source": "Yahoo Finance UK",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ENlY4WmNLdWNXazNzSGFhTTcwV1NRM09xaE1BNklxZkttZGdIa1FQaFFQVTg1d1pDVFF6Y25ta1BOZThRUHpPcDhlVXVMVUdiX0QtcjRzM01jRzczamJERjJrWVU?oc=5",
-  "summary": "",
-  "via": "google",
-  "tag": "CORROBORATED"
  },
  "U96.SI::sembcorpsnew600mwpowerplantstrengthensenergysecurityandpowersai": {
   "ticker": "U96.SI",
@@ -1077,36 +1007,6 @@
   "title": "Singtel stock gains healthcare AI partnership with NUHS, Ericsson",
   "source": "ad-hoc-news.de",
   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTE9HeGQyOW1XSkZ2NzhWeVk3aUd0QVlhcy1WN0FSeWNSdWt2ejFOa2FXYlVtUUR2bndvbjhwUlF6djFHX0dHSWJzTkZJVWdMVzNSV3JXOGdrMTVKTnB1RUI1dEYzc2VOWG8wZDUzdnhfbUx5WlNJNHprWmpmajd4QWlZNHNVUEhsSDZSNzRCbmxuNk5XUnN4bHBGZU1UTGJTY0hpWG10aV93SDZfUnRsV01yUDJZLVBOcVBwUXZ2SG4wSGZ3Wmc?oc=5",
-  "summary": "",
-  "via": "google",
-  "tag": "SINGLE-SOURCE"
- },
- "Z74.SI::dbssingtelormicrosoft3verydifferentstocksforalongtermportfolio": {
-  "ticker": "Z74.SI",
-  "date": "2026-11-03",
-  "title": "DBS, Singtel or Microsoft: 3 Very Different Stocks for a Long-Term Portfolio",
-  "source": "The Smart Investor",
-  "url": "https://sg.news.yahoo.com/dbs-singtel-microsoft-3-very-063000751.html",
-  "summary": "DBS, Singtel and Microsoft offer three very different ways to build a long-term portfolio, combining dividend income, defensive cash flow and global growth potential. The post DBS, Singtel or ...",
-  "via": "google",
-  "tag": "SINGLE-SOURCE"
- },
- "Z74.SI::cgsimaintainsaddand516targetpriceonsingtelwithsupportfrommonetisationeffortsrecoveryinoptus": {
-  "ticker": "Z74.SI",
-  "date": "2026-11-03",
-  "title": "CGSI maintains 'add' and $5.16 target price on Singtel, with support from monetisation efforts, recovery in Optus",
-  "source": "The Edge Singapore",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSm9ia25Ic2JrSkJDS0dXbHY4MkE2cDU4MWw1T1RENDhYaW1SdlpSbWJMZHppZ0xQUFpRNk5Cb2tsV3FoTE13WXA4VlFtQzM1OTcyVGNGRmI4d1NGcWZGRkt3dThURzB0VVVodkRta29kMS1md2FsSXlqRTNJRTBzZlhGOTlNOGc3SmVOeTlKQnNsR3BjVk1velA1VUlKR3VMeVNvYXQxRldRc2UzNlViWnFreFNSN3p0b1hCaHZ0QTk0YzBNdmlEdFBYcw?oc=5",
-  "summary": "",
-  "via": "google",
-  "tag": "SINGLE-SOURCE"
- },
- "Z74.SI::singtelsncstotripleembeddedaiengineerstoover300": {
-  "ticker": "Z74.SI",
-  "date": "2026-11-03",
-  "title": "Singtel’s NCS to triple embedded AI engineers to over 300",
-  "source": "Outsource Accelerator",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11ang2NVNxTGRQSjVEVEt0ZmdzTC1BNXRlc3FzS0lzOHJJZkxsa3pCVndwWlRQX0YwYUx5Zm8zMF9RdUZTRXQ3cC15aVVJLU0xWEcyVGNjNmxna25MeDd3SHpZal9mVGpTUU52eDFmZ080UQ?oc=5",
   "summary": "",
   "via": "google",
   "tag": "SINGLE-SOURCE"
@@ -2691,16 +2591,6 @@
   "via": "bing",
   "tag": "SINGLE-SOURCE"
  },
- "U96.SI::sembcorpstockquotedintuesdayeveningtrading": {
-  "ticker": "U96.SI",
-  "date": "2026-11-03",
-  "title": "Sembcorp stock quoted in Tuesday evening trading",
-  "source": "Ad Hoc News",
-  "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/sembcorp-stock-quoted-in-tuesday-evening-trading/70452591",
-  "summary": "Sembcorp stock traded at 4.04 euros on Lang & Schwarz at 8:24 p.m. CET on Tuesday, November 3, 2026. The quote provides an evening reference for investors following the Singapore-based power and ...",
-  "via": "bing",
-  "tag": "SINGLE-SOURCE"
- },
  "Z74.SI::exstengineeringsingtelexeclowkahoetosucceedtongyewhengasnetlinknbntrustceo": {
   "ticker": "Z74.SI",
   "date": "2026-11-07",
@@ -2791,16 +2681,6 @@
   "via": "bing",
   "tag": "SINGLE-SOURCE"
  },
- "PLTR::palantiristhelatestvictimofinvestorsskyhighearningsexpectations": {
-  "ticker": "PLTR",
-  "date": "2026-11-03",
-  "title": "Palantir is the latest victim of investors' sky-high earnings expectations",
-  "source": "Insider",
-  "url": "https://www.businessinsider.com/palantir-stock-falls-high-earnings-expectations-ai-trade-tech-pltr-2026-11",
-  "summary": "Investors were punishing a slowdown in commercial bookings in the quarter, even as the rest of the tech darling's Q3 report was upbeat on most metrics.",
-  "via": "bing",
-  "tag": "SINGLE-SOURCE"
- },
  "PLTR::laboursettoextendpalantirnhscontractdespitebackbenchpressure": {
   "ticker": "PLTR",
   "date": "2026-11-05",
@@ -2828,16 +2708,6 @@
   "source": "24/7 Wall St.",
   "url": "https://247wallst.com/investing/2026/11/06/palantir-shed-nearly-20-over-12-months-this-wall-street-desk-predicts-76-gains-moving-forward/",
   "summary": "Palantir crushed earnings, raised guidance, and still got hammered while rival software names held their yearly gains. What spooked investors, and which warning signs in the details could decide ...",
-  "via": "bing",
-  "tag": "SINGLE-SOURCE"
- },
- "PLTR::palantirwhyiamfinepaying76xfwdearnings": {
-  "ticker": "PLTR",
-  "date": "2026-11-03",
-  "title": "Palantir: Why I Am Fine Paying 76x FWD Earnings",
-  "source": "Seeking Alpha",
-  "url": "https://seekingalpha.com/article/4961792-palantir-why-i-am-fine-paying-76x-fwd-earnings",
-  "summary": "Palantir Technologies’ commercial revenue, AI platform growth, and raised guidance support a bullish outlook despite valuation. Click here for this PLTR update.",
   "via": "bing",
   "tag": "SINGLE-SOURCE"
  },
@@ -2999,16 +2869,6 @@
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODA3SHVyWWFVVzM5WHRKNHZkUW1jWVFBdWw4YUFla3lyVVVnNk1uOV9DaDZ3OEhVZU81YWZtcGhKQzlRMWYyZm9PeUhSbjNqWlVITkl0VnhuN2NxSmlUbzJRMDlVWlk0LTQxUVZReGgtUjZEbDJ1R3k0alg0Y3J1ejFHUmZCYUMwa182QjNLWnlZa19yRzBz?oc=5",
   "summary": "",
   "via": "google",
-  "tag": "SINGLE-SOURCE"
- },
- "PLTR::hidinginsidepalantirsskyrocketingquarterisaforebodingsignal": {
-  "ticker": "PLTR",
-  "date": "2026-11-03",
-  "title": "Hiding inside Palantir’s skyrocketing quarter is a foreboding signal",
-  "source": "TechCrunch on MSN",
-  "url": "https://www.msn.com/en-us/money/technology/hiding-inside-palantir-s-skyrocketing-quarter-is-a-foreboding-signal/ar-AA2gGZH1",
-  "summary": "Palantir delivered such a huge third-quarter earnings report on Monday that its press release even bragged that the numbers were “crushing consensus expectations.” Yet, retail investors were lukewarm ...",
-  "via": "bing",
   "tag": "SINGLE-SOURCE"
  },
  "SPCX::whyattstockslumpedinoctober": {
@@ -3427,26 +3287,6 @@
   "title": "Underwater Cities and a Moon Landing: 46 Young Artists Picture Singapore’s Future",
   "source": "DANAMIC",
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMi1uRnNZZ3NaNVg4Z3pSNjhpM210cENrMkh2YlMtUnEwY0w4dmtBMWlZMDFqazZDLU1McDJPTkVEaHBrSmNmdkxydXEwc0NyV19zOEVvRDBBcHAzYXRhQXZTLUQ4c1djWlY5b1RfWDJIVW52MUotRldQT2Q2eXNYdnZEc1psUlVldzlpOGZsUHVHOVR6LU92NDR5LUpMSHU1WjB0RVR2dW1BeThNVTJORA?oc=5",
-  "summary": "",
-  "via": "google",
-  "tag": "SINGLE-SOURCE"
- },
- "Z74.SI::singteloffersfreeaipassaccesswithselectedskillsfuturecoursesupdated": {
-  "ticker": "Z74.SI",
-  "date": "2026-11-03",
-  "title": "Singtel offers free AI Pass access with selected SkillsFuture courses *updated*",
-  "source": "HardwareZone Singapore",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeWFmZng5Y2NVMnduUF8teFBEMlNyMHBEckpRNXFUY2JHWVUxaTdIZjByN2tFVWVvVFdfYkU4cFhzZ3Vvbjc2S3gteUJOaWlDWm9MS3R0enRHMlB6b0NGZmZEZVRqWmZxOE1hV2hTTFdhMnVSYzVDenNhZXV1XzhJaUJVdkNOb21YY2k5YVhzRjZaMU9aU25MbjV3alZkMnV0N1RwemwyalBySWxwYTFlN0ozRQ?oc=5",
-  "summary": "",
-  "via": "google",
-  "tag": "SINGLE-SOURCE"
- },
- "Z74.SI::kkrsingteltatagrouptosellsttgdcindiastake": {
-  "ticker": "Z74.SI",
-  "date": "2026-11-03",
-  "title": "KKR, Singtel, Tata Group to sell STT GDC India stake",
-  "source": "ET Datacenters",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT1FydG15aXRKR0VHSTFjRTVBbE84enc4WlBKbTZHUGl6ZGZVYUFfOVpGdjBtNUgzZTV5REhnZTFHWVFRSE9hWGhONFROdlNqa3ZFUTAxZnlKSVY3RklyQ3RPdjY0N19tdEJHNzBzZGcxMWlEZEFXekxGR0paZ2F1d2JmcDBVNWpMdEN2R2Q2TlI5MUxUZkdXenNPZV9YMS0xSEtBUVc5WV9xYTNsNjlmWmZHNVdVbEhZTXJhYTQteVZmNUxtR1owN1RLcFnSAdABQVVfeXFMT2xQZTdKdm9EX1ZNMUR0d3YycWtqZXBvMTRQSXVyWHVsbG44T3JILWNIdGVqMWk4QU5nZVRWS1MyLTM5U2hXYnItUjE5WVpiTUlRQ1RDQ3NXb19jNkhCRzJhOVhhalFPTnhQSXFFMmdJX0pwcXZWWXdpZFloLVBVRWFEb0QtOE13VmJSTVdHc0FwODRMdWkwQ1BsS2FFT1hVQXYtc0gtV1R6dERTRFAxVUxGSUg4ZEpQdDhJWEh6LVk3X1ZmZU95cjVmMlVUUEFlMw?oc=5",
   "summary": "",
   "via": "google",
   "tag": "SINGLE-SOURCE"
@@ -14469,16 +14309,6 @@
   "via": "google",
   "tag": "SINGLE-SOURCE"
  },
- "U11.SI::unitedoverseasbankltduovefq3fy2026tuearningscalltranscript": {
-  "ticker": "U11.SI",
-  "date": "2026-11-03",
-  "title": "United Overseas Bank Ltd. (UOVEF) Q3 FY2026 TU earnings call transcript",
-  "source": "Yahoo Finance",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVndPOHA0dWVoNUlTUzdmUzJtcmZ2S29DLVVtNjcxNWU5ZGJoRnNRR3FieUR1WDNTWTJjdXhGbnJQZDlwcEJJeVFjdFBVRlNJZUo4R2lvWDdqcWpWSzdhSG83RkVHRTVGSDBVRFB4ZTN4QjVCUDRXeEo1ZTBkSlVRUFRLM1VWaWI0aG5QVk12MA?oc=5",
-  "summary": "",
-  "via": "google",
-  "tag": "SINGLE-SOURCE"
- },
  "BN4.SI::keppelcorpltdkep1hmseasonalreturnschartyahoofinance": {
   "ticker": "BN4.SI",
   "date": "2026-11-17",
@@ -16427,16 +16257,6 @@
   "title": "Digital Digest: The Latest Tech News – UOB, ASEAN Market",
   "source": "Wealth Briefing Asia",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbVZVTUQzRnVGblBMcW1yQzJuRWlyZTJpRDJIZ21qNy12NXoydkJZTzh3UFJaQ2llM2dzN0dRX3lZa2s4QjUwb2pGbzM4eFJPX2JqM0kyeTlzbTVMMG9LS1RJMlQzVUhCZEFmRzJHd0pnenlEZ3hlOWpseUpnUVNwNkd1WW1reDVTdjNxaWVrdDYtOE16XzFuZ1JubUlVam53Y1I2R0hFMm43dUlMTVNERnM1Rmx3dmFxSGhmR1F1NFo3UQ?oc=5",
-  "summary": "",
-  "via": "google",
-  "tag": "SINGLE-SOURCE"
- },
- "U11.SI::unitedoverseasbankrecordfeessupported3qearningsasfundingcostscompressedmargins2027niiisexpectedtorise": {
-  "ticker": "U11.SI",
-  "date": "2026-11-03",
-  "title": "United Overseas Bank: Record fees supported 3Q earnings as funding costs compressed margins; 2027 NII is expected to rise",
-  "source": "TradingView",
-  "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQcDB3cThVYnBISWVmbTI5dmQwSWp4QzN1dWx2djJ6T19falNiSlhRX3I1TklOZkZOUVBlNVlnWDRsSjFOZThjaWdSdWlVMkJ1UUpZb0w1TzZxbHk2WFE3Z1lWdlNIeDIxOERoaHBvZC04VlpqMzVuTk0tUWNCZDZ1Zi1iVlNPaGtENjgzSkhhSXJXWHBvMzZlV1hodnRTazVrRUZLXzNTaGVhcXhjaXdGS0FMY0wyWDZQamdOY3k2RzhabHBYa1dINXdpMW9pRFZUSWdvLXdVeHc3U0VIMkdpU25VWTN6VGhieHZ2QUtfNFJ3NWlkai1SNmI3WE5MV1owcXpBZUtHR2d3U2dwOEw1SkxWcFlrbjJ2N0dxaUc3XzhlZTllaHRsRXlWbzVrSFE?oc=5",
   "summary": "",
   "via": "google",
   "tag": "SINGLE-SOURCE"
@@ -21245,16 +21065,6 @@
   "summary": "",
   "via": "google",
   "tag": "CORROBORATED"
- },
- "BN4.SI::keppelplansinvestmentplatformstomobiliseuptousd1billionforvietnamrealestate": {
-  "ticker": "BN4.SI",
-  "date": "2026-11-03",
-  "title": "Keppel plans investment platforms to mobilise up to USD 1 billion for Vietnam real estate",
-  "source": "Prop News Time",
-  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ2gxc1lHNWxFSHptOTFkUi00MkR2Z3YyMHlBb3RlanZuaFdMY1pBeXVoLWQ4VW5MalZWcVJLY19Pa2JpdUhpSmI4ekcxNC1mUnh1ZHZPX201U2RxS0hRWW55UE1pdVVySV9GTEV4QjFsQmdwTmlsU280dmtadUw5MTFSRXl2VmU3bUl1aDNJbjZSeUpCSnVLTUhoM01XSkdjcFgxbnYzX1pXaERCUE5aNnJTRm9INGpCLXNYbGJRSDZTaHhfOEQ0T2pkYTRyTFRUdFA5MEZKd0Y?oc=5",
-  "summary": "",
-  "via": "google",
-  "tag": "SINGLE-SOURCE"
  },
  "SPCX::apollogoldmanlead44billionspacexgpudebtfinancing": {
   "ticker": "SPCX",
@@ -33312,8 +33122,8 @@
   "date": "2026-12-01",
   "title": "OCBC 360 Account boosts interest rates from December 2026",
   "source": "The MileLion",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLXhZQWlGc3VKbFUtWm0tR1Q1MDdaY3BjNGlONnI3d3A4RlZqc2pycTZKSFkwWnc0U2JGeXlYb0h3SXRoTXdEOG9kWlhyOGZnc0xNTFFCUUY2LTBma0JLdEZjMUN6M0pDZFZxZk02em5jbnIwNnJZclBjMEZpeU5ydXd2MHM4Rjd5V1B3RXBsMkxFNEdH?oc=5",
-  "summary": "",
+  "url": "https://milelion.com/2026/12/01/ocbc-360-account-boosts-interest-rates-from-december-2026/",
+  "summary": "From 1 December 2026, the OCBC 360 earns up to 2.75% p.a. on up to S$100,000 with the Salary, Save and Spend bonuses — a nice pairing with the OCBC Rewards Card's 6 mpd promo.",
   "via": "google",
   "tag": "CORROBORATED"
  },
@@ -33602,8 +33412,8 @@
   "date": "2026-12-01",
   "title": "Viettel, Singtel Advance 2,500km VTS Submarine Cable Project with NEC and ACPL",
   "source": "The Fast Mode",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcWsxU2RHVUpNRmh2NUYzbXRWZTNqb2w1cWV3MG9MY2NGUzhkbkJmMktxUmFqY2dZUl9jYmNtY3AwMnVMdUJWNDA1LW1xM1kzeWJ2VUJRaHRnMm82N2didC00VnpDMmxWZzViTl9zZmRKVHZMX3p4UEhia1psRDZxcGQyd2ZVQnM2RlUwVzhVVlB1QWR3cHJVemp5OHBGZVdNU0hXaU9ta0xtaG9PbUxUSEdoNFpWM05pQS15VzhZaEhQY0dvR2ZxU3prd20?oc=5",
-  "summary": "",
+  "url": "https://www.thefastmode.com/technology-solutions/51631-viettel-singtel-advance-2-500km-vts-submarine-cable-project-with-nec-and-acpl",
+  "summary": "The Vietnam-Thailand-Singapore (VTS) submarine cable consortium, led by Viettel and Singtel, signed commercial and construction contracts with NEC Corporation (NEC) and ASEAN Cableship Pte Ltd (ACPL).",
   "via": "google",
   "tag": "SINGLE-SOURCE"
  },
@@ -36502,6 +36312,248 @@
   "url": "https://finance.yahoo.com/technology/ai/articles/nebius-expands-partner-ecosystem-enterprise-133500970.html",
   "summary": "NBIS is expanding the global partner ecosystem to tap rising enterprise AI demand, diversify its customer base and strengthen long-term revenue visibility.",
   "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "O39.SI::stockonthemoveocbcsharesriseondec3onhighvolumetradingandsoragains": {
+  "ticker": "O39.SI",
+  "date": "2026-12-03",
+  "title": "Stock on the move: OCBC shares rise on Dec 3 on high volume trading and SORA gains",
+  "source": "The Straits Times",
+  "url": "https://www.straitstimes.com/business/stock-on-the-move-ocbc-ends-dec-3-higher-on-high-volume-trading",
+  "summary": "While there was no known catalyst for OCBC’s unusually high trading volume, interest in the stock may have been buoyed by a rise in the three-month compounded SORA. Read more at straitstimes.com.",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "O39.SI::ocbcresearchupbeatonsingaporeinvestmentoutlookfavoursbankandsemiconductorstocks": {
+  "ticker": "O39.SI",
+  "date": "2026-12-03",
+  "title": "OCBC Research upbeat on Singapore investment outlook, favours bank and semiconductor stocks",
+  "source": "联合早报",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOU5zbEhDNlk4NzFaTmE5bHViM3ZmZ01Zb1FOUjRDWGpRVFlmS2NONm95WTQtNWVkdFVhUXNUMFJabW9Id0ZZeTRHOXlZMmU5bFoweEc3N3ZCNDEwZFBXRE9kODRsTE85MG9vOWE3al81eXB6VDRVUHljb3I4N1FkczVWN3VTamROSnMzS05DLVFnckN2WjdxVENoTWZUWk9VdldkVnh5RjlfZGVlZXJfU2pzanBqRl9TV2ptUFlaSWZkNzJYMHllMEZjT2VHOXExSUFyNFZMd2lCdVBVemVpZm1zUHhXS2NzR25n?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "O39.SI::forbanksreactiontimemattersasmuchaspreventionwhenitcomestocyberattacksocbctechhead": {
+  "ticker": "O39.SI",
+  "date": "2026-11-27",
+  "title": "For banks, reaction time matters as much as prevention when it comes to cyberattacks: OCBC tech head",
+  "source": "Fortune",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00QjRwNVVBY04tSGpha293S1ZrM1VPYXJKcnQxSG9RZjFjRkpqM0Yxb1F6WDVnanA2UzQ3WmY3WENUSW1hZElzZkFGX0dybm45cFJwaUxTMlZFTVpxWVFoaXVPWGlIQW82RkdlNWU3SFdncXBTVTYxLUZlNlAyTDQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U11.SI::singaporesunitedoverseasbanktobuildheadquartersatvietnamsinternationalfinancialcenter": {
+  "ticker": "U11.SI",
+  "date": "2026-12-02",
+  "title": "Singapore’s United Overseas Bank to build headquarters at Vietnam’s International Financial Center",
+  "source": "VnExpress International",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSEdIQ0s0Um5YdkxTMTJlZ0pLbkp4dlF1RE0tSjR5czlYQ2hGT1VaX2JZSTlOaGlYV2N2dUxvQ1Z1VTJhY0JNSmVCbWIyc0RHaXRZbXRQZjhNa2V2OXN4Vk5hNWNGOHo1aW1mVjlXamlzYW1xZk1OYnlfaG4ybEdZejdleEhQcXFlNUFScUVRQWdfVkRLTlJLRlZQemZTMC13SlRmY29MYnNYSjROV2FXRXlGUllBLWhyUGtfVUJrcE9wbzVETURKQk9ubHIyLUtwaWhBRndxRHpjSDhjcEpBSDJuUkwyN3N3dGVwZ2pqTFE?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U11.SI::dbs3qfy2026netprofitdown5yoyonunfavourableequitytradingconditions": {
+  "ticker": "U11.SI",
+  "date": "2026-11-05",
+  "title": "DBS 3QFY2026 net profit down 5% y-o-y on 'unfavourable' equity trading conditions",
+  "source": "The Edge Singapore",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMXROclZZTU82aUxDWkw1Y0JVRkRMSFp6bm43TVc3Mnd6cm9XZ1NoaC12b2trT0pkOEVvMWMzMFQ4ejdTQ2tBdjNrZUNhcnlZSTJuZHBhVXRGc1NOTEdTQUhMdmFscXFtSVhHNzVqbjZLaWFSdXpQRV8xQjQ5WFVsOUdVM3FPSGxqZTU4NGRXMW9jaUJ0UGRjMkF3czFaSjM2aGRKUW4zNHhCcGpfRlBaZXpRR1lRMVh0anRuLWExMkltZw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U11.SI::oilslipsasriskoffmoodgripsmarkets": {
+  "ticker": "U11.SI",
+  "date": "2026-12-03",
+  "title": "Oil Slips as Risk-Off Mood Grips Markets",
+  "source": "The Wall Street Journal",
+  "url": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-rising-middle-east-tensions-16afefae?siteid=yhoof2&yptr=yahoo",
+  "summary": "Oil fell as markets as a whole embraced a risk-off approach in trading.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "BS6.SI::cmacgmseals3bnmegamaxboxshiporderatyangzijiang": {
+  "ticker": "BS6.SI",
+  "date": "2026-12-02",
+  "title": "CMA CGM seals $3bn megamax boxship order at Yangzijiang",
+  "source": "Lloyd's List",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd0w0RzlhUG5wUmxxN2h2c1BTbVozbFN1S082eUJfVTRiWEprekVNUE5WaXR6LVNYbEotSDdjMGxqcHZvQTg0NlA2eFR1R1ZvWFBhQktJdUtHeVlQaDk3OWNkM3hTZkxacDlveDZIQlA4bkxHdUN2aUtBZEtrbVhwZUtUMzl6WlNnNkZBVENFUFpadlBmWXFj?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U96.SI::sembcorpjointventurebreaksgroundonus480millionhyperscaledatacentreinvietnam": {
+  "ticker": "U96.SI",
+  "date": "2026-12-03",
+  "title": "Sembcorp joint venture breaks ground on US$480 million hyperscale data centre in Vietnam",
+  "source": "The Business Times",
+  "url": "https://www.msn.com/en-sg/news/other/sembcorp-joint-venture-breaks-ground-on-us-480-million-hyperscale-data-centre-in-vietnam/ar-AA2iLAGw",
+  "summary": "SINGAPORE – A joint venture between Singapore’s Sembcorp Development and Vietnam’s BB Holding broke ground on Dec 3 on a hyperscale data centre campus in Ho Chi Minh City, seeking to tap growing ...",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::singaporessembcorpvietnamsbbholdingbreakgroundon480mhochiminhcitydatacenter": {
+  "ticker": "U96.SI",
+  "date": "2026-12-03",
+  "title": "Singapore's Sembcorp, Vietnam's BB Holding break ground on $480M Ho Chi Minh City data center",
+  "source": "TNGlobal",
+  "url": "https://technode.global/2026/12/03/singapores-sembcorp-vietnams-bb-holding-break-ground-on-480m-ho-chi-minh-city-data-center/",
+  "summary": "Singapore's Sembcorp Development and Vietnam's BB Holding broke ground on Thursday on a hyperscale data center campus in Ho Chi Minh City's high-tech park, with an investment of $480 million.",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::sembcorpjointventurebreaksgroundonus480millionhyperscaledatacentrecampusinvietnam": {
+  "ticker": "U96.SI",
+  "date": "2026-12-03",
+  "title": "Sembcorp joint venture breaks ground on US$480 million hyperscale data centre campus in Vietnam",
+  "source": "联合早报",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQUdWMjdKUUxFTEwxSkZVWFdZMm9zY3FBQW1JVGF5Q3VFZTA0QTl2anI0aFloQTBWVzRTU19qbktobXpOWEdVOWRveThCVm5oclEwM2tjS3J1VG5ubFRFNHRUUnM3QldpNnVTOHdyOTdHdWZ1d2Z0LS00QTIzM0tJcndlZWtNaTFhekV4c09vSTJKeUszaGJ1Qzctc05pNjBEZE1tN2Y4ZUQ4LV8zU256MlRsLWlTNXF3aHFTbGpVbWpLR2JGVDdIUll1ZVRpMHlC?oc=5",
+  "summary": "SINGAPORE – A joint venture between Singapore’s Sembcorp Development and Vietnam’s BB Holding broke ground on Dec 3 on a hyperscale data centre campus in Ho Chi Minh City, seeking to tap growing ... [summary from The Business Times]",
+  "via": "google",
+  "borrowed": true,
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::frombatamtochinaandvietnamhowsembcorptooksingaporesindustrialparkplaybookabroad": {
+  "ticker": "U96.SI",
+  "date": "2026-12-03",
+  "title": "From Batam to China and Vietnam: How Sembcorp took Singapore’s industrial park playbook abroad",
+  "source": "The Straits Times",
+  "url": "https://www.msn.com/en-sg/news/other/from-batam-to-china-and-vietnam-how-sembcorp-took-singapore-s-industrial-park-playbook-abroad/ar-AA2iN4PG",
+  "summary": "When Singapore began exporting its industrial development expertise in the 1990s, the proposition was relatively straightforward: Combine the city state’s management capabilities, infrastructural ...",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U96.SI::singaporessembcorpjointventurebreaksgroundon480million60mwdatacenterinhochiminhcity": {
+  "ticker": "U96.SI",
+  "date": "2026-12-03",
+  "title": "Singapore's Sembcorp joint venture breaks ground on $480 million, 60 MW data center in Ho Chi Minh City",
+  "source": "BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UN2VVUy10QWMxV2J2TWhzNVFib054TUo1SVhVUzNMYzlJNHg0emRqTzd5YUp0aFA1bnpNLTJZV25xNy1ycU5qMEplMlZNMUdIdVVmbzhrZklNM2hzM3dkZUZkaWowcm1hWEZmemFfemZMdEd6VWc?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::sembcorpbackedjointventurebreaksgroundon480mlndatacentercomplexinsouthernvietnam": {
+  "ticker": "U96.SI",
+  "date": "2026-12-03",
+  "title": "Sembcorp-backed joint venture breaks ground on $480 mln data center complex in southern Vietnam",
+  "source": "Theinvestor",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYVYwWGhQdmNyakRxZnVsQ0tOVEtvWTF2YW9pVkNBczhpZU1JVGc1dG1GMjYzTmNNN21Ya3E5UUNEeDFpMnBqY1B5dXFoRzBGRU5rOE1kcV9DWklVczBham55OW9oZHlQT1pvUjV0VDYtWWtsTURwc0dBeGZxNlBkYWZFc2pHUUVXLU8taklCazNCVWthQ2ZyLWlVeEtqcXhJaWR3MTlGOWk2d1UybTFIRENBVEtPakFjZ2xFRExOZ0xBQUN1Si1EUQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::sembcorpbackedjvbreaksgroundon480millionvietnamdatacentreproject": {
+  "ticker": "U96.SI",
+  "date": "2026-12-03",
+  "title": "Sembcorp-backed JV breaks ground on $480 million Vietnam data centre project",
+  "source": "TradingView",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcVU1b0pMYkMwNXFlZGZnYVprX2pBcFRRcEhTVllENmE1MzFBUzhGa0lnTUJkUk0xRkd2MFJpMm83dFNpUEpRZEVtM0NDVjVPWUpLNXVKMC14YXF0cWRNc3h6QVljb2lUNUd5Z0dvaElPZlpiMi1WVkZjTlhwMzVFbTBybkVmemtsZjI3TnBjbWVQaUF1TFZ3UFF4TnNvN1J4eUQ4QUlOR3Q1bEthcm9aNkZ6VDZ0bS1NYzFIaWh3VmNqZnZvQmJvd0psNlJWOWxsU1E5U0tSZ2VaenVDSlE?oc=5",
+  "summary": "SINGAPORE – A joint venture between Singapore’s Sembcorp Development and Vietnam’s BB Holding broke ground on Dec 3 on a hyperscale data centre campus in Ho Chi Minh City, seeking to tap growing ... [summary from The Business Times]",
+  "via": "google",
+  "borrowed": true,
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::sembcorpindustriesltdsboaduseasonalreturnschart": {
+  "ticker": "U96.SI",
+  "date": "2026-12-02",
+  "title": "Sembcorp Industries Ltd (SBOA.DU) Seasonal returns chart",
+  "source": "Yahoo Finance UK",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVcWFpS1FrZlE2by0wemh6SlJRQklqWXB2OUdXT09TQWVJM21BZ2dnTjBCZFJYWDVieW80azNWOWEwa2lBR2laQi1LdkJQdHRqX0hlTFlIbFNYQmdidUdiZmJGd3o2Zw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U96.SI::sgmoversfortuesdaysembcorpindwasthetopgainer": {
+  "ticker": "U96.SI",
+  "date": "2026-11-24",
+  "title": "SG Movers for Tuesday: Sembcorp Ind Was the Top Gainer",
+  "source": "Moomoo",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWE1NdFFjXzJEd2FqSUVtVGxRbFMtaldxSjZ6djVYWGxhN0ZEUlJzTjVsWXdGajJwWkxMUjJCcHF1MFlmOVNxd0VqajkwNElNaWNXNTJsVUQ3VDUwQ2FVcFQ5Z21IbUd1Tmo0Q09WRGNzTEpyamFkLVM5R3VUX1pXNHoxY2Z3RzE4VTFWcW0tdEhDcGliVVJ2Rnp6NkxtUQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U96.SI::groundbreakingofstarmasondatacenterwithover480millioninvestmentforai": {
+  "ticker": "U96.SI",
+  "date": "2026-12-03",
+  "title": "Groundbreaking of STARMASON data center with over $480 million investment for AI",
+  "source": "en.vneconomy",
+  "url": "https://en.vneconomy.vn/groundbreaking-of-starmason-data-center-with-over-480-million-investment-for-ai.htm",
+  "summary": "The complex will be constructed in phases to flexibly expand capacity, with the first phase expected to be operational in the first half of 2029, with the ...",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U96.SI::sembcorpandbbholdingbreakgroundon480mhyperscaledatacenterinvietnam": {
+  "ticker": "U96.SI",
+  "date": "2026-12-03",
+  "title": "Sembcorp and BB Holding Break Ground on $480M Hyperscale Data Center in Vietnam",
+  "source": "kucoin",
+  "url": "https://www.kucoin.com/news/flash/sembcorp-and-bb-holding-break-ground-on-480m-hyperscale-data-center-in-vietnam",
+  "summary": "A JOINT venture between Singapore’s Sembcorp Development and Vietnam’s BB Holding broke ground on Thursday (Dec 3) ona hyperscale data centre campus in Ho Chi M ...",
+  "via": "bing",
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::howasingaporebackedindustrialparksetthestandardforvietnamsmanufacturingrise": {
+  "ticker": "U96.SI",
+  "date": "2026-12-03",
+  "title": "How a Singapore-backed industrial park set the standard for Vietnam's manufacturing rise",
+  "source": "CNA",
+  "url": "https://www.channelnewsasia.com/asia/vietnam-singapore-industrial-park-vsip-factory-manufacturing-6601731",
+  "summary": "From a single industrial park in 1996 to more than 30 projects across Vietnam today, the Vietnam-Singapore Industrial Park network has attracted over US$32 billion in investments.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "Z74.SI::singtelwasnottheonetosayidobutstandstobenefitfromthestarhubm1marriage": {
+  "ticker": "Z74.SI",
+  "date": "2026-12-03",
+  "title": "Singtel was not the one to say ‘I do’, but stands to benefit from the StarHub-M1 marriage",
+  "source": "The Business Times",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeVpRUjRCdU43c1lJWVZFVkREcmN0NE9MSXMxZUIzeEh6MVNTMEJOa2lZamw1RVUtQWhMVWVFZEZKWnhiQ2NndGVWaFo3SV9obXE0VDEzU0JyZExsZW9rN1pWUDFaLVdpb2hqZFVTRkFfYUprdkdIYm1PakQxVkp1M2JGZVFaTUl1ZERlUUVmZWQyWEl2M3ZnN0NFUl8tdnBCYW1GV19GQ0FQSzJzQVNkQzZ0TQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "Z74.SI::singtelleadssingaporein5gstandalonespeedsstarhubtakestheleadinquality": {
+  "ticker": "Z74.SI",
+  "date": "2026-12-03",
+  "title": "Singtel leads Singapore in 5G Standalone speeds, StarHub takes the lead in quality",
+  "source": "HardwareZone",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU2k2TmRPc3FsazVnQ3FraEZhUkFwNnJIcU5oa0RleDRyNTZTZlN2M3FGNWlqaFo2WVA3UVEzaTBBMlYyUERYYkhBaXd4emhNNEhjQVItUG1qZjNNNEVsQXkybzg2UG5uVDk1emo5X2kxckhiS2NXTmR6SjNyX2xBZ2FrOGlaX3R1aU5SRU5TQnllNE0?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "Z74.SI::singtelandviettelmovevtssubmarinecablefromblueprinttobuild": {
+  "ticker": "Z74.SI",
+  "date": "2026-12-02",
+  "title": "Singtel and Viettel Move VTS Submarine Cable From Blueprint to Build",
+  "source": "The Futurum Group",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN3RabFplNDdKeUhwU2FIMDM3UzROaU96ZTk2Zm1yd3p4dVpwY3hERXZWcUR0bmotSWdyUzJtUGVLRFZRVTNwU0oxX3l4RlNOVWNrRlZSbUxIeHN5UVNmQnNkY0dEZFNfTHlsSVNMMEY1U1Uzbnc2T3dRUk80ZUVHTmVyVWR2UDBrbC1XWGpLOG9xdmxtUnZ1dHdDckhHcTlPQ0dVX0pB?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "Z74.SI::singtelsharepricetoday": {
+  "ticker": "Z74.SI",
+  "date": "2026-11-28",
+  "title": "Singtel share price today",
+  "source": "JournalArta",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSy16WUxzLWVsWFNBS1l2MXVFcDIwZFM2M3VIc3RRZ3FFMTBBcENrRk1WSVR1MnVaUWIzNnpRNU9BWDBKcDBPZ1F4ejlaWnExMG5RWEh3UkVjOFV1ekJZU0p6VVJVX0NOTGVoWDRZTGZUWVNzYUFwVUtpSi1MVzRtbFlvakJTZTdIdkhKS3Y3aDNHMU0yWmtmTFE4SVZ6U1ZSYnVwVTdXNmFjU1lp?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "Z74.SI::singtelsharepricetodayz74rises188tos433": {
+  "ticker": "Z74.SI",
+  "date": "2026-11-28",
+  "title": "Singtel Share Price Today: Z74 Rises 1.88% to S$4.33",
+  "source": "JournalArta",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdk1FUERtRTF6czJ0VE9BSFNxMW1WemRGRGF4ckpMbHh0ZzhmLTNkTXJzVlRvOTdCN0FrSlNPUHVfcEtsb0o0dENGak1wWUFJVDNiSUhkZzN5eWR5RllNLThqRlczNW1DVDJ2dVlpRGRGV3lEa25IQlVUUmNYY0hpQVBnb3dWWkFNOVA0OFNrSnhfNDdKa0dkd2FLVFlJS0d3V0tB?oc=5",
+  "summary": "",
+  "via": "google",
   "tag": "SINGLE-SOURCE"
  }
 }
