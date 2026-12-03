@@ -1,13 +1,13 @@
-**Rates:** US 1-year NOT RETRIEVED (2026-12-02) | SG 1-year 1.92% (2026-10-15)
+**Rates:** US 1-year NOT RETRIEVED (2026-12-03) | SG 1-year 1.92% (2026-10-15)
 
 **Indices**
 
 | | Last close | Date | 1 day | 1 year |
 |---|---:|---|---:|---:|
 | Straits Times Index | 4,972.75 | 2026-12-02 | -0.5% | +9.6% |
-| S&P 500 | 7,404.20 | 2026-12-01 | +0.8% | +8.4% |
-| Nasdaq Composite | 24,800.05 | 2026-12-01 | +1.3% | +5.9% |
-| Dow Jones Industrial Average | 50,935.33 | 2026-12-01 | +0.2% | +7.3% |
+| S&P 500 | 7,401.26 | 2026-12-02 | -0.0% | +8.1% |
+| Nasdaq Composite | 24,689.01 | 2026-12-02 | -0.4% | +5.3% |
+| Dow Jones Industrial Average | 51,257.32 | 2026-12-02 | +0.6% | +7.0% |
 
 **Watchlist**
 
@@ -20,17 +20,17 @@
 | Yangzijiang Shipbuilding | 4.24 SGD | 2026-12-02 | -0.7% | +25.8% |
 | Sembcorp Industries | 5.45 SGD | 2026-12-02 | -0.9% | -10.2% |
 | Singtel | 4.14 SGD | 2026-12-02 | -0.2% | -12.1% |
-| SpaceX | 137.50 USD | 2026-12-01 | -0.3% | -14.6% * |
-| Marvell Technology | 153.67 USD | 2026-12-01 | +6.0% | +65.4% |
-| Micron Technology | 731.58 USD | 2026-12-01 | +6.0% | +205.5% |
-| Nvidia | 156.67 USD | 2026-12-01 | +2.7% | -13.7% |
-| Palantir | 180.55 USD | 2026-12-01 | +7.2% | +5.8% |
+| SpaceX | 139.87 USD | 2026-12-02 | +1.7% | -13.1% * |
+| Marvell Technology | 153.92 USD | 2026-12-02 | +0.2% | +53.6% |
+| Micron Technology | 719.51 USD | 2026-12-02 | -1.6% | +207.3% |
+| Nvidia | 151.72 USD | 2026-12-02 | -3.2% | -15.5% |
+| Palantir | 183.84 USD | 2026-12-02 | +1.8% | +4.4% |
 
 \* Less than a year of prices: SpaceX since 2026-06-12.
 
-**Biggest 1-day moves:** Palantir +7.2%, Marvell Technology +6.0%, Micron Technology +6.0%
+**Biggest 1-day moves:** Nvidia -3.2%, Palantir +1.8%, SpaceX +1.7%
 
-**Coming up (next 14 days):** 2026-12-02 NVDA ex-dividend
+**Coming up (next 14 days):** 2026-12-17 MU results
 
 Prices are each market's latest close. SGX and US dates can differ because of time zones and holidays.
 
