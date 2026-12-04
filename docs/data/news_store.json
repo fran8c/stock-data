@@ -37627,7 +37627,7 @@
   "url": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html",
   "summary": "Nvidia says CEO Jensen Huang showed his commitment to national security during the his testimony before the Senate Banking Committee.",
   "via": "yahoo",
-  "tag": "SINGLE-SOURCE"
+  "tag": "CORROBORATED"
  },
  "NVDA::nvidiahearingthemoststrikingthingsweheardinjensenhuangscongressionaltestimonytoday": {
   "ticker": "NVDA",
@@ -37937,6 +37937,316 @@
   "url": "https://www.tikr.com/blog/palantirs-revenue-jumped-96-its-bookings-grew-6-februarys-report-has-to-close-that-gap?ref=yahoofinance&tlnk=yf-261203-w556533g",
   "summary": "Key TakeawaysPalantir’s third-quarter revenue rose 96% to $2. 31 billion, and U.",
   "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::shouldyoubuyspacexstockindecember": {
+  "ticker": "SPCX",
+  "date": "2026-12-04",
+  "title": "Should You Buy SpaceX Stock in December?",
+  "source": "Nasdaq",
+  "url": "https://www.fool.com/investing/2026/12/03/should-you-buy-spacex-stock-in-december/",
+  "summary": "SpaceX's AI business is growing at a pace few companies have ever managed.",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::spacexstockheadedto100": {
+  "ticker": "SPCX",
+  "date": "2026-12-03",
+  "title": "SpaceX Stock: Headed to $100?",
+  "source": "Nasdaq",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yeUpNR0ZWdS1WQWU3MDJJZkZjTVJZS1V0VGJOLUxoUDFCeEYyYkhIQS1FWDV5X3FTaHh1clZlUHR2ZHR5NGhyUU5qSl9yemxjUHlENWZPMGJjdTdnQ05jazNmVzdUZw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::spacexspcxstockcouldbeabargainoncashflow": {
+  "ticker": "SPCX",
+  "date": "2026-12-03",
+  "title": "SpaceX (SPCX) Stock Could Be A Bargain On Cash Flow",
+  "source": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNUpyZDVmb2xncHh4MGl4ZW4wZzN2TnZ0clhKZDN6MGxhUzVrZENlMzhBTl9MX2hTczBUSy0wbWVNSkZsWjVpQVRONnI1Qk0tSnFodDhKa0J2QjBiSnBUU3UyeDNid3dWUzFSdFdwZmU2U3N4VnEzMENodHl1cGVxN3hieHY2Qy1adjdVZlFKTE9YV1JGcURobEdZSl8?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::elonmuskeyes95ofteslarevenuefromoptimusandcybercabbutaspacexmergercouldcostinvestorsanalystwarns": {
+  "ticker": "SPCX",
+  "date": "2026-12-04",
+  "title": "Elon Musk Eyes 95% Of Tesla Revenue From Optimus And Cybercab — But A SpaceX Merger Could Cost Investors, Analyst Warns",
+  "source": "Stocktwits",
+  "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-tesla-revenue-optimus-cybercab-spacex-merger-cost-investors-analyst/cN54LNbR9At",
+  "summary": "Analyst Gordon Johnson estimated that a merger could dilute SpaceX holders by 50%, with Tesla contributing just 12% of combined earnings power.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::markcubancrasheselonmusksbitcoinjokewitharealitycheck": {
+  "ticker": "SPCX",
+  "date": "2026-12-04",
+  "title": "Mark Cuban crashes Elon Musk's Bitcoin joke with a reality check",
+  "source": "TheStreet",
+  "url": "https://www.thestreet.com/crypto/markets/mark-cuban-crashes-elon-musks-bitcoin-joke-with-a-reality-check",
+  "summary": "Elon Musk joked that Bitcoin is safe “for now.” Mark Cuban replied with tougher questions and a frank verdict on crypto.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::spacexsorbitaldatacentersgainmomentumbutdoubtspersist": {
+  "ticker": "SPCX",
+  "date": "2026-12-04",
+  "title": "SpaceX's Orbital Data Centers Gain Momentum, But Doubts Persist",
+  "source": "Bisnow",
+  "url": "https://www.bisnow.com/news/national/data-center-development/orbital-data-centers-gain-momentum-but-doubts-persist",
+  "summary": "SpaceX's Nvidia deal and FCC approval for its orbital AI data centers are bringing Elon Musk's vision closer to reality. But questions remain about the payoff.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::earningsbeatmarvelltechnologyincjustbeatanalystforecastsandanalystshavebeenupdatingtheirmodels": {
+  "ticker": "MRVL",
+  "date": "2026-12-04",
+  "title": "Earnings Beat: Marvell Technology, Inc. Just Beat Analyst Forecasts, And Analysts Have Been Updating Their Models",
+  "source": "Moomoo",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcmJ6QkZlbFhkOWJqazNsM2x2djZTMzBvaG9YczM4TkhxR3BVRVEtYXRyZG5PUkQ0Z0RwYWRuRzZRSzNGaEI0dkc3NmxJN204cVRWZ3BROXVrbmtMQkxRT1U0VE05bDMyMHF1VVNaU09OZ0J2SGs1U0RBX2hyR01FOFdZUkVNbktCWDVJS2t0Wk5lMEdFeUlKUzlFOWQtVThKdWN1NTBlVFdmQW4yaWVMcDhB?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::marvellmrvlq32027earningscalltranscript": {
+  "ticker": "MRVL",
+  "date": "2026-12-03",
+  "title": "Marvell (MRVL) Q3 2027 Earnings Call Transcript",
+  "source": "The Motley Fool",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSXdkWVN0RENGZUVkUFFIZ1VMS3l4RWItSFFMN2FRYnlYOGI3cVBhcVVtWkpBWXd3UWpTY0w5WTJfa1J1T1IxbFBsQ0otdHNWTHlxbmlPUzhHWU9ES1lNTHk4VC13TWRoc1N1WjJEWWJCUVhacjNDajhTV0tydnNkTzh6NDNUSVJJcl83VjkzdVI3dnN2UllTQVNSYUxUWVdrMEktYnFWcw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "MRVL::marvelltechnologydefendslumentumdealsees60billionaiconnectivityopportunity": {
+  "ticker": "MRVL",
+  "date": "2026-12-03",
+  "title": "Marvell Technology Defends Lumentum Deal, Sees $60 Billion AI Connectivity Opportunity",
+  "source": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU3ozMklHQTA4RzdQb0lORzBwYm05LXYtazlhUExRR2g0cXJKTUdvR29nbTl0eXZ1cnFjbWJxa1RQNjEzY1VObGVKaVc5Rmt0NUtUOHlJbk1QS1ZiN202MFZ6R0NYTFEzSmNrTm1zejlKdml6VGhIT1l5UEl4YklhMndUWTFSY3IzTC1MWUtiY1hPaUV2M1ZUaElNYzJiMm95SFotaVFCUQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::newforecastshereswhatanalyststhinkthefutureholdsformarvelltechnologyincnasdaqmrvl": {
+  "ticker": "MRVL",
+  "date": "2026-12-03",
+  "title": "New Forecasts: Here's What Analysts Think The Future Holds For Marvell Technology, Inc. (NASDAQ:MRVL)",
+  "source": "Moomoo",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMi04X0xVYWktb1h1Y2FZMFphY01tM0lrRkhFaWdzZ2U2VFFwbW1JMkloTk43MFpCQ0tjR1lKVk8zSWtMU2NIQ081YnVFS3hBNzBJT3R3c2ZUYzJNNmtPX1F3a0QtLUdlVVhVVmlnNUE2N0xHTUtibmNpd2xXYWEtX2x4OUlDT0IxZEZwZktncmNpTW9LMWE3THRlNm5GdWFLYlhZ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::raymondjamesmaintainsmarvelltechnologyatstrongbuylowerspricetargetto280from295": {
+  "ticker": "MRVL",
+  "date": "2026-12-03",
+  "title": "Raymond James maintains Marvell Technology at Strong Buy, lowers price target to $280 from $295",
+  "source": "TradingView",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTkVsa0wxNk1FWnNGNUJGR0puTG13Z25nb2o5Tk9Sc21QRG9pdU5wR1BISFFFSDlwNmZoOXV0VUZ2R3dYbFc5bTUwWGo4SjZJdlNKb2dNSS1sOGN6ajRncU1RVk5mSmxyT3U2aFpsVUdxZlBsN0dtZHZ0QVhINkFiU25VS0R1dnV3ckZnR3pleU5wY0ZQYjl0dGlTa2VEakFhRkFzS3VzekR1X09QY0FNZFVtc18zXzY3NzFIUVI0QzBIc3NSQ0dxU1Jac0JJWDZGV1FSMS03UDV5eFJjMHk3dVh3OHdweXFhaFE?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::ubsadjustspricetargetonmarvelltechnologyto210from200keepsbuyrating": {
+  "ticker": "MRVL",
+  "date": "2026-12-03",
+  "title": "UBS Adjusts Price Target on Marvell Technology to $210 From $200, Keeps Buy Rating",
+  "source": "Moomoo",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSTZtOHJQbWloZUpWS2FlZDkwZURsaUljdld1UEhDQ0hUcjJBVklNdmh4V1BSMFNwbkQyWkxVV2lIYmthWUVwUGhSZHpJZlpIWTVZSWxTcW5oMlROY1lGeklidFN0aDRkTGhOYkxkTGtCM3lQTU5EeFE3Um50VVY1VGpXZTZvUEJwT05mR1ZISTNObHdocWw5NXM5dkdndU5vMTMyQQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::microntechnologynasdaqmustock7gainfollowsgoldmansachsupgradewith75of2027hbmcapacitysold": {
+  "ticker": "MU",
+  "date": "2026-12-04",
+  "title": "Micron Technology (NASDAQ:MU) Stock: 7% Gain Follows Goldman Sachs Upgrade, With 75% of 2027 HBM Capacity Sold",
+  "source": "Kalkine",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMFZseUQwQXdJVzA2c0oxSzF1M0Zlc3hnUDBLbXRjTWpTckhtS25RalNqNERLdjFUVS1KMmNIbHNBeUFzS296ZUtQdzJCQTRORTZTMWxna2lLb216eDNVNi1neXpDWWlRc3ZBVEVfVm5hZUFva0lQRGQ4TVByUEQ2cTljM1J5RnBraDBKemFER0JSdkRXRlBhLUwxYlVzRHpXbV9qbHdPNGJNMjdGX0pXN2R5MHZnYzd4bjI3SkdFTTRmbG1IdE4xOGllWURpbU5EaFFDSzhGSG9uUQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::microntechnologysharesriseaftergoldmansachsupgrade": {
+  "ticker": "MU",
+  "date": "2026-12-04",
+  "title": "Micron Technology Shares Rise After Goldman Sachs Upgrade",
+  "source": "marketscreener.com",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUktkcG9VWl9PVFdyOEdfRnM0Q0E5bWNiR0w4VUd0bVdBSHdsY3Q3UWpjWFNaY0FwclNrY2twZkxMbmRwS3pIWHd4cy1seF9keWxldlJqcXY2UTF3NmhOcGZHX0ZHWVoyM2FidXRQQzYtbHdxcjlhVnJTcFZJUmN4Rmd4dkpIS2M2Tm1uZkJEZG43ekFSN3pFZU5xS21jUHRvcFVmdTBPSmtUVTBmQUVV?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::microntechnologymuusuarewelcomeguys": {
+  "ticker": "MU",
+  "date": "2026-12-04",
+  "title": "$Micron Technology (MU.US)$ u are welcome guys",
+  "source": "Moomoo",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbVM1R0FGanc2M1hkTkhUbmgxT0xGTHZaQ19PS0I0azBjcXRIX1ZoTDZud1RMbFFsTjBhNFY4NzBiVkhhM2dfQnZ6S1d2MFVuQ3VzZC1wWXphMERVcFdPemkwRHJyLVg3eF90ZlAtNTlrZllqWEVST05mQkNoaU50dV9zdkZqd2s2SW90MENHOUFDeklnZDdsSjlBQlI?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::microntechnologynasdaqmurallies7asgoldmansachsliftsitsstanceandhbmsupplysellsoutfor2027": {
+  "ticker": "MU",
+  "date": "2026-12-04",
+  "title": "Micron Technology (NASDAQ:MU) Rallies 7% as Goldman Sachs Lifts Its Stance and HBM Supply Sells Out for 2027",
+  "source": "kalkine.ca",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT2tRdmtkamVzcmhDeUlDZngxUXM3UXc5X0N6RlJncFJwVk1mcEE0YktYRFB6TnVIVGVqNG8zY01RcEJWRXJkM3pGSXdVSmJQcFY5SHhFWEhfQUZUNXRHZWt1dm5KVmNOTkQtNWxNWUtLSVZDUGVQSU1RTXE3c3VzT2pIRGtpclpXSjQ5YzI2SGFseVA3YnFTTk03Ujc5VGNKalcyQVNTYndjVUhGSXZoRmE0cGRtLWx5VFRYSHR5UVNrMlJIa1hGcHAtR1NMUTFJaEZaN2dR?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::bernsteinmaintainsmicrontechnologymuuswithbuyratingmaintainstargetprice1300": {
+  "ticker": "MU",
+  "date": "2026-12-03",
+  "title": "Bernstein Maintains Micron Technology(MU.US) With Buy Rating, Maintains Target Price $1,300",
+  "source": "Moomoo",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb1YtWUVRa3d1S2NJZzc3LWx1YUpxNG5NU1cwOHAyRzRiSGpzN3FNY0tGNm1XY01aU0dBY3ZXa0p2MUUtMEpQR3d1WWNpd0xfVDVBaWNTSlp2MTRPOU9QU2ZrdHRTLWEtNmdlR1BHaEdJWUg5NDcwRlVQWkhoVjdOVDFjS2llZzQ1YmF5SHNyWGU1dnk1bHhTR0JObFZKa2hlRHlPMTdmVUY4LTItX2ZrZC1waXBVSndfQU40?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::howthenvidiaspyscandalrevealedtheaiarmsraceofourtime": {
+  "ticker": "NVDA",
+  "date": "2026-12-04",
+  "title": "How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time",
+  "source": "The New York Times",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QVWpRUTF1Yk5rSk9Md2FhRmR4d2g3QVBpRnZMb05ycnR6TFMzOFhHOWhHVk55SmdiQ1l2MzlkV2U4Y2FXWHNWalZuZHFlVzIwNXQ0TFA4VkY1bnJidGpKRDhDS3d3MTRwVHVDZFp3NV9sTFFhMTBkUGZhbkpmQQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::nvidiaceogrilledoverchipsmugglingallegedspytiesandnationalsecurity": {
+  "ticker": "NVDA",
+  "date": "2026-12-04",
+  "title": "Nvidia CEO grilled over chip smuggling, alleged spy ties and national security",
+  "source": "PBS",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONWZVdVB6ZXNMSThXSERuVnk5NFBjNW1MOVVsRGlvbmc0c3hQeVMzUHl4U2VXSUl6QUFxaWRHY2ZINndKRTN6WG5ZNUtsYTF2T1hkRzBvUURTRm9pOVR0dkFGYlk2ZGdyWmdlVWhjNXJ1eG8xbXVOVFNQMFlhVXR5b3JvMWpUNHdzbTRnODNXamROUWEweEVLRXFfUVl0SkJkc2RjaWpwVlFmQjd2S1JZZw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::thenvidiascandaliselizabethwarrensmoment": {
+  "ticker": "NVDA",
+  "date": "2026-12-04",
+  "title": "The Nvidia scandal is Elizabeth Warren's moment",
+  "source": "Axios",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV1FwLVhOcXRZVkM5TWJBOWxGT2p5UzZLbjQ1Z1NaRVYzRnZRZW5Bd1BlWTBWczR4ZkVtSDRCOU50MTk5a2ZLUXdJWlZ4aDl5WUlJWmhnRlVaZWlyZ3BTcmJYX1lwOFgtSFpqSzF2a1JPZDZfV0hMX05JbG5ySXl4NlNpUDdxVGdocnRGUg?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::fastmoneytraderstalkimpactofjensenhuangshearingonnvidiasstock": {
+  "ticker": "NVDA",
+  "date": "2026-12-04",
+  "title": "'Fast Money' traders talk impact of Jensen Huang's hearing on Nvidia's stock",
+  "source": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNnRpTFNwczFIRU5DQ3VTZDFkbkpmNjdHdDdGTTA1cm9QU3pLWTBFNG9KT2ZtYVdQSVowWjJFUjl3emVrRFlMVVhMeUpuWWZPSHFXMTE5Nnd0djdEanlRcThjUWtReVM3MHcyaHZTVlJFUFNzNWl5aENGSVd4V1BBWFBWclFrVWc2WjJBRzdzZ2QyVUdiZmJXZmhnMGZVNURWNDhWRTRubTVGNVBDLVR0TmNvMkUydw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::transcriptofnvidiaceojensenhuangstestimonybeforethesenatebankingcommittee": {
+  "ticker": "NVDA",
+  "date": "2026-12-04",
+  "title": "Transcript of Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee",
+  "source": "Tech Policy Press",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMjgycmM3MTVFNUZfWWExWEs3a1ZwYU00TlVlc2pkS0VNTmgyc0x0RjcwN041MDFyN3djcGNnZTY5eTFYd3ZjRjcySUQwN3lSMU82dkltVFR2b0JNYnBxeDNPOWdXNS1hcnUwakF0UTZKOTFBVDhqMm5MLWpuTV9FOTZFTnJpNGVRWExReG5hNXV0OVBHdEE5RGl2MnJ5SktsaUdiNEVDVW5uT0x5UHc?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "NVDA::jensenhuangtestimonyshowsnationalsecuritycommitmentnvidiasays": {
+  "ticker": "NVDA",
+  "date": "2026-12-04",
+  "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+  "source": "CNBC on MSN",
+  "url": "https://www.msn.com/en-us/money/markets/jensen-huang-testimony-shows-national-security-commitment-nvidia-says/ar-AA2iPmDE",
+  "summary": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
+  "via": "bing",
+  "tag": "CORROBORATED"
+ },
+ "NVDA::nvidiashuangfacesablisteringsenategrillingyousoldoutyourcountry": {
+  "ticker": "NVDA",
+  "date": "2026-12-03",
+  "title": "Nvidia's Huang faces a blistering Senate grilling: 'You sold out your country'",
+  "source": "The Washington Post on MSN",
+  "url": "https://www.msn.com/en-us/news/other/nvidias-huang-faces-a-blistering-senate-grilling-you-sold-out-your-country/ar-AA2iNAHi",
+  "summary": "Once a fixture in Washington, CEO Jensen Huang endured bipartisan anger as senators questioned his company's oversight and his judgment over an affair with a woman accused of being a Chinese spy.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::congressembracesoversightofnvidiaafteryearsofdeferencetotrump": {
+  "ticker": "NVDA",
+  "date": "2026-12-04",
+  "title": "Congress embraces oversight of Nvidia after years of deference to Trump",
+  "source": "Reuters on MSN",
+  "url": "https://www.msn.com/en-us/news/other/congress-embraces-oversight-of-nvidia-after-years-of-deference-to-trump/ar-AA2iOqRf",
+  "summary": "By Richard Cowan WASHINGTON, Dec 3 (Reuters) - Democrats have promised the return of vigorous oversight of the federal government and corporate America when they take control of Congress in January.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::watchlivejensenhuangconcedesthatnvidiachipshavebeensmuggledduringbruisingcombativesenatehearing": {
+  "ticker": "NVDA",
+  "date": "2026-12-03",
+  "title": "Watch live: Jensen Huang concedes that Nvidia chips have been smuggled during bruising, combative Senate hearing",
+  "source": "The Press Democrat",
+  "url": "https://www.pressdemocrat.com/2026/12/03/jensen-huang-public-testimony/",
+  "summary": "WASHINGTON (AP) — Jensen Huang is set to testify publicly for the first time since being reinstated as Nvidia CEO, appearing Thursday before the Senate Banking Committee following a marathon ...",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::dec3nvidiaceotestifiespresidenttrumpsupportsjensenhuang": {
+  "ticker": "NVDA",
+  "date": "2026-12-03",
+  "title": "Dec. 3: Nvidia CEO testifies, President Trump supports Jensen Huang",
+  "source": "NBC News",
+  "url": "https://www.nbcnews.com/nightly-news-netcast/video/nbc-nightly-news-full-episode-dec-3-274627141721",
+  "summary": "Nvidia CEO Jensen Huang gets bipartisan grilling on Capitol Hill; President Trump signals support for Jensen Huang; Troy Aikman to leave ‘Monday Night Football’; and more on tonight’s broadcast.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::unpackingclaimjensenhuangsaidtrumpadminpushednvidiatosellchipstochinaforcutofprofits": {
+  "ticker": "NVDA",
+  "date": "2026-12-04",
+  "title": "Unpacking claim Jensen Huang said Trump admin pushed Nvidia to sell chips to China for cut of profits",
+  "source": "Snopes on MSN",
+  "url": "https://www.msn.com/en-us/news/other/unpacking-claim-jensen-huang-said-trump-admin-pushed-nvidia-to-sell-chips-to-china-for-cut-of-profits/ar-AA2iOGg6",
+  "summary": "While Huang testified behind closed doors, lawmakers later shared supposedly what he told them.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::trumpbackscongressionalinvestigationintonvidiaceojensenhuang": {
+  "ticker": "NVDA",
+  "date": "2026-12-03",
+  "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+  "source": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+  "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::inresponsetomutaalandconeyespalantirisdangerousthatdoesntmeanbanningitisagoodidea": {
+  "ticker": "PLTR",
+  "date": "2026-12-02",
+  "title": "In response to Mutaal and Cone: Yes, Palantir is dangerous. That doesn’t mean banning it is a good idea.",
+  "source": "The Williams Record",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORFRWdnZ5VXpURWY1bDNiSlJvaGFhLWlWUXJuenFDeWNhUG5BX05SZkYzMDc0eUhhZ2J4c2x3TlhmR0FXNWszS3JTY1BnOWEyaXlGVDVVbWZTdXlfcWhFbU5FcVdJaFA0dGpzOFRSNHA2c3NjRm1Td0dnT0w3WDVwdzg1Yzc5bVk3UEwzTjczRWVrOTJqOUItOC1rWjJkNHIzR3RUNGZ2cFRsaXY0alp1MHlPUTVtcW1LTjlNQjJwdFFOMG42OHQxb0w4Y1FoUnU2aGdqMm8yYmxMeFk?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::whyispalantirtechnologiesstocksurgingtuesdaypalantirtechnologiesnasdaqpltr": {
+  "ticker": "PLTR",
+  "date": "2026-12-02",
+  "title": "Why Is Palantir Technologies Stock Surging Tuesday? - Palantir Technologies (NASDAQ:PLTR)",
+  "source": "Benzinga",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSHoyMWlvczEzRGJoeFoxYVNvUzZwaTU5QXdwRzVLZDBCdmg1azY3WkdDTC0xWFVGLV9zcTVUenpjNXRMMlVlVGJ4OTh0dnhrRlA3em9CTkJadUhnQmxwa01rakJyZkZZTjMyWVZEVXptT2h0LVdURm9YbDk2aVFLYWdlM04yMUFMaEVOYXdKTU12Y2tRM2JZUWFYd29TanBWWEtMLTVSVTZGelIxSExDcw?oc=5",
+  "summary": "",
+  "via": "google",
   "tag": "SINGLE-SOURCE"
  }
 }

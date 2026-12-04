@@ -16,15 +16,15 @@ ex-dates in last 60 days: none
 2026-11-30 131.4400 138.5000 130.0600 137.9200  93963700.0000   105246120.0000  0.8626  81049257.8199       3.2413   3.2413  -1.6094     0.8928
 2026-12-01 139.2000 140.4100 137.2000 137.5000  85992600.0000   103811625.0000 -0.8131 -69919216.8224      -0.3045  -0.3045   0.9281     0.8284
 2026-12-02 135.2500 140.2800 135.2500 139.8700  58239800.0000   103561485.0000  0.8370  48745438.9662       1.7236   1.7236  -1.6364     0.5624
-2026-12-03 138.4600 140.7500 137.7100 138.7400  67577413.0000   102811375.0000 -0.3224 -21784823.9276      -0.8079  -0.8079  -1.0081     0.6573
-CVD10=-74,558,746
-VWAP10 = 133.0309; Close vs VWAP 4.29%
-Volume ratio = 67,577,413 / 102,811,375.0 = 0.6573
-UDVR10 (adjusted classification): up 5 vol 448,010,600 | down 5 vol 501,816,913 | ratio 0.8928 selling-dominated
-VT5/20 = 0.6732 quieter than usual; 5-bar chg raw 8.8669% adj 8.8669%
-ATR14 (Wilder) = 7.8809; last 14 TR: 5.60, 4.98, 4.75, 5.09, 11.79, 12.15, 14.08, 9.83, 15.52, 7.00, 8.44, 3.21, 5.03, 3.04
-ATR14 one-step check: previous ATR14 8.2533; latest TR = max(H-L, |H-prevC|, |L-prevC|) = 3.0400; (13 x 8.2533 + 3.0400) / 14 = 7.8809
-Expected 5-day range = 138.7400 +/- 7.8809*2.236 = 121.1182 - 156.3618
+2026-12-03 138.4100 140.7600 137.7100 138.7400  68495000.0000   102811375.0000 -0.3246 -22232803.2787      -0.8079  -0.8079  -1.0438     0.6662
+CVD10=-75,006,726
+VWAP10 = 133.0370; Close vs VWAP 4.29%
+Volume ratio = 68,495,000 / 102,811,375.0 = 0.6662
+UDVR10 (adjusted classification): up 5 vol 448,010,600 | down 5 vol 502,734,500 | ratio 0.8911 selling-dominated
+VT5/20 = 0.6750 quieter than usual; 5-bar chg raw 8.8669% adj 8.8669%
+ATR14 (Wilder) = 7.8817; last 14 TR: 5.60, 4.98, 4.75, 5.09, 11.79, 12.15, 14.08, 9.83, 15.52, 7.00, 8.44, 3.21, 5.03, 3.05
+ATR14 one-step check: previous ATR14 8.2533; latest TR = max(H-L, |H-prevC|, |L-prevC|) = 3.0500; (13 x 8.2533 + 3.0500) / 14 = 7.8817
+Expected 5-day range = 138.7400 +/- 7.8817*2.236 = 121.1166 - 156.3634
 MACD=-2.0221 Signal=-2.9951 Hist=0.9730; prev hist 0.8158 
 Momentum proxy (substitute only): SMA20 136.2425 -> mixed
 10-bar change raw -3.3171% adj -3.3171%; Divergence: None
@@ -37,17 +37,17 @@ RS20: stock 20-bar change raw 2.0747% adj 2.0747%
 52w high/low: INSUFFICIENT DATA (have 121, need 240)
 20-bar HH 147.6000 LL 112.9300; 60-bar HH 176.4200 LL 112.9300; 120-bar HH 225.6400 LL 104.8300
 Levels above: 20-bar high 147.6000 (+6.39%) | Kumo bottom 153.4050 (+10.57%) | Kumo top 155.9800 (+12.43%)
-Levels below: VWAP10 133.0309 (-4.12%) | Kijun 130.5650 (-5.89%) | Tenkan 127.4000 (-8.17%)
+Levels below: VWAP10 133.0370 (-4.11%) | Kijun 130.5650 (-5.89%) | Tenkan 127.4000 (-8.17%)
 Signals: VWAP 1 Ichimoku -1 MACD 1 CVD -1 -> CONFLICTING (2 bull / 2 bear of 4); Volume Confirmation NOT APPLICABLE; final CONFLICTING
 Calibration (past year): 5d 93/102 = 91.1765% ; 10d 96/97 = 98.9691%
 Outlook: start day 2026-12-04; missing sessions after last bar none; closures none; early closes none
-  Week 1 (to 2026-12-04) d=1.0: 138.7400 +/- 7.8809*1.0 -> 130.8591 - 146.6209
-  Week 2 cumulative (to 2026-12-11) d=6.0: 138.7400 +/- 7.8809*2.449 -> 119.4396 - 158.0404
+  Week 1 (to 2026-12-04) d=1.0: 138.7400 +/- 7.8817*1.0 -> 130.8583 - 146.6217
+  Week 2 cumulative (to 2026-12-11) d=6.0: 138.7400 +/- 7.8817*2.449 -> 119.4378 - 158.0422
 
 --- SCORES (statistics only, not advice: the readings behind the harness's pillars) ---
 Microstructure: MIXED (1 bullish / 2 bearish of 4) - close vs VWAP10 bullish, CVD10 bearish, UDVR10 bearish, divergence/volume trend neutral
 Momentum: MIXED (2 bullish / 1 bearish of 3) - Ichimoku bearish, MACD bullish, RS20 bullish (+5.75 pts vs main benchmark)
-Structure: Darvas Breakdown Below; nearest support -4.12% (0.72 ATRs); nearest resistance +6.39% (1.12 ATRs)
+Structure: Darvas Breakdown Below; nearest support -4.11% (0.72 ATRs); nearest resistance +6.39% (1.12 ATRs)
 Broker rating changes, last 14 days: 1 upgrade(s), 0 downgrade(s)
   2026-12-01 upgrade: Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX
 
@@ -55,4 +55,4 @@ Broker rating changes, last 14 days: 1 upgrade(s), 0 downgrade(s)
 Week 2026-11-09 bars 5: O 136.51 C 139.11 H 147.6 L 135.37 prevC 134.27 chg raw 3.6047% adj 3.6047% up 3 dn 2 volx 0.8663 CVD -22,384,908 UD 1.4610 pos 0.3058 standout 2026-11-11 V 114,209,100 chg -2.3342% CLV -0.6544
 Week 2026-11-16 bars 5: O 138.5 C 127.79 H 147.29 L 126.28 prevC 139.11 chg raw -8.1374% adj -8.1374% up 2 dn 3 volx 0.9194 CVD -75,535,610 UD 0.5081 pos 0.0719 standout 2026-11-20 V 124,602,700 chg -7.6862% CLV -0.6005
 Week 2026-11-23 bars 4: O 140.04 C 133.59 H 141.87 L 112.93 prevC 127.79 chg raw 4.5387% adj 4.5387% up 3 dn 1 volx 0.9652 CVD 22,339,931 UD 2.8435 pos 0.7139 standout 2026-11-25 V 148,279,900 chg 1.2956% CLV 0.8698
-Week 2026-11-30 bars 4 (incomplete): O 131.44 C 138.74 H 140.75 L 130.06 prevC 133.59 chg raw 3.8551% adj 3.8551% up 2 dn 2 volx 0.7263 CVD 38,090,656 UD 0.9911 pos 0.8120 standout 2026-11-30 V 93,963,700 chg 3.2413% CLV 0.8626
+Week 2026-11-30 bars 4 (incomplete): O 131.44 C 138.74 H 140.76 L 130.06 prevC 133.59 chg raw 3.8551% adj 3.8551% up 2 dn 2 volx 0.7285 CVD 37,642,677 UD 0.9852 pos 0.8112 standout 2026-11-30 V 93,963,700 chg 3.2413% CLV 0.8626

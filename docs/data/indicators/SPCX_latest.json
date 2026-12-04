@@ -34,29 +34,29 @@
  },
  "values": {
   "date": "2026-12-03",
-  "open": 138.46,
-  "high": 140.75,
+  "open": 138.41,
+  "high": 140.76,
   "low": 137.71,
   "close": 138.74,
-  "volume": 67577413,
+  "volume": 68495000,
   "dividend": 0.0,
   "chg_raw_pct": -0.8079,
   "chg_pct": -0.8079,
-  "gap_pct": -1.0081,
-  "clv": -0.3224,
-  "vol_delta": -21784823.9276,
-  "cvd10": -74558746.4847,
-  "vwap10": 133.0309,
-  "close_vs_vwap10_pct": 4.2915,
+  "gap_pct": -1.0438,
+  "clv": -0.3246,
+  "vol_delta": -22232803.2787,
+  "cvd10": -75006725.8358,
+  "vwap10": 133.037,
+  "close_vs_vwap10_pct": 4.2868,
   "avg_vol20_prior": 102811375.0,
-  "vol_ratio": 0.6573,
+  "vol_ratio": 0.6662,
   "up_days10": 5,
   "down_days10": 5,
   "up_vol10": 448010600.0,
-  "down_vol10": 501816913.0,
-  "udvr10": 0.8928,
+  "down_vol10": 502734500.0,
+  "udvr10": 0.8911,
   "udvr10_label": "selling-dominated",
-  "vt5_20": 0.6732,
+  "vt5_20": 0.675,
   "vt5_20_label": "quieter than usual",
   "chg5_raw_pct": 8.8669,
   "chg5_pct": 8.8669,
@@ -65,11 +65,11 @@
   "chg20_raw_pct": 2.0747,
   "chg20_pct": 2.0747,
   "divergence": "None",
-  "true_range": 3.04,
-  "atr14": 7.8809,
-  "atr14_pct_of_close": 5.6804,
-  "range5_low": 121.1182,
-  "range5_high": 156.3618,
+  "true_range": 3.05,
+  "atr14": 7.8817,
+  "atr14_pct_of_close": 5.6809,
+  "range5_low": 121.1166,
+  "range5_high": 156.3634,
   "macd": -2.0221,
   "macd_signal": -2.9951,
   "macd_hist": 0.973,
@@ -132,13 +132,13 @@
   "volume_confirmation": "NOT APPLICABLE",
   "confluence_final": "CONFLICTING",
   "outlook_d1": 1.0,
-  "outlook_week1_low": 130.8591,
-  "outlook_week1_high": 146.6209,
+  "outlook_week1_low": 130.8583,
+  "outlook_week1_high": 146.6217,
   "outlook_d2": 6.0,
-  "outlook_week2_low": 119.4396,
-  "outlook_week2_high": 158.0404,
+  "outlook_week2_low": 119.4378,
+  "outlook_week2_high": 158.0422,
   "nearest_resistance": 147.6,
-  "nearest_support": 133.0309
+  "nearest_support": 133.037
  },
  "reference_levels": {
   "above": [
@@ -161,8 +161,8 @@
   "below": [
    {
     "name": "VWAP10",
-    "price": 133.0309,
-    "dist_pct": -4.115
+    "price": 133.037,
+    "dist_pct": -4.1106
    },
    {
     "name": "Kijun",
@@ -188,10 +188,10 @@
   "d2": 6.0,
   "sqrt_d1": 1.0,
   "sqrt_d2": 2.449,
-  "week1_low": 130.8591,
-  "week1_high": 146.6209,
-  "week2_low": 119.4396,
-  "week2_high": 158.0404
+  "week1_low": 130.8583,
+  "week1_high": 146.6217,
+  "week2_low": 119.4378,
+  "week2_high": 158.0422
  },
  "calibration_past_year": {
   "5d_inside": "93",
@@ -203,14 +203,14 @@
  },
  "ex_dividends_last_60_days": [],
  "overnight": {
-  "price": 139.05,
-  "time_et": "2026-12-03 19:50",
+  "price": 138.93,
+  "time_et": "2026-12-03 19:55",
   "session": "AFTER-HOURS",
-  "volume_since_close": 3872143,
+  "volume_since_close": null,
   "close_time_et": "16:00",
   "last_close": 138.74,
   "last_bar": "2026-12-03",
-  "move_pct": 0.2234,
+  "move_pct": 0.1369,
   "source": "Yahoo Finance 5-minute bars with extended hours (prepost=True), via the pipeline"
  },
  "scores": {
@@ -230,10 +230,10 @@
   "structure": {
    "darvas_status": "Breakdown Below",
    "darvas_old_box": false,
-   "support_dist_pct": -4.115,
-   "support_dist_atr": 0.7244,
+   "support_dist_pct": -4.1106,
+   "support_dist_atr": 0.7236,
    "resistance_dist_pct": 6.386,
-   "resistance_dist_atr": 1.1242
+   "resistance_dist_atr": 1.1241
   },
   "ratings_14d": {
    "upgrades": 1,

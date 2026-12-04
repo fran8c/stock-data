@@ -50,27 +50,27 @@
   "date": "2026-12-03",
   "open": 156.22,
   "high": 165.76,
-  "low": 155.5092,
+  "low": 155.51,
   "close": 161.45,
-  "volume": 35805767,
+  "volume": 35934900,
   "dividend": 0.0,
   "chg_raw_pct": 4.8922,
   "chg_pct": 4.8922,
   "gap_pct": 1.4943,
-  "clv": 0.1591,
-  "vol_delta": 5696340.2684,
-  "cvd10": 42966567.2223,
-  "vwap10": 143.4123,
-  "close_vs_vwap10_pct": 12.5775,
+  "clv": 0.159,
+  "vol_delta": 5714525.561,
+  "cvd10": 42984752.5149,
+  "vwap10": 143.4187,
+  "close_vs_vwap10_pct": 12.5725,
   "avg_vol20_prior": 33724010.0,
-  "vol_ratio": 1.0617,
+  "vol_ratio": 1.0656,
   "up_days10": 6,
   "down_days10": 4,
-  "up_vol10": 228283867.0,
+  "up_vol10": 228413000.0,
   "down_vol10": 127442000.0,
-  "udvr10": 1.7913,
+  "udvr10": 1.7923,
   "udvr10_label": "buying-dominated",
-  "vt5_20": 1.0859,
+  "vt5_20": 1.0867,
   "vt5_20_label": "normal",
   "chg5_raw_pct": 23.3102,
   "chg5_pct": 23.3102,
@@ -158,7 +158,7 @@
   "outlook_week2_low": 125.3174,
   "outlook_week2_high": 197.5826,
   "nearest_resistance": 174.53,
-  "nearest_support": 143.4123
+  "nearest_support": 143.4187
  },
  "reference_levels": {
   "above": [
@@ -181,8 +181,8 @@
   "below": [
    {
     "name": "VWAP10",
-    "price": 143.4123,
-    "dist_pct": -11.1723
+    "price": 143.4187,
+    "dist_pct": -11.1684
    },
    {
     "name": "Tenkan",
@@ -228,14 +228,14 @@
   }
  ],
  "overnight": {
-  "price": 162.98,
-  "time_et": "2026-12-03 19:50",
+  "price": 163.0,
+  "time_et": "2026-12-03 19:55",
   "session": "AFTER-HOURS",
-  "volume_since_close": 2507079,
+  "volume_since_close": null,
   "close_time_et": "16:00",
   "last_close": 161.45,
   "last_bar": "2026-12-03",
-  "move_pct": 0.9477,
+  "move_pct": 0.96,
   "source": "Yahoo Finance 5-minute bars with extended hours (prepost=True), via the pipeline"
  },
  "scores": {
@@ -255,8 +255,8 @@
   "structure": {
    "darvas_status": "Breakdown Below",
    "darvas_old_box": false,
-   "support_dist_pct": -11.1723,
-   "support_dist_atr": 1.2226,
+   "support_dist_pct": -11.1683,
+   "support_dist_atr": 1.2221,
    "resistance_dist_pct": 8.1016,
    "resistance_dist_atr": 0.8865
   },

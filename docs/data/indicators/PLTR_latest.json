@@ -34,29 +34,29 @@
  },
  "values": {
   "date": "2026-12-03",
-  "open": 183.695,
-  "high": 184.8851,
+  "open": 183.725,
+  "high": 184.885,
   "low": 180.93,
   "close": 181.77,
-  "volume": 15267815,
+  "volume": 15373000,
   "dividend": 0.0,
   "chg_raw_pct": -1.126,
   "chg_pct": -1.126,
-  "gap_pct": -0.0789,
+  "gap_pct": -0.0626,
   "clv": -0.5752,
-  "vol_delta": -8782535.4369,
-  "cvd10": -2958659.97,
-  "vwap10": 164.6719,
-  "close_vs_vwap10_pct": 10.3832,
+  "vol_delta": -8842876.1062,
+  "cvd10": -3019000.6393,
+  "vwap10": 164.6797,
+  "close_vs_vwap10_pct": 10.3779,
   "avg_vol20_prior": 23487435.0,
-  "vol_ratio": 0.65,
+  "vol_ratio": 0.6545,
   "up_days10": 6,
   "down_days10": 4,
   "up_vol10": 134801000.0,
-  "down_vol10": 103323515.0,
-  "udvr10": 1.3046,
+  "down_vol10": 103428700.0,
+  "udvr10": 1.3033,
   "udvr10_label": "buying-dominated",
-  "vt5_20": 0.8196,
+  "vt5_20": 0.8204,
   "vt5_20_label": "quieter than usual",
   "chg5_raw_pct": 11.1131,
   "chg5_pct": 11.1131,
@@ -65,7 +65,7 @@
   "chg20_raw_pct": 5.8649,
   "chg20_pct": 5.8649,
   "divergence": "Bearish",
-  "true_range": 3.9551,
+  "true_range": 3.955,
   "atr14": 8.9861,
   "atr14_pct_of_close": 4.9437,
   "range5_low": 161.677,
@@ -76,7 +76,7 @@
   "macd_note": "",
   "sma20": 165.35,
   "momentum_proxy": "bullish",
-  "hh20": 184.8851,
+  "hh20": 184.885,
   "ll20": 142.28,
   "hh60": 212.94,
   "ll60": 142.28,
@@ -137,15 +137,15 @@
   "outlook_d2": 6.0,
   "outlook_week2_low": 159.763,
   "outlook_week2_high": 203.777,
-  "nearest_resistance": 184.8851,
+  "nearest_resistance": 184.885,
   "nearest_support": 170.51
  },
  "reference_levels": {
   "above": [
    {
     "name": "20-bar high",
-    "price": 184.8851,
-    "dist_pct": 1.7138
+    "price": 184.885,
+    "dist_pct": 1.7137
    },
    {
     "name": "Kumo bottom",
@@ -166,13 +166,13 @@
    },
    {
     "name": "VWAP10",
-    "price": 164.6719,
-    "dist_pct": -9.4065
+    "price": 164.6797,
+    "dist_pct": -9.4021
    },
    {
     "name": "Tenkan",
     "price": 163.5825,
-    "dist_pct": -10.0057
+    "dist_pct": -10.0058
    }
   ],
   "notes": []
@@ -203,14 +203,14 @@
  },
  "ex_dividends_last_60_days": [],
  "overnight": {
-  "price": 181.9799,
-  "time_et": "2026-12-03 19:45",
+  "price": 181.36,
+  "time_et": "2026-12-03 19:55",
   "session": "AFTER-HOURS",
-  "volume_since_close": 1663378,
+  "volume_since_close": null,
   "close_time_et": "16:00",
   "last_close": 181.77,
   "last_bar": "2026-12-03",
-  "move_pct": 0.1155,
+  "move_pct": -0.2256,
   "source": "Yahoo Finance 5-minute bars with extended hours (prepost=True), via the pipeline"
  },
  "scores": {
@@ -232,8 +232,8 @@
    "darvas_old_box": false,
    "support_dist_pct": -6.1946,
    "support_dist_atr": 1.253,
-   "resistance_dist_pct": 1.7138,
-   "resistance_dist_atr": 0.3467
+   "resistance_dist_pct": 1.7137,
+   "resistance_dist_atr": 0.3466
   },
   "ratings_14d": {
    "upgrades": 2,

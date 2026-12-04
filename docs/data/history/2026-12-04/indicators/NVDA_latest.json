@@ -48,29 +48,29 @@
  },
  "values": {
   "date": "2026-12-03",
-  "open": 146.12,
+  "open": 146.17,
   "high": 152.33,
   "low": 146.1,
   "close": 150.57,
-  "volume": 262985282,
+  "volume": 264097100,
   "dividend": 0.0,
   "chg_raw_pct": -0.758,
   "chg_pct": -0.758,
-  "gap_pct": -3.691,
+  "gap_pct": -3.6581,
   "clv": 0.435,
-  "vol_delta": 114396487.0337,
-  "cvd10": -147518904.9034,
-  "vwap10": 150.667,
-  "close_vs_vwap10_pct": -0.0644,
+  "vol_delta": 114880118.9406,
+  "cvd10": -147035272.9965,
+  "vwap10": 150.6667,
+  "close_vs_vwap10_pct": -0.0642,
   "avg_vol20_prior": 373525205.0,
-  "vol_ratio": 0.7041,
+  "vol_ratio": 0.707,
   "up_days10": 4,
   "down_days10": 6,
   "up_vol10": 1484230900.0,
-  "down_vol10": 2178574982.0,
-  "udvr10": 0.6813,
+  "down_vol10": 2179686800.0,
+  "udvr10": 0.6809,
   "udvr10_label": "selling-dominated",
-  "vt5_20": 0.6673,
+  "vt5_20": 0.6679,
   "vt5_20_label": "quieter than usual",
   "chg5_raw_pct": 0.8506,
   "chg5_pct": 1.0181,
@@ -157,15 +157,15 @@
   "outlook_d2": 6.0,
   "outlook_week2_low": 122.7427,
   "outlook_week2_high": 178.3973,
-  "nearest_resistance": 150.667,
+  "nearest_resistance": 150.6667,
   "nearest_support": 148.0
  },
  "reference_levels": {
   "above": [
    {
     "name": "VWAP10",
-    "price": 150.667,
-    "dist_pct": 0.0644
+    "price": 150.6667,
+    "dist_pct": 0.0642
    },
    {
     "name": "Kijun",
@@ -223,14 +223,14 @@
   }
  ],
  "overnight": {
-  "price": 149.83,
-  "time_et": "2026-12-03 19:52",
+  "price": 149.4951,
+  "time_et": "2026-12-03 19:55",
   "session": "AFTER-HOURS",
-  "volume_since_close": 12869626,
+  "volume_since_close": null,
   "close_time_et": "16:00",
   "last_close": 150.57,
   "last_bar": "2026-12-03",
-  "move_pct": -0.4915,
+  "move_pct": -0.7139,
   "source": "Yahoo Finance 5-minute bars with extended hours (prepost=True), via the pipeline"
  },
  "scores": {
@@ -252,7 +252,7 @@
    "darvas_old_box": false,
    "support_dist_pct": -1.7068,
    "support_dist_atr": 0.2262,
-   "resistance_dist_pct": 0.0644,
+   "resistance_dist_pct": 0.0642,
    "resistance_dist_atr": 0.0085
   },
   "ratings_14d": {

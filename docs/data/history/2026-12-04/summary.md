@@ -1,4 +1,4 @@
-**Rates:** US 1-year NOT RETRIEVED (2026-12-04) | SG 1-year 1.92% (2026-10-15)
+**Rates:** US 1-year 4.71% (2026-12-03) | SG 1-year 1.92% (2026-10-15)
 
 **Indices**
 
