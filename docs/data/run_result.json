@@ -1,10 +1,12 @@
 {
- "run_stamp": "2026-12-04 00:30 SGT",
+ "run_stamp": "2026-12-04 08:20 SGT",
  "markets": [
-  "SGX"
+  "SGX",
+  "US"
  ],
  "expected": {
-  "SGX": "2026-12-03"
+  "SGX": "2026-12-03",
+  "US": "2026-12-03"
  },
  "critical": [
   "US 1-year Treasury yield: Treasury (no response after 3 tries (HTTPError)) and FRED (no response after 3 tries (ReadTimeout)) both failed"
@@ -18,98 +20,40 @@
   "U96.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run",
   "Z74.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run",
   "C07.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run",
-  "BN4.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run",
-  "BS6.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run",
-  "C07.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run",
-  "D05.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run",
-  "O39.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run",
-  "U11.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run",
-  "U96.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run",
-  "Z74.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run",
-  "BN4.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run",
-  "BS6.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run",
-  "C07.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run",
-  "D05.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run",
-  "O39.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run",
-  "U11.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run",
-  "U96.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run",
-  "Z74.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run",
-  "BN4.SI: price file ends 2026-12-02, misses the SGX session of 2026-12-03 after 2 re-pull(s) - the harness will mark that session as not in the data",
-  "BS6.SI: price file ends 2026-12-02, misses the SGX session of 2026-12-03 after 2 re-pull(s) - the harness will mark that session as not in the data",
-  "C07.SI: peer price file ends 2026-12-02, misses the SGX session of 2026-12-03 after 2 re-pull(s) - the harness will mark that session as not in the data",
-  "D05.SI: price file ends 2026-12-02, misses the SGX session of 2026-12-03 after 2 re-pull(s) - the harness will mark that session as not in the data",
-  "O39.SI: price file ends 2026-12-02, misses the SGX session of 2026-12-03 after 2 re-pull(s) - the harness will mark that session as not in the data",
-  "U11.SI: price file ends 2026-12-02, misses the SGX session of 2026-12-03 after 2 re-pull(s) - the harness will mark that session as not in the data",
-  "U96.SI: price file ends 2026-12-02, misses the SGX session of 2026-12-03 after 2 re-pull(s) - the harness will mark that session as not in the data",
-  "Z74.SI: price file ends 2026-12-02, misses the SGX session of 2026-12-03 after 2 re-pull(s) - the harness will mark that session as not in the data",
   "^STI: benchmark ends 2026-12-02, misses the SGX session of 2026-12-03 after 2 re-pull(s) - the harness will mark that session as not in the data",
   "D05.SI: P/B range covers only 46 months, not 5 years",
   "D05.SI: CET1 and its minimum need the bank's own disclosure",
-  "D05.SI: Google News feed failed (HTTPError)",
   "O39.SI: P/B range covers only 46 months, not 5 years",
   "O39.SI: CET1 and its minimum need the bank's own disclosure",
   "U11.SI: P/B range covers only 46 months, not 5 years",
   "U11.SI: CET1 and its minimum need the bank's own disclosure",
   "BN4.SI: 5-year P/E range - no positive annual figures in Yahoo's statements",
-  "BN4.SI: Google News feed failed (HTTPError)",
   "BS6.SI: 5-year P/E range - accounts are in CNY but the price is in SGD, so the ratio can't be built from this feed",
   "U96.SI: 5-year P/E range - no positive annual figures in Yahoo's statements",
   "Z74.SI: 5-year P/E range - no positive annual figures in Yahoo's statements",
+  "SPCX: only 121 daily bars (less than a year of history)",
+  "SPCX: 5-year P/E range marked UNRELIABLE (covers only 7 months; high above 100 means earnings were near zero in part of the period)",
+  "MRVL: 5-year P/E range marked UNRELIABLE (covers only 9 months)",
+  "MU: 5-year P/E range marked UNRELIABLE (covers only 27 months; high is 26x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)",
+  "NVDA: 5-year P/E range marked UNRELIABLE (high is 17x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)",
+  "PLTR: 5-year P/E range marked UNRELIABLE (covers only 35 months; high is 6x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)",
   "No peers in peers.txt for: BS6.SI, U96.SI, Z74.SI - the harness will suggest some",
+  "No peers in peers.txt for: SPCX, MU, PLTR - the harness will suggest some",
   "US manufacturing PMI (ISM): ISM data is licensed and not on a free feed; add from the ISM release",
   "Singapore MAS core inflation: feed not yet connected; see the MAS core inflation page",
   "Singapore real GDP growth: feed not yet connected; see SingStat GDP releases",
   "Singapore manufacturing PMI (SIPMM): published as a press release, not a data feed",
-  "News: 1916 items have no summary (paywall or site blocks automated visits)"
+  "News: 1984 items have no summary (paywall or site blocks automated visits)"
  ],
  "stale": {
   "SGX": [
-   {
-    "symbol": "BN4.SI",
-    "last": "2026-12-02",
-    "expected": "2026-12-03"
-   },
-   {
-    "symbol": "BS6.SI",
-    "last": "2026-12-02",
-    "expected": "2026-12-03"
-   },
-   {
-    "symbol": "C07.SI",
-    "last": "2026-12-02",
-    "expected": "2026-12-03"
-   },
-   {
-    "symbol": "D05.SI",
-    "last": "2026-12-02",
-    "expected": "2026-12-03"
-   },
-   {
-    "symbol": "O39.SI",
-    "last": "2026-12-02",
-    "expected": "2026-12-03"
-   },
-   {
-    "symbol": "U11.SI",
-    "last": "2026-12-02",
-    "expected": "2026-12-03"
-   },
-   {
-    "symbol": "U96.SI",
-    "last": "2026-12-02",
-    "expected": "2026-12-03"
-   },
-   {
-    "symbol": "Z74.SI",
-    "last": "2026-12-02",
-    "expected": "2026-12-03"
-   },
    {
     "symbol": "^STI",
     "last": "2026-12-02",
     "expected": "2026-12-03"
    }
-  ]
+  ],
+  "US": []
  },
  "retries": 2,
  "retry_wait_min": 15.0
