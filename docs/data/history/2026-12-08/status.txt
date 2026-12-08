@@ -1,8 +1,8 @@
 RUN STATUS: OK with gaps
-Run time: 2026-12-08 11:29 SGT
+Run time: 2026-12-08 21:02 SGT
 Market data from (each market runs about 5 hours after its close):
   - SGX: 2026-12-08 11:29 SGT, latest SGX session expected 2026-12-07
-  - US: 2026-12-05 18:28 SGT, latest US session expected 2026-12-04
+  - US: 2026-12-08 21:02 SGT, latest US session expected 2026-12-07
 
 CRITICAL (0): these gaps break the harnesses
   - none
@@ -27,7 +27,7 @@ GAPS (31): expected, marked NOT RETRIEVED in the files
   - [SGX] U96.SI: 5-year P/E range - no positive annual figures in Yahoo's statements
   - [SGX] Z74.SI: 5-year P/E range - no positive annual figures in Yahoo's statements
   - [SGX] No peers in peers.txt for: BS6.SI, U96.SI, Z74.SI - the harness will suggest some
-  - [US] SPCX: only 122 daily bars (less than a year of history)
+  - [US] SPCX: only 123 daily bars (less than a year of history)
   - [US] SPCX: 5-year P/E range - no positive annual figures in Yahoo's statements
   - [US] MRVL: 5-year P/E range - no positive annual figures in Yahoo's statements
   - [US] MU: 5-year P/E range - no positive annual figures in Yahoo's statements
@@ -38,4 +38,4 @@ GAPS (31): expected, marked NOT RETRIEVED in the files
   - Singapore MAS core inflation: feed not yet connected; see the MAS core inflation page
   - Singapore real GDP growth: feed not yet connected; see SingStat GDP releases
   - Singapore manufacturing PMI (SIPMM): published as a press release, not a data feed
-  - News: 1902 items have no summary (paywall or site blocks automated visits)
+  - News: 1973 items have no summary (paywall or site blocks automated visits)

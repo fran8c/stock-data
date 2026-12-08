@@ -5,9 +5,9 @@
 | | Last close | Date | 1 day | 1 year |
 |---|---:|---|---:|---:|
 | Straits Times Index | 4,942.29 | 2026-12-07 | -1.3% | +9.7% |
-| S&P 500 | 7,297.07 | 2026-12-04 | -1.5% | +6.2% |
-| Nasdaq Composite | 24,186.78 | 2026-12-04 | -2.4% | +2.6% |
-| Dow Jones Industrial Average | 50,760.79 | 2026-12-04 | -0.8% | +5.9% |
+| S&P 500 | 7,222.54 | 2026-12-07 | -1.0% | +5.5% |
+| Nasdaq Composite | 23,826.04 | 2026-12-07 | -1.5% | +1.2% |
+| Dow Jones Industrial Average | 50,420.61 | 2026-12-07 | -0.7% | +5.6% |
 
 **Watchlist**
 
@@ -20,15 +20,15 @@
 | Yangzijiang Shipbuilding | 4.27 SGD | 2026-12-07 | +0.0% | +26.0% |
 | Sembcorp Industries | 5.73 SGD | 2026-12-07 | +0.4% | -2.9% |
 | Singtel | 4.10 SGD | 2026-12-07 | -0.2% | -10.1% |
-| SpaceX | 132.01 USD | 2026-12-04 | -4.9% | -18.0% * |
-| Marvell Technology | 151.91 USD | 2026-12-04 | -5.9% | +53.6% |
-| Micron Technology | 727.08 USD | 2026-12-04 | -4.5% | +206.5% |
-| Nvidia | 138.81 USD | 2026-12-04 | -7.8% | -23.9% |
-| Palantir | 177.92 USD | 2026-12-04 | -2.1% | -2.1% |
+| SpaceX | 128.20 USD | 2026-12-07 | -2.9% | -20.3% * |
+| Marvell Technology | 146.71 USD | 2026-12-07 | -3.4% | +59.5% |
+| Micron Technology | 678.12 USD | 2026-12-07 | -6.7% | +174.6% |
+| Nvidia | 130.87 USD | 2026-12-07 | -5.7% | -29.5% |
+| Palantir | 177.56 USD | 2026-12-07 | -0.2% | -2.2% |
 
 \* Less than a year of prices: SpaceX since 2026-06-12.
 
-**Biggest 1-day moves:** Nvidia -7.8%, Marvell Technology -5.9%, SpaceX -4.9%
+**Biggest 1-day moves:** Micron Technology -6.7%, Nvidia -5.7%, Marvell Technology -3.4%
 
 **Coming up (next 14 days):** 2026-12-17 MU results
 
@@ -38,5 +38,5 @@ Prices are each market's latest close. SGX and US dates can differ because of ti
 - OCBC (O39 on SGX, as of 2026-12-08): data only https://fran8c.github.io/stock-data/data/harness/O39.SI_data.txt
 - DBS Group (D05 on SGX, as of 2026-12-08): data only https://fran8c.github.io/stock-data/data/harness/D05.SI_data.txt
 - Keppel Ltd (BN4 on SGX, as of 2026-12-08): data only https://fran8c.github.io/stock-data/data/harness/BN4.SI_data.txt
-- Marvell Technology (MRVL on NASDAQ, as of 2026-12-05): data only https://fran8c.github.io/stock-data/data/harness/MRVL_data.txt
-- Nvidia (NVDA on NASDAQ, as of 2026-12-05): data only https://fran8c.github.io/stock-data/data/harness/NVDA_data.txt
+- Marvell Technology (MRVL on NASDAQ, as of 2026-12-08): data only https://fran8c.github.io/stock-data/data/harness/MRVL_data.txt
+- Nvidia (NVDA on NASDAQ, as of 2026-12-08): data only https://fran8c.github.io/stock-data/data/harness/NVDA_data.txt
