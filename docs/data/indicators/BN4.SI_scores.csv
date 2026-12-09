@@ -1,5 +1,4 @@
 date,close,confluence_final,micro_bullish,micro_bearish,micro_label,momentum_bullish,momentum_bearish,momentum_label,darvas_status,darvas_old_box,support_dist_pct,support_dist_atr,resistance_dist_pct,resistance_dist_atr,ratings_upgrades_14d,ratings_downgrades_14d
-2025-12-08,10.1000,LEAN BEARISH,1,2,MIXED,1,1,MIXED,Breakdown Below,False,-0.0495,0.0325,0.4950,0.3245,0,0
 2025-12-09,10.1500,LEAN BEARISH,1,3,BEARISH,1,1,MIXED,Inside,False,-0.5419,0.3715,0.7695,0.5275,0,0
 2025-12-10,10.1100,LEAN BEARISH,1,2,MIXED,1,1,MIXED,Breakdown Below,False,-0.1484,0.1002,0.3956,0.2673,0,0
 2025-12-11,10.0300,LEAN BEARISH,1,2,MIXED,1,1,MIXED,Breakdown Below,False,-2.1934,1.4630,0.6481,0.4323,0,0
@@ -250,3 +249,4 @@ date,close,confluence_final,micro_bullish,micro_bearish,micro_label,momentum_bul
 2026-12-03,8.7000,LEAN BULLISH,3,1,BULLISH,1,2,MIXED,Breakdown Below,True,-2.2966,0.7446,6.2644,2.0312,0,0
 2026-12-04,8.5900,LEAN BULLISH,3,1,BULLISH,1,2,MIXED,Breakdown Below,True,-1.3842,0.4453,7.6251,2.4531,0,0
 2026-12-07,8.4900,CONFLICTING,1,2,MIXED,1,2,MIXED,Breakdown Below,True,-0.5300,0.1745,8.8928,2.9271,0,0
+2026-12-08,8.4900,LEAN BULLISH,2,1,MIXED,1,2,MIXED,Breakdown Below,True,-0.6101,0.2088,0.6478,0.2217,0,0

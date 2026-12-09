@@ -1,11 +1,10 @@
 INDICATOR LEDGER - BS6.SI (SGX, SGD) - official figures computed by the pipeline
-as of 2026-12-08 | last bar 2026-12-07 | expected session 2026-12-07 | bars used 1255 | excluded none
-comparator ^STI ends 2026-12-07 (same as stock)
+as of 2026-12-09 | last bar 2026-12-08 | expected session 2026-12-08 | bars used 1256 | excluded none
+comparator ^STI ends 2026-12-07 -> 1 session(s) before the stock
 ex-dates in last 60 days: none
 
 --- LAST 10 BARS ---
       date   open   high    low  close        volume  avg_vol20_prior     clv      vol_delta  chg_raw_pct  chg_pct  gap_pct  vol_ratio
-2026-11-24 4.3600 4.3900 4.2700 4.2700 11597800.0000    17232951.9000 -1.0000 -11597800.0000      -0.9281  -0.9281   1.1601     0.6730
 2026-11-25 4.2600 4.2600 4.0500 4.1600 19147600.0000    17150976.9000  0.0476    911790.4762      -2.5761  -2.5761  -0.2342     1.1164
 2026-11-26 4.1600 4.2600 4.1600 4.1800  7770500.0000    17531171.9000 -0.6000  -4662300.0000       0.4808   0.4808   0.0000     0.4432
 2026-11-27 4.1900 4.2500 4.1500 4.2400  9604700.0000    17349991.9000  0.8000   7683760.0000       1.4354   1.4354   0.2392     0.5536
@@ -15,39 +14,40 @@ ex-dates in last 60 days: none
 2026-12-03 4.2600 4.3400 4.2200 4.2700  9965900.0000    16352035.0000 -0.1667  -1660983.3333       0.7075   0.7075   0.4717     0.6095
 2026-12-04 4.2700 4.3500 4.2100 4.2700 14742300.0000    16133830.0000 -0.1429  -2106042.8571       0.0000   0.0000   0.0000     0.9138
 2026-12-07 4.2700 4.3200 4.2200 4.2700 11013600.0000    16028075.0000 -0.0000        -0.0000       0.0000   0.0000   0.0000     0.6871
-CVD10=-27,773,296
-VWAP10 = 4.2438; Close vs VWAP 0.62%
-Volume ratio = 11,013,600 / 16,028,075.0 = 0.6871
-UDVR10 (adjusted classification): up 4 vol 44,196,000 | down 4 vol 60,317,400 | ratio 0.7327 selling-dominated
-VT5/20 = 0.8086 quieter than usual; 5-bar chg raw 1.4252% adj 1.4252%
-ATR14 (Wilder) = 0.1455; last 14 TR: 0.12, 0.10, 0.13, 0.09, 0.12, 0.22, 0.10, 0.10, 0.07, 0.10, 0.15, 0.12, 0.14, 0.10
-ATR14 one-step check: previous ATR14 0.1490; latest TR = max(H-L, |H-prevC|, |L-prevC|) = 0.1000; (13 x 0.1490 + 0.1000) / 14 = 0.1455
-Expected 5-day range = 4.2700 +/- 0.1455*2.236 = 3.9447 - 4.5953
-MACD=-0.1204 Signal=-0.1416 Hist=0.0212; prev hist 0.0182 
-Momentum proxy (substitute only): SMA20 4.3205 -> bearish
-10-bar change raw -0.9281% adj -0.9281%; Divergence: None
-Tenkan=4.2150 Kijun=4.4500 SpanA=4.8975 SpanB=4.9750 | Kumo Below | TK Bearish | Chikou Bearish Unobstructed | score -3 -> Strong Bearish
-Darvas: ceiling 5.4100 on 2026-09-23, floor 5.1400, status Breakdown Below, age 52 bars; crossing day 2026-09-30 (47 bars ago) vol ratio 1.3236 inconclusive
-RS20: stock 20-bar change raw -1.8391% adj -1.8391%
-  ^STI: -4.5737% ; RS20 = 2.7346 pts leading  [^STI to 2026-12-07]
-52w: high 5.4100 (2026-09-23) low 3.1600 (2026-02-06); from high -21.0721% from low 35.1266% (bars in window 251)
+2026-12-08 4.2900 4.4400 4.2800 4.4200 17549700.0000    14781075.0000  0.7500  13162275.0000       3.5129   3.5129   0.4684     1.1873
+CVD10=-3,013,221
+VWAP10 = 4.2558; Close vs VWAP 3.86%
+Volume ratio = 17,549,700 / 14,781,075.0 = 1.1873
+UDVR10 (adjusted classification): up 5 vol 61,745,700 | down 3 vol 48,719,600 | ratio 1.2674 buying-dominated
+VT5/20 = 0.8027 quieter than usual; 5-bar chg raw 3.5129% adj 3.5129%
+ATR14 (Wilder) = 0.1472; last 14 TR: 0.10, 0.13, 0.09, 0.12, 0.22, 0.10, 0.10, 0.07, 0.10, 0.15, 0.12, 0.14, 0.10, 0.17
+ATR14 one-step check: previous ATR14 0.1455; latest TR = max(H-L, |H-prevC|, |L-prevC|) = 0.1700; (13 x 0.1455 + 0.1700) / 14 = 0.1472
+Expected 5-day range = 4.4200 +/- 0.1472*2.236 = 4.0908 - 4.7492
+MACD=-0.1006 Signal=-0.1334 Hist=0.0328; prev hist 0.0212 
+Momentum proxy (substitute only): SMA20 4.3120 -> bullish
+10-bar change raw 3.5129% adj 3.5129%; Divergence: Bearish
+Tenkan=4.2950 Kijun=4.4500 SpanA=4.8425 SpanB=4.9450 | Kumo Below | TK Bearish | Chikou Bearish Unobstructed | score -3 -> Strong Bearish
+Darvas: ceiling 5.4100 on 2026-09-23, floor 5.1400, status Breakdown Below, age 53 bars; crossing day 2026-09-30 (48 bars ago) vol ratio 1.3236 inconclusive
+RS20: stock 20-bar change raw -3.7037% adj -3.7037%
+  ^STI: -6.0149% ; RS20 = 2.3112 pts leading  [^STI to 2026-12-07]
+52w: high 5.4100 (2026-09-23) low 3.1600 (2026-02-06); from high -18.2994% from low 39.8734% (bars in window 251)
 20-bar HH 4.7800 LL 4.0500; 60-bar HH 5.4100 LL 4.0500; 120-bar HH 5.4100 LL 3.3600
-Levels above: Kijun 4.4500 (+4.22%) | 20-bar high 4.7800 (+11.94%) | Kumo bottom 4.8975 (+14.70%)
-Levels below: VWAP10 4.2438 (-0.61%) | Tenkan 4.2150 (-1.29%) | 20-bar low / 60-bar low 4.0500 (-5.15%)
+Levels above: Kijun 4.4500 (+0.68%) | 20-bar high 4.7800 (+8.14%) | Kumo bottom 4.8425 (+9.56%)
+Levels below: Tenkan 4.2950 (-2.83%) | VWAP10 4.2558 (-3.72%) | 20-bar low / 60-bar low 4.0500 (-8.37%)
 Signals: VWAP 1 Ichimoku -1 MACD 1 CVD -1 -> CONFLICTING (2 bull / 2 bear of 4); Volume Confirmation NOT APPLICABLE; final CONFLICTING
 Calibration (past year): 5d 199/246 = 80.8943% ; 10d 197/241 = 81.7427%
-Outlook: start day 2026-12-08; missing sessions after last bar none; closures none; early closes none
-  Week 1 (to 2026-12-11) d=4.0: 4.2700 +/- 0.1455*2.0 -> 3.9790 - 4.5610
-  Week 2 cumulative (to 2026-12-18) d=9.0: 4.2700 +/- 0.1455*3.0 -> 3.8336 - 4.7064
+Outlook: start day 2026-12-09; missing sessions after last bar none; closures none; early closes none
+  Week 1 (to 2026-12-11) d=3.0: 4.4200 +/- 0.1472*1.732 -> 4.1650 - 4.6750
+  Week 2 cumulative (to 2026-12-18) d=8.0: 4.4200 +/- 0.1472*2.828 -> 4.0036 - 4.8364
 
 --- SCORES (statistics only, not advice: the readings behind the harness's pillars) ---
-Microstructure: MIXED (1 bullish / 2 bearish of 4) - close vs VWAP10 bullish, CVD10 bearish, UDVR10 bearish, divergence/volume trend neutral
-Momentum: MIXED (2 bullish / 1 bearish of 3) - Ichimoku bearish, MACD bullish, RS20 bullish (+2.73 pts vs main benchmark)
-Structure: Darvas Breakdown Below; nearest support -0.61% (0.18 ATRs); nearest resistance +4.22% (1.24 ATRs)
+Microstructure: MIXED (2 bullish / 2 bearish of 4) - close vs VWAP10 bullish, CVD10 bearish, UDVR10 bullish, divergence/volume trend bearish
+Momentum: MIXED (2 bullish / 1 bearish of 3) - Ichimoku bearish, MACD bullish, RS20 bullish (+2.31 pts vs main benchmark)
+Structure: Darvas Breakdown Below; nearest support -2.83% (0.85 ATRs); nearest resistance +0.68% (0.20 ATRs)
 Broker rating changes, last 14 days: 0 upgrade(s), 0 downgrade(s)
 
 --- WEEKS (last 4) ---
 Week 2026-11-16 bars 5: O 4.32 C 4.3 H 4.47 L 4.23 prevC 4.32 chg raw -0.4630% adj -0.4630% up 2 dn 3 volx 0.7530 CVD 6,777,604 UD 0.7234 pos 0.2917 standout 2026-11-16 V 15,709,400 chg 2.5463% CLV 0.5294
 Week 2026-11-23 bars 5: O 4.26 C 4.24 H 4.39 L 4.05 prevC 4.3 chg raw -1.3953% adj -1.3953% up 3 dn 2 volx 0.6857 CVD -6,400,483 UD 0.9352 pos 0.5588 standout 2026-11-25 V 19,147,600 chg -2.5761% CLV 0.0476
 Week 2026-11-30 bars 5: O 4.27 C 4.27 H 4.38 L 4.2 prevC 4.24 chg raw 0.7075% adj 0.7075% up 2 dn 2 volx 0.8657 CVD -20,108,746 UD 0.9070 pos 0.3889 standout 2026-12-01 V 16,854,900 chg 1.4252% CLV 0.4000
-Week 2026-12-07 bars 1 (incomplete): O 4.27 C 4.27 H 4.32 L 4.22 prevC 4.27 chg raw 0.0000% adj 0.0000% up 0 dn 0 volx 0.6871 CVD -0 UD n/a pos 0.5000 standout 2026-12-07 V 11,013,600 chg 0.0000% CLV -0.0000
+Week 2026-12-07 bars 2 (incomplete): O 4.27 C 4.42 H 4.44 L 4.22 prevC 4.27 chg raw 3.5129% adj 3.5129% up 1 dn 0 volx 0.8910 CVD 13,162,275 UD n/a pos 0.9091 standout 2026-12-08 V 17,549,700 chg 3.5129% CLV 0.7500
