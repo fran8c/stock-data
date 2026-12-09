@@ -4,17 +4,17 @@
  "as_of": "2026-12-09",
  "expected_session": "2026-12-08",
  "last_bar": "2026-12-08",
- "bars_used": 1256,
+ "bars_used": 1255,
  "bars_excluded": [],
  "currency": "SGD",
  "tick": 0.01,
  "main_comparator": "^STI",
  "comparators": {
   "^STI": {
-   "last_date": "2026-12-07",
-   "sessions_behind_stock": 1,
-   "rs20_pts": 9.1934,
-   "chg20_pct": -6.0149,
+   "last_date": "2026-12-08",
+   "sessions_behind_stock": 0,
+   "rs20_pts": 9.2288,
+   "chg20_pct": -6.0503,
    "label": "leading"
   }
  },
@@ -96,10 +96,10 @@
   "darvas_crossing_bars_ago": 167,
   "darvas_crossing_vol_ratio": 1.722,
   "darvas_crossing_volume_label": "institutional participation",
-  "rs20_STI": 9.1934,
-  "chg20_STI_pct": -6.0149,
-  "STI_close_date": "2026-12-07",
-  "rs20_main": 9.1934,
+  "rs20_STI": 9.2288,
+  "chg20_STI_pct": -6.0503,
+  "STI_close_date": "2026-12-08",
+  "rs20_main": 9.2288,
   "rs20_main_label": "leading",
   "signal_vwap": -1,
   "signal_ichimoku": 0,
@@ -189,7 +189,7 @@
    "label": "MIXED",
    "bullish": 1,
    "bearish": 1,
-   "readings": "Ichimoku neutral, MACD bearish, RS20 bullish (+9.19 pts vs main benchmark)"
+   "readings": "Ichimoku neutral, MACD bearish, RS20 bullish (+9.23 pts vs main benchmark)"
   },
   "structure": {
    "darvas_status": "Breakdown Below",
