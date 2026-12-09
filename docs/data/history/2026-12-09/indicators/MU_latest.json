@@ -208,14 +208,14 @@
   }
  ],
  "overnight": {
-  "price": 658.2766,
-  "time_et": "2026-12-08 19:55",
-  "session": "AFTER-HOURS",
-  "volume_since_close": null,
+  "price": 704.56,
+  "time_et": "2026-12-09 09:35",
+  "session": "REGULAR",
+  "volume_since_close": 5297323,
   "close_time_et": "16:00",
   "last_close": 665.15,
   "last_bar": "2026-12-08",
-  "move_pct": -1.0334,
+  "move_pct": 5.925,
   "source": "Yahoo Finance 5-minute bars with extended hours (prepost=True), via the pipeline"
  },
  "scores": {

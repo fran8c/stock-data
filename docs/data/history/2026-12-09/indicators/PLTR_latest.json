@@ -203,14 +203,14 @@
  },
  "ex_dividends_last_60_days": [],
  "overnight": {
-  "price": 183.5217,
-  "time_et": "2026-12-08 19:55",
-  "session": "AFTER-HOURS",
-  "volume_since_close": null,
+  "price": 185.22,
+  "time_et": "2026-12-09 09:35",
+  "session": "REGULAR",
+  "volume_since_close": 1159309,
   "close_time_et": "16:00",
   "last_close": 184.42,
   "last_bar": "2026-12-08",
-  "move_pct": -0.4871,
+  "move_pct": 0.4338,
   "source": "Yahoo Finance 5-minute bars with extended hours (prepost=True), via the pipeline"
  },
  "scores": {
