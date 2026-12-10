@@ -1,0 +1,253 @@
+{
+ "symbol": "PLTR",
+ "market": "US",
+ "as_of": "2026-12-11",
+ "expected_session": "2026-12-09",
+ "last_bar": "2026-12-09",
+ "bars_used": 1254,
+ "bars_excluded": [],
+ "currency": "USD",
+ "tick": 0.01,
+ "main_comparator": "^GSPC",
+ "comparators": {
+  "^GSPC": {
+   "last_date": "2026-12-09",
+   "sessions_behind_stock": 0,
+   "rs20_pts": 15.0991,
+   "chg20_pct": -3.4951,
+   "label": "leading"
+  },
+  "^IXIC": {
+   "last_date": "2026-12-09",
+   "sessions_behind_stock": 0,
+   "rs20_pts": 15.6035,
+   "chg20_pct": -3.9994,
+   "label": "leading"
+  },
+  "^DJI": {
+   "last_date": "2026-12-09",
+   "sessions_behind_stock": 0,
+   "rs20_pts": 14.4696,
+   "chg20_pct": -2.8655,
+   "label": "leading"
+  }
+ },
+ "values": {
+  "date": "2026-12-09",
+  "open": 183.225,
+  "high": 189.35,
+  "low": 181.69,
+  "close": 188.41,
+  "volume": 17041200,
+  "dividend": 0.0,
+  "chg_raw_pct": 2.1635,
+  "chg_pct": 2.1635,
+  "gap_pct": -0.648,
+  "clv": 0.7546,
+  "vol_delta": 12858764.4909,
+  "cvd10": 31841111.2989,
+  "vwap10": 176.2564,
+  "close_vs_vwap10_pct": 6.8954,
+  "avg_vol20_prior": 19884990.0,
+  "vol_ratio": 0.857,
+  "up_days10": 6,
+  "down_days10": 4,
+  "up_vol10": 115767300.0,
+  "down_vol10": 74544800.0,
+  "udvr10": 1.553,
+  "udvr10_label": "buying-dominated",
+  "vt5_20": 0.6663,
+  "vt5_20_label": "quieter than usual",
+  "chg5_raw_pct": 2.4859,
+  "chg5_pct": 2.4859,
+  "chg10_raw_pct": 16.8942,
+  "chg10_pct": 16.8942,
+  "chg20_raw_pct": 11.6041,
+  "chg20_pct": 11.6041,
+  "divergence": "None",
+  "true_range": 7.66,
+  "atr14": 8.708,
+  "atr14_pct_of_close": 4.6218,
+  "range5_low": 168.9389,
+  "range5_high": 207.8811,
+  "macd": 2.0169,
+  "macd_signal": -1.3394,
+  "macd_hist": 3.3562,
+  "macd_note": "",
+  "sma20": 169.096,
+  "momentum_proxy": "bullish",
+  "hh20": 189.35,
+  "ll20": 142.28,
+  "hh60": 212.94,
+  "ll60": 142.28,
+  "hh120": 212.94,
+  "ll120": 106.37,
+  "high52w": 212.94,
+  "high52w_date": "2026-10-12",
+  "low52w": 106.37,
+  "low52w_date": "2026-06-25",
+  "bars_in_52w_window": 251,
+  "from_high52w_pct": -11.5197,
+  "from_low52w_pct": 77.127,
+  "tenkan": 177.075,
+  "kijun": 165.815,
+  "span_a": 192.9575,
+  "span_b": 188.745,
+  "kumo_top": 192.9575,
+  "kumo_bottom": 188.745,
+  "price_vs_kumo": "Below",
+  "tk_state": "Bullish",
+  "chikou": "Bullish Unobstructed",
+  "ichimoku_score": 1,
+  "ichimoku_regime": "Weak Bullish",
+  "darvas_ceiling": 212.94,
+  "darvas_ceiling_date": "2026-10-12",
+  "darvas_floor": 192.6,
+  "darvas_status": "Breakdown Below",
+  "darvas_age_bars": 41,
+  "darvas_old_box": false,
+  "darvas_crossing_date": "2026-10-16",
+  "darvas_crossing_bars_ago": 37,
+  "darvas_crossing_vol_ratio": 1.4244,
+  "darvas_crossing_volume_label": "inconclusive",
+  "rs20_GSPC": 15.0991,
+  "chg20_GSPC_pct": -3.4951,
+  "GSPC_close_date": "2026-12-09",
+  "rs20_IXIC": 15.6035,
+  "chg20_IXIC_pct": -3.9994,
+  "IXIC_close_date": "2026-12-09",
+  "rs20_DJI": 14.4696,
+  "chg20_DJI_pct": -2.8655,
+  "DJI_close_date": "2026-12-09",
+  "rs20_main": 15.0991,
+  "rs20_main_label": "leading",
+  "signal_vwap": 1,
+  "signal_ichimoku": 1,
+  "signal_macd": 1,
+  "signal_cvd": 1,
+  "confluence": "HIGH BULLISH",
+  "bull_signals": 4,
+  "bear_signals": 0,
+  "signals_available": 4,
+  "volume_confirmation": "NEUTRAL",
+  "confluence_final": "HIGH BULLISH",
+  "outlook_d1": 2.0,
+  "outlook_week1_low": 176.0969,
+  "outlook_week1_high": 200.7231,
+  "outlook_d2": 7.0,
+  "outlook_week2_low": 165.3687,
+  "outlook_week2_high": 211.4513,
+  "nearest_resistance": 188.745,
+  "nearest_support": 177.075
+ },
+ "reference_levels": {
+  "above": [
+   {
+    "name": "Kumo bottom",
+    "price": 188.745,
+    "dist_pct": 0.1778
+   },
+   {
+    "name": "20-bar high",
+    "price": 189.35,
+    "dist_pct": 0.4989
+   },
+   {
+    "name": "Darvas floor",
+    "price": 192.6,
+    "dist_pct": 2.2239
+   }
+  ],
+  "below": [
+   {
+    "name": "Tenkan",
+    "price": 177.075,
+    "dist_pct": -6.0161
+   },
+   {
+    "name": "VWAP10",
+    "price": 176.2564,
+    "dist_pct": -6.4506
+   },
+   {
+    "name": "Kijun",
+    "price": 165.815,
+    "dist_pct": -11.9925
+   }
+  ],
+  "notes": []
+ },
+ "outlook": {
+  "start_day": "2026-12-10",
+  "week1_end": "2026-12-11",
+  "week2_end": "2026-12-18",
+  "missing_sessions": [],
+  "closures": [],
+  "early_closes": [],
+  "d1": 2.0,
+  "d2": 7.0,
+  "sqrt_d1": 1.414,
+  "sqrt_d2": 2.646,
+  "week1_low": 176.0969,
+  "week1_high": 200.7231,
+  "week2_low": 165.3687,
+  "week2_high": 211.4513
+ },
+ "calibration_past_year": {
+  "5d_inside": "198",
+  "5d_windows": 246,
+  "5d_share_pct": 80.4878,
+  "10d_inside": "204",
+  "10d_windows": 241,
+  "10d_share_pct": 84.6473
+ },
+ "ex_dividends_last_60_days": [],
+ "overnight": {
+  "price": 184.725,
+  "time_et": "2026-12-10 11:40",
+  "session": "REGULAR",
+  "volume_since_close": 7323083,
+  "close_time_et": "16:00",
+  "last_close": 188.41,
+  "last_bar": "2026-12-09",
+  "move_pct": -1.9558,
+  "source": "Yahoo Finance 5-minute bars with extended hours (prepost=True), via the pipeline"
+ },
+ "scores": {
+  "note": "Statistics only: the readings behind the harness's pillars. Not advice; GitHub sets no entries, stops, targets or trade labels. The AI harness does the trade reasoning.",
+  "microstructure": {
+   "label": "BULLISH",
+   "bullish": 3,
+   "bearish": 0,
+   "readings": "close vs VWAP10 bullish, CVD10 bullish, UDVR10 bullish, divergence/volume trend neutral"
+  },
+  "momentum": {
+   "label": "BULLISH",
+   "bullish": 3,
+   "bearish": 0,
+   "readings": "Ichimoku bullish, MACD bullish, RS20 bullish (+15.10 pts vs main benchmark)"
+  },
+  "structure": {
+   "darvas_status": "Breakdown Below",
+   "darvas_old_box": false,
+   "support_dist_pct": -6.0161,
+   "support_dist_atr": 1.3017,
+   "resistance_dist_pct": 0.1778,
+   "resistance_dist_atr": 0.0385
+  },
+  "ratings_14d": {
+   "upgrades": 1,
+   "downgrades": 0,
+   "items": [
+    {
+     "date": "2026-12-01",
+     "title": "Bernstein initiates coverage of Palantir Technologies at Outperform, sets price target at $274",
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQc2Qxa0hFZEFXTVlfbS16S0pHdVJ5Z2wwOTVrSmo3V21GbXZPR1h0MDFfWkprSFFva01EcmdVcGxKMlhtOGxDTFBialJTZjFQQnlxT1Y3TGhfUV93WXRJaWxHWmJvQ0xXd2x4bG1STmNwX3lnR1JERmliOGRYbnJWdWUtUFBYbkkwaHgxM3lVbDY2dk56YlhsVmZYVjRfWVNhblRSMDJZcVVLTkE5V0tXNmJ3LXlFS2k4NEV3blFDc3JJZjFvN3F5WUtkRUVFR2hmeHZVS1ZrRGgxdGtmWTYzM3Rlay15Q1p3V3c?oc=5",
+     "direction": 1,
+     "change": "upgrade"
+    }
+   ]
+  }
+ }
+}
