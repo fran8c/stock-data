@@ -1,13 +1,13 @@
 RUN STATUS: OK with gaps
-Run time: 2026-12-09 22:36 SGT
+Run time: 2026-12-10 13:00 SGT
 Market data from (each market runs about 5 hours after its close):
-  - SGX: 2026-12-09 11:32 SGT, latest SGX session expected 2026-12-08
+  - SGX: 2026-12-10 13:00 SGT, latest SGX session expected 2026-12-09
   - US: 2026-12-09 22:36 SGT, latest US session expected 2026-12-08
 
 CRITICAL (0): these gaps break the harnesses
   - none
 
-GAPS (31): expected, marked NOT RETRIEVED in the files
+GAPS (32): expected, marked NOT RETRIEVED in the files
   - [SGX] D05.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run
   - [SGX] O39.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run
   - [SGX] U11.SI: Yahoo left out 2026-11-23 - kept the bar(s) saved on an earlier run
@@ -24,6 +24,7 @@ GAPS (31): expected, marked NOT RETRIEVED in the files
   - [SGX] U11.SI: CET1 and its minimum need the bank's own disclosure
   - [SGX] BN4.SI: 5-year P/E range - no positive annual figures in Yahoo's statements
   - [SGX] BS6.SI: 5-year P/E range - accounts are in CNY but the price is in SGD, so the ratio can't be built from this feed
+  - [SGX] BS6.SI: Google News feed failed (HTTPError)
   - [SGX] U96.SI: 5-year P/E range - no positive annual figures in Yahoo's statements
   - [SGX] Z74.SI: 5-year P/E range - no positive annual figures in Yahoo's statements
   - [SGX] No peers in peers.txt for: BS6.SI, U96.SI, Z74.SI - the harness will suggest some
@@ -38,4 +39,4 @@ GAPS (31): expected, marked NOT RETRIEVED in the files
   - Singapore MAS core inflation: feed not yet connected; see the MAS core inflation page
   - Singapore real GDP growth: feed not yet connected; see SingStat GDP releases
   - Singapore manufacturing PMI (SIPMM): published as a press release, not a data feed
-  - News: 2032 items have no summary (paywall or site blocks automated visits)
+  - News: 1995 items have no summary (paywall or site blocks automated visits)
