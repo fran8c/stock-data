@@ -1,0 +1,278 @@
+{
+ "symbol": "MU",
+ "market": "US",
+ "as_of": "2026-12-13",
+ "expected_session": "2026-12-11",
+ "last_bar": "2026-12-11",
+ "bars_used": 1255,
+ "bars_excluded": [],
+ "currency": "USD",
+ "tick": 0.01,
+ "main_comparator": "^GSPC",
+ "comparators": {
+  "^GSPC": {
+   "last_date": "2026-12-11",
+   "sessions_behind_stock": 0,
+   "rs20_pts": 1.7096,
+   "chg20_pct": -6.931,
+   "label": "leading"
+  },
+  "^IXIC": {
+   "last_date": "2026-12-11",
+   "sessions_behind_stock": 0,
+   "rs20_pts": 1.7884,
+   "chg20_pct": -7.0099,
+   "label": "leading"
+  },
+  "^DJI": {
+   "last_date": "2026-12-11",
+   "sessions_behind_stock": 0,
+   "rs20_pts": 1.0948,
+   "chg20_pct": -6.3162,
+   "label": "leading"
+  }
+ },
+ "values": {
+  "date": "2026-12-11",
+  "open": 727.78,
+  "high": 764.42,
+  "low": 719.56,
+  "close": 756.75,
+  "volume": 43327400,
+  "dividend": 0.0,
+  "chg_raw_pct": 6.619,
+  "chg_pct": 6.619,
+  "gap_pct": 2.5374,
+  "clv": 0.658,
+  "vol_delta": 28511476.7722,
+  "cvd10": 73911539.7717,
+  "vwap10": 717.5897,
+  "close_vs_vwap10_pct": 5.4572,
+  "avg_vol20_prior": 37203080.0,
+  "vol_ratio": 1.1646,
+  "up_days10": 5,
+  "down_days10": 5,
+  "up_vol10": 207336100.0,
+  "down_vol10": 172515400.0,
+  "udvr10": 1.2018,
+  "udvr10_label": "buying-dominated",
+  "vt5_20": 1.0739,
+  "vt5_20_label": "normal",
+  "chg5_raw_pct": 4.0807,
+  "chg5_pct": 4.0807,
+  "chg10_raw_pct": 16.9719,
+  "chg10_pct": 16.9719,
+  "chg20_raw_pct": -5.2214,
+  "chg20_pct": -5.2214,
+  "divergence": "None",
+  "true_range": 54.65,
+  "atr14": 62.5628,
+  "atr14_pct_of_close": 8.2673,
+  "range5_low": 616.8595,
+  "range5_high": 896.6405,
+  "macd": -22.422,
+  "macd_signal": -37.2245,
+  "macd_hist": 14.8025,
+  "macd_note": "",
+  "sma20": 698.213,
+  "momentum_proxy": "bullish",
+  "hh20": 796.18,
+  "ll20": 548.13,
+  "hh60": 1108.72,
+  "ll60": 548.13,
+  "hh120": 1255.0,
+  "ll120": 548.13,
+  "high52w": 1255.0,
+  "high52w_date": "2026-06-25",
+  "low52w": 221.69,
+  "low52w_date": "2025-12-17",
+  "bars_in_52w_window": 251,
+  "from_high52w_pct": -39.7012,
+  "from_low52w_pct": 241.355,
+  "tenkan": 715.305,
+  "kijun": 687.855,
+  "span_a": 915.5,
+  "span_b": 945.36,
+  "kumo_top": 945.36,
+  "kumo_bottom": 915.5,
+  "price_vs_kumo": "Below",
+  "tk_state": "Bullish",
+  "chikou": "Bearish Unobstructed",
+  "ichimoku_score": -1,
+  "ichimoku_regime": "Weak Bearish",
+  "darvas_ceiling": 1108.72,
+  "darvas_ceiling_date": "2026-09-25",
+  "darvas_floor": 1032.0,
+  "darvas_status": "Breakdown Below",
+  "darvas_age_bars": 54,
+  "darvas_old_box": false,
+  "darvas_crossing_date": "2026-10-09",
+  "darvas_crossing_bars_ago": 44,
+  "darvas_crossing_vol_ratio": 0.7716,
+  "darvas_crossing_volume_label": "fakeout / liquidity-trap risk",
+  "rs20_GSPC": 1.7096,
+  "chg20_GSPC_pct": -6.931,
+  "GSPC_close_date": "2026-12-11",
+  "rs20_IXIC": 1.7884,
+  "chg20_IXIC_pct": -7.0099,
+  "IXIC_close_date": "2026-12-11",
+  "rs20_DJI": 1.0948,
+  "chg20_DJI_pct": -6.3162,
+  "DJI_close_date": "2026-12-11",
+  "rs20_main": 1.7096,
+  "rs20_main_label": "leading",
+  "signal_vwap": 1,
+  "signal_ichimoku": -1,
+  "signal_macd": 1,
+  "signal_cvd": 1,
+  "confluence": "LEAN BULLISH",
+  "bull_signals": 3,
+  "bear_signals": 1,
+  "signals_available": 4,
+  "volume_confirmation": "CONFIRMS",
+  "confluence_final": "LEAN BULLISH",
+  "outlook_d1": 5.0,
+  "outlook_week1_low": 616.8595,
+  "outlook_week1_high": 896.6405,
+  "outlook_d2": 8.5,
+  "outlook_week2_low": 574.3793,
+  "outlook_week2_high": 939.1207,
+  "nearest_resistance": 796.18,
+  "nearest_support": 717.5897
+ },
+ "reference_levels": {
+  "above": [
+   {
+    "name": "20-bar high",
+    "price": 796.18,
+    "dist_pct": 5.2104
+   },
+   {
+    "name": "Kumo bottom",
+    "price": 915.5,
+    "dist_pct": 20.9779
+   },
+   {
+    "name": "Kumo top",
+    "price": 945.36,
+    "dist_pct": 24.9237
+   }
+  ],
+  "below": [
+   {
+    "name": "VWAP10",
+    "price": 717.5897,
+    "dist_pct": -5.1748
+   },
+   {
+    "name": "Tenkan",
+    "price": 715.305,
+    "dist_pct": -5.4767
+   },
+   {
+    "name": "Kijun",
+    "price": 687.855,
+    "dist_pct": -9.1041
+   }
+  ],
+  "notes": []
+ },
+ "outlook": {
+  "start_day": "2026-12-14",
+  "week1_end": "2026-12-18",
+  "week2_end": "2026-12-25",
+  "missing_sessions": [],
+  "closures": [
+   "2026-12-25"
+  ],
+  "early_closes": [
+   "2026-12-24"
+  ],
+  "d1": 5.0,
+  "d2": 8.5,
+  "sqrt_d1": 2.236,
+  "sqrt_d2": 2.915,
+  "week1_low": 616.8595,
+  "week1_high": 896.6405,
+  "week2_low": 574.3793,
+  "week2_high": 939.1207
+ },
+ "calibration_past_year": {
+  "5d_inside": "187",
+  "5d_windows": 246,
+  "5d_share_pct": 76.0163,
+  "10d_inside": "174",
+  "10d_windows": 241,
+  "10d_share_pct": 72.1992
+ },
+ "ex_dividends_last_60_days": [
+  {
+   "date": "2026-10-14",
+   "amount": 0.15
+  }
+ ],
+ "overnight": {
+  "price": 765.1,
+  "time_et": "2026-12-11 19:55",
+  "session": "AFTER-HOURS",
+  "volume_since_close": null,
+  "close_time_et": "16:00",
+  "last_close": 756.75,
+  "last_bar": "2026-12-11",
+  "move_pct": 1.1034,
+  "source": "Yahoo Finance 5-minute bars with extended hours (prepost=True), via the pipeline"
+ },
+ "scores": {
+  "note": "Statistics only: the readings behind the harness's pillars. Not advice; GitHub sets no entries, stops, targets or trade labels. The AI harness does the trade reasoning.",
+  "microstructure": {
+   "label": "BULLISH",
+   "bullish": 3,
+   "bearish": 0,
+   "readings": "close vs VWAP10 bullish, CVD10 bullish, UDVR10 bullish, divergence/volume trend neutral"
+  },
+  "momentum": {
+   "label": "MIXED",
+   "bullish": 2,
+   "bearish": 1,
+   "readings": "Ichimoku bearish, MACD bullish, RS20 bullish (+1.71 pts vs main benchmark)"
+  },
+  "structure": {
+   "darvas_status": "Breakdown Below",
+   "darvas_old_box": false,
+   "support_dist_pct": -5.1748,
+   "support_dist_atr": 0.6259,
+   "resistance_dist_pct": 5.2104,
+   "resistance_dist_atr": 0.6302
+  },
+  "ratings_14d": {
+   "upgrades": 1,
+   "downgrades": 2,
+   "items": [
+    {
+     "date": "2026-12-04",
+     "title": "Micron Stock Gets an Upgrade From Goldman. Why the Memory Boom Will Roll On.",
+     "source": "Barron's",
+     "url": "https://www.barrons.com/articles/micron-stock-memory-prices-859441c2?siteid=yhoof2&yptr=yahoo",
+     "direction": 1,
+     "change": "upgrade"
+    },
+    {
+     "date": "2026-12-07",
+     "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
+     "direction": -1,
+     "change": "downgrade"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "MU Stock Warning: Why This Analyst Just Downgraded Micron Stock",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZjdiNEJabWJhYWpMeEVzSFJ4d2ZPX25JYWItdEctbGVsQjkydGEwRm53RnRsLWlmYjJMcHNFcXRZbG9ud0gtZUluS2tTckJBV0ZhbnpVNjRhbHZ3MXZfMktvYWxNU180QzREYXRrdlhsV2VkcFJGR2RHR0VtSXQteGRmWTdfUkxGLWhVUzBKa1IxVVNNOGU3ZA?oc=5",
+     "direction": -1,
+     "change": "downgrade"
+    }
+   ]
+  }
+ }
+}

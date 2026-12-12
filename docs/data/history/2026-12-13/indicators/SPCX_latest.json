@@ -1,0 +1,257 @@
+{
+ "symbol": "SPCX",
+ "market": "US",
+ "as_of": "2026-12-13",
+ "expected_session": "2026-12-11",
+ "last_bar": "2026-12-11",
+ "bars_used": 127,
+ "bars_excluded": [],
+ "currency": "USD",
+ "tick": 0.01,
+ "main_comparator": "^GSPC",
+ "comparators": {
+  "^GSPC": {
+   "last_date": "2026-12-11",
+   "sessions_behind_stock": 0,
+   "rs20_pts": 10.3753,
+   "chg20_pct": -6.931,
+   "label": "leading"
+  },
+  "^IXIC": {
+   "last_date": "2026-12-11",
+   "sessions_behind_stock": 0,
+   "rs20_pts": 10.4542,
+   "chg20_pct": -7.0099,
+   "label": "leading"
+  },
+  "^DJI": {
+   "last_date": "2026-12-11",
+   "sessions_behind_stock": 0,
+   "rs20_pts": 9.7606,
+   "chg20_pct": -6.3162,
+   "label": "leading"
+  }
+ },
+ "values": {
+  "date": "2026-12-11",
+  "open": 138.67,
+  "high": 146.9,
+  "low": 136.6,
+  "close": 144.76,
+  "volume": 220444400,
+  "dividend": 0.0,
+  "chg_raw_pct": 3.9793,
+  "chg_pct": 3.9793,
+  "gap_pct": -0.3951,
+  "clv": 0.5845,
+  "vol_delta": 128842260.9709,
+  "cvd10": 190538893.4379,
+  "vwap10": 137.4069,
+  "close_vs_vwap10_pct": 5.3513,
+  "avg_vol20_prior": 92696010.0,
+  "vol_ratio": 2.3781,
+  "up_days10": 6,
+  "down_days10": 4,
+  "up_vol10": 666930200.0,
+  "down_vol10": 311514400.0,
+  "udvr10": 2.1409,
+  "udvr10_label": "buying-dominated",
+  "vt5_20": 1.2687,
+  "vt5_20_label": "busier",
+  "chg5_raw_pct": 9.6584,
+  "chg5_pct": 9.6584,
+  "chg10_raw_pct": 8.3614,
+  "chg10_pct": 8.3614,
+  "chg20_raw_pct": 3.4443,
+  "chg20_pct": 3.4443,
+  "divergence": "None",
+  "true_range": 10.3,
+  "atr14": 7.8532,
+  "atr14_pct_of_close": 5.425,
+  "range5_low": 127.2003,
+  "range5_high": 162.3197,
+  "macd": -0.6742,
+  "macd_signal": -2.0231,
+  "macd_hist": 1.3489,
+  "macd_note": "",
+  "sma20": 135.9705,
+  "momentum_proxy": "bullish",
+  "hh20": 147.29,
+  "ll20": 112.93,
+  "hh60": 176.42,
+  "ll60": 112.93,
+  "hh120": 176.42,
+  "ll120": 104.83,
+  "high52w": null,
+  "high52w_date": null,
+  "low52w": null,
+  "low52w_date": null,
+  "bars_in_52w_window": 127,
+  "from_high52w_pct": null,
+  "from_low52w_pct": null,
+  "tenkan": 136.89,
+  "kijun": 130.265,
+  "span_a": 148.515,
+  "span_b": 154.76,
+  "kumo_top": 154.76,
+  "kumo_bottom": 148.515,
+  "price_vs_kumo": "Below",
+  "tk_state": "Bullish",
+  "chikou": "Bullish Unobstructed",
+  "ichimoku_score": 1,
+  "ichimoku_regime": "Weak Bullish",
+  "darvas_ceiling": 176.42,
+  "darvas_ceiling_date": "2026-10-06",
+  "darvas_floor": 160.0,
+  "darvas_status": "Breakdown Below",
+  "darvas_age_bars": 47,
+  "darvas_old_box": false,
+  "darvas_crossing_date": "2026-10-13",
+  "darvas_crossing_bars_ago": 42,
+  "darvas_crossing_vol_ratio": 0.7208,
+  "darvas_crossing_volume_label": "fakeout / liquidity-trap risk",
+  "rs20_GSPC": 10.3753,
+  "chg20_GSPC_pct": -6.931,
+  "GSPC_close_date": "2026-12-11",
+  "rs20_IXIC": 10.4542,
+  "chg20_IXIC_pct": -7.0099,
+  "IXIC_close_date": "2026-12-11",
+  "rs20_DJI": 9.7606,
+  "chg20_DJI_pct": -6.3162,
+  "DJI_close_date": "2026-12-11",
+  "rs20_main": 10.3753,
+  "rs20_main_label": "leading",
+  "signal_vwap": 1,
+  "signal_ichimoku": 1,
+  "signal_macd": 1,
+  "signal_cvd": 1,
+  "confluence": "HIGH BULLISH",
+  "bull_signals": 4,
+  "bear_signals": 0,
+  "signals_available": 4,
+  "volume_confirmation": "CONFIRMS",
+  "confluence_final": "HIGH BULLISH",
+  "outlook_d1": 5.0,
+  "outlook_week1_low": 127.2003,
+  "outlook_week1_high": 162.3197,
+  "outlook_d2": 8.5,
+  "outlook_week2_low": 121.868,
+  "outlook_week2_high": 167.652,
+  "nearest_resistance": 147.29,
+  "nearest_support": 137.4069
+ },
+ "reference_levels": {
+  "above": [
+   {
+    "name": "20-bar high",
+    "price": 147.29,
+    "dist_pct": 1.7477
+   },
+   {
+    "name": "Kumo bottom",
+    "price": 148.515,
+    "dist_pct": 2.5939
+   },
+   {
+    "name": "Kumo top",
+    "price": 154.76,
+    "dist_pct": 6.908
+   }
+  ],
+  "below": [
+   {
+    "name": "VWAP10",
+    "price": 137.4069,
+    "dist_pct": -5.0795
+   },
+   {
+    "name": "Tenkan",
+    "price": 136.89,
+    "dist_pct": -5.4366
+   },
+   {
+    "name": "Kijun",
+    "price": 130.265,
+    "dist_pct": -10.0131
+   }
+  ],
+  "notes": []
+ },
+ "outlook": {
+  "start_day": "2026-12-14",
+  "week1_end": "2026-12-18",
+  "week2_end": "2026-12-25",
+  "missing_sessions": [],
+  "closures": [
+   "2026-12-25"
+  ],
+  "early_closes": [
+   "2026-12-24"
+  ],
+  "d1": 5.0,
+  "d2": 8.5,
+  "sqrt_d1": 2.236,
+  "sqrt_d2": 2.915,
+  "week1_low": 127.2003,
+  "week1_high": 162.3197,
+  "week2_low": 121.868,
+  "week2_high": 167.652
+ },
+ "calibration_past_year": {
+  "5d_inside": "99",
+  "5d_windows": 108,
+  "5d_share_pct": 91.6667,
+  "10d_inside": "102",
+  "10d_windows": 103,
+  "10d_share_pct": 99.0291
+ },
+ "ex_dividends_last_60_days": [],
+ "overnight": {
+  "price": 144.56,
+  "time_et": "2026-12-11 19:55",
+  "session": "AFTER-HOURS",
+  "volume_since_close": null,
+  "close_time_et": "16:00",
+  "last_close": 144.76,
+  "last_bar": "2026-12-11",
+  "move_pct": -0.1382,
+  "source": "Yahoo Finance 5-minute bars with extended hours (prepost=True), via the pipeline"
+ },
+ "scores": {
+  "note": "Statistics only: the readings behind the harness's pillars. Not advice; GitHub sets no entries, stops, targets or trade labels. The AI harness does the trade reasoning.",
+  "microstructure": {
+   "label": "BULLISH",
+   "bullish": 4,
+   "bearish": 0,
+   "readings": "close vs VWAP10 bullish, CVD10 bullish, UDVR10 bullish, divergence/volume trend bullish"
+  },
+  "momentum": {
+   "label": "BULLISH",
+   "bullish": 3,
+   "bearish": 0,
+   "readings": "Ichimoku bullish, MACD bullish, RS20 bullish (+10.38 pts vs main benchmark)"
+  },
+  "structure": {
+   "darvas_status": "Breakdown Below",
+   "darvas_old_box": false,
+   "support_dist_pct": -5.0795,
+   "support_dist_atr": 0.9363,
+   "resistance_dist_pct": 1.7477,
+   "resistance_dist_atr": 0.3222
+  },
+  "ratings_14d": {
+   "upgrades": 1,
+   "downgrades": 0,
+   "items": [
+    {
+     "date": "2026-12-01",
+     "title": "Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX",
+     "source": "Investor's Business Daily",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Tm1OMS1ZX1NwVUwwOTloUHJVZTFKUFVsc05IZjVpc0pMWnFVRzlRcVZvVFhHQ3JCSVpEWXVIQUpFblptMmdOVVhTLUdndVk4dndFckhZOFVzdVNNcXBDdmNZTDhuSUFwcjlFcU4wQXBJdVBKRVc1MmRBYw?oc=5",
+     "direction": 1,
+     "change": "upgrade"
+    }
+   ]
+  }
+ }
+}
