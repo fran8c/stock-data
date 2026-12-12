@@ -1,16 +1,15 @@
 Run the Individual Stock Harness v3.4 (saved in this chat or project) on the inputs below. If the harness is not saved here, paste the harness first, then these inputs.
 
-=== RUN INPUTS for the Individual Stock Harness v3.4 - from the user's own GitHub pipeline (fran8c/stock-data), run 2026-12-11 15:05 SGT ===
-as of: 2026-12-11
+=== RUN INPUTS for the Individual Stock Harness v3.4 - from the user's own GitHub pipeline (fran8c/stock-data), run 2026-12-12 15:02 SGT ===
+as of: 2026-12-12
 ticker: O39 on SGX
 mode: A
 depth: STANDARD
 output: STANDARD
-last_results_date: 2026-11-05 (source: Yahoo Finance via yfinance, https://finance.yahoo.com/quote/O39.SI/, retrieved 2026-12-11)
+last_results_date: 2026-11-05 (source: Yahoo Finance via yfinance, https://finance.yahoo.com/quote/O39.SI/, retrieved 2026-12-12)
 
 raw_market_data (O39.SI, 251 daily bars from Yahoo Finance via the pipeline; Close is the real close, not adjusted):
 Date,Open,High,Low,Close,Volume
-2025-12-11,18.96,19.04,18.95,18.95,4121100
 2025-12-12,19.1,19.2,19.04,19.2,5194292
 2025-12-15,19.08,19.29,19.06,19.29,2740400
 2025-12-16,19.3,19.47,19.25,19.44,4329800
@@ -261,10 +260,10 @@ Date,Open,High,Low,Close,Volume
 2026-12-08,26.25,26.43,26.16,26.34,4888050
 2026-12-09,26.07,26.26,25.61,26.06,6370130
 2026-12-10,26.15,26.28,25.95,26.05,4063160
+2026-12-11,25.5,25.61,24.78,24.8,13388360
 
 benchmark_data (Straits Times Index, ^STI, last 90 daily closes, Yahoo Finance via the pipeline):
 Date,Close
-2026-08-05,5581.3701
 2026-08-06,5638.9902
 2026-08-07,5698.4302
 2026-08-11,5754.1699
@@ -354,10 +353,10 @@ Date,Close
 2026-12-08,4940.4302
 2026-12-09,4906.1802
 2026-12-10,4909.1401
+2026-12-11,4777.29
 
 peer_data (DBS Group, D05.SI, last 90 daily closes, Yahoo Finance via the pipeline):
 Date,Close
-2026-08-05,73.55
 2026-08-06,75.08
 2026-08-07,76.33
 2026-08-11,76.99
@@ -447,10 +446,10 @@ Date,Close
 2026-12-08,65.5
 2026-12-09,64.87
 2026-12-10,64.84
+2026-12-11,62.12
 
 peer_data (UOB, U11.SI, last 90 daily closes, Yahoo Finance via the pipeline):
 Date,Close
-2026-08-05,43.06
 2026-08-06,43.58
 2026-08-07,43.3
 2026-08-11,42.16
@@ -540,6 +539,7 @@ Date,Close
 2026-12-08,35.35
 2026-12-09,35.18
 2026-12-10,35.2
+2026-12-11,33.8
 
 corporate_actions (dividends and splits, last 12 months, Yahoo Finance via the pipeline):
 Date,Type,Amount
@@ -551,58 +551,59 @@ Date,Type,Name
 2026-12-24,EARLY CLOSE,Christmas Eve
 2026-12-31,EARLY CLOSE,New Year's Eve
 2026-12-25,CLOSED,Christmas Day
+2027-01-01,CLOSED,New Year's Day
 
 github_ledger:
 INDICATOR LEDGER - O39.SI (SGX, SGD) - official figures computed by the pipeline
-as of 2026-12-11 | last bar 2026-12-10 | expected session 2026-12-10 | bars used 1255 | excluded none
-comparator ^STI ends 2026-12-10 (same as stock)
-comparator D05.SI ends 2026-12-10 (same as stock)
-comparator U11.SI ends 2026-12-10 (same as stock)
+as of 2026-12-12 | last bar 2026-12-11 | expected session 2026-12-11 | bars used 1256 | excluded none
+comparator ^STI ends 2026-12-11 (same as stock)
+comparator D05.SI ends 2026-12-11 (same as stock)
+comparator U11.SI ends 2026-12-11 (same as stock)
 ex-dates in last 60 days: none
 
 --- LAST 10 BARS ---
-      date    open    high     low   close        volume  avg_vol20_prior     clv     vol_delta  chg_raw_pct  chg_pct  gap_pct  vol_ratio
-2026-11-27 26.7000 26.8600 26.5800 26.8000  5132540.0000     7956776.4000  0.5714  2932880.0000       0.7140   0.7140   0.3382     0.6451
-2026-11-30 26.9500 27.1800 26.8300 26.9000  8910426.0000     7913914.4000 -0.6000 -5346255.6000       0.3731   0.3731   0.5597     1.1259
-2026-12-01 27.0000 27.1400 26.8000 26.8800  7483710.0000     8094074.7000 -0.5294 -3961964.1176      -0.0743  -0.0743   0.3717     0.9246
-2026-12-02 27.1000 27.1300 26.8000 26.8000  3906240.0000     7967449.2000 -1.0000 -3906240.0000      -0.2976  -0.2976   0.8185     0.4903
-2026-12-03 26.9000 27.5000 26.8300 27.1500 10088010.0000     7676667.2000 -0.0448  -451701.9403       1.3060   1.3060   0.3731     1.3141
-2026-12-04 27.1300 27.4600 27.1200 27.1600  3420110.0000     7604302.2000 -0.7647 -2615378.2353       0.0368   0.0368  -0.0737     0.4498
-2026-12-07 26.9500 26.9500 26.3100 26.3700  7565740.0000     7346262.7000 -0.8125 -6147163.7500      -2.9087  -2.9087  -0.7732     1.0299
-2026-12-08 26.2500 26.4300 26.1600 26.3400  4888050.0000     7108848.7000  0.3333  1629350.0000      -0.1138  -0.1138  -0.4551     0.6876
-2026-12-09 26.0700 26.2600 25.6100 26.0600  6370130.0000     6675405.7000  0.3846  2450050.0000      -1.0630  -1.0630  -1.0251     0.9543
-2026-12-10 26.1500 26.2800 25.9500 26.0500  4063160.0000     6559733.7000 -0.3939 -1600638.7879      -0.0384  -0.0384   0.3454     0.6194
-CVD10=-17,017,062
-VWAP10 = 26.7260; Close vs VWAP -2.53%
-Volume ratio = 4,063,160 / 6,559,733.7 = 0.6194
-UDVR10 (adjusted classification): up 4 vol 27,551,086 | down 6 vol 34,277,030 | ratio 0.8038 selling-dominated
-VT5/20 = 0.6919 quieter than usual; 5-bar chg raw -4.0516% adj -4.0516%
-ATR14 (Wilder) = 0.5501; last 14 TR: 0.68, 0.79, 0.35, 0.61, 0.28, 0.38, 0.34, 0.33, 0.70, 0.34, 0.85, 0.27, 0.73, 0.33
-ATR14 one-step check: previous ATR14 0.5670; latest TR = max(H-L, |H-prevC|, |L-prevC|) = 0.3300; (13 x 0.5670 + 0.3300) / 14 = 0.5501
-Expected 5-day range = 26.0500 +/- 0.5501*2.236 = 24.8200 - 27.2800
-MACD=-0.5936 Signal=-0.5982 Hist=0.0047; prev hist 0.0178 
-Momentum proxy (substitute only): SMA20 26.9205 -> bearish
-10-bar change raw -2.1045% adj -2.1045%; Divergence: None
-Tenkan=26.5550 Kijun=27.4950 SpanA=29.2025 SpanB=29.9900 | Kumo Below | TK Bearish | Chikou Bearish Unobstructed | score -3 -> Strong Bearish
-Darvas: ceiling 32.5700 on 2026-09-04, floor 31.2000, status Breakdown Below, age 68 bars OLD BOX (context only); crossing day 2026-09-15 (61 bars ago) vol ratio 1.4946 inconclusive
-RS20: stock 20-bar change raw -9.1385% adj -9.1385%
-  ^STI: -7.0714% ; RS20 = -2.0671 pts lagging  [^STI to 2026-12-10]
-  D05.SI: -8.6761% ; RS20 = -0.4624 pts in line  [D05.SI to 2026-12-10]
-  U11.SI: -6.8043% ; RS20 = -2.3341 pts lagging  [U11.SI to 2026-12-10]
-52w: high 32.5700 (2026-09-04) low 18.9500 (2025-12-11); from high -20.0184% from low 37.4670% (bars in window 251)
-20-bar HH 28.7000 LL 25.6100; 60-bar HH 32.3500 LL 25.6100; 120-bar HH 32.5700 LL 24.6500
-Levels above: Tenkan 26.5550 (+1.94%) | VWAP10 26.7260 (+2.60%) | Kijun 27.4950 (+5.55%)
-Levels below: 20-bar low / 60-bar low 25.6100 (-1.69%) | 120-bar low 24.6500 (-5.37%) | 52-week low 18.9500 (-27.26%)
-Signals: VWAP -1 Ichimoku -1 MACD 1 CVD -1 -> LEAN BEARISH (1 bull / 3 bear of 4); Volume Confirmation NEUTRAL; final LEAN BEARISH
+      date    open    high     low   close        volume  avg_vol20_prior     clv      vol_delta  chg_raw_pct  chg_pct  gap_pct  vol_ratio
+2026-11-30 26.9500 27.1800 26.8300 26.9000  8910426.0000     7913914.4000 -0.6000  -5346255.6000       0.3731   0.3731   0.5597     1.1259
+2026-12-01 27.0000 27.1400 26.8000 26.8800  7483710.0000     8094074.7000 -0.5294  -3961964.1176      -0.0743  -0.0743   0.3717     0.9246
+2026-12-02 27.1000 27.1300 26.8000 26.8000  3906240.0000     7967449.2000 -1.0000  -3906240.0000      -0.2976  -0.2976   0.8185     0.4903
+2026-12-03 26.9000 27.5000 26.8300 27.1500 10088010.0000     7676667.2000 -0.0448   -451701.9403       1.3060   1.3060   0.3731     1.3141
+2026-12-04 27.1300 27.4600 27.1200 27.1600  3420110.0000     7604302.2000 -0.7647  -2615378.2353       0.0368   0.0368  -0.0737     0.4498
+2026-12-07 26.9500 26.9500 26.3100 26.3700  7565740.0000     7346262.7000 -0.8125  -6147163.7500      -2.9087  -2.9087  -0.7732     1.0299
+2026-12-08 26.2500 26.4300 26.1600 26.3400  4888050.0000     7108848.7000  0.3333   1629350.0000      -0.1138  -0.1138  -0.4551     0.6876
+2026-12-09 26.0700 26.2600 25.6100 26.0600  6370130.0000     6675405.7000  0.3846   2450050.0000      -1.0630  -1.0630  -1.0251     0.9543
+2026-12-10 26.1500 26.2800 25.9500 26.0500  4063160.0000     6559733.7000 -0.3939  -1600638.7879      -0.0384  -0.0384   0.3454     0.6194
+2026-12-11 25.5000 25.6100 24.7800 24.8000 13388360.0000     6513721.2000 -0.9518 -12743137.8313      -4.7985  -4.7985  -2.1113     2.0554
+CVD10=-32,693,080
+VWAP10 = 26.4069; Close vs VWAP -6.08%
+Volume ratio = 13,388,360 / 6,513,721.2 = 2.0554
+UDVR10 (adjusted classification): up 3 vol 22,418,546 | down 7 vol 47,665,390 | ratio 0.4703 selling-dominated
+VT5/20 = 0.9876 normal; 5-bar chg raw -8.6892% adj -8.6892%
+ATR14 (Wilder) = 0.6015; last 14 TR: 0.79, 0.35, 0.61, 0.28, 0.38, 0.34, 0.33, 0.70, 0.34, 0.85, 0.27, 0.73, 0.33, 1.27
+ATR14 one-step check: previous ATR14 0.5501; latest TR = max(H-L, |H-prevC|, |L-prevC|) = 1.2700; (13 x 0.5501 + 1.2700) / 14 = 0.6015
+Expected 5-day range = 24.8000 +/- 0.6015*2.236 = 23.4550 - 26.1450
+MACD=-0.6959 Signal=-0.6178 Hist=-0.0782; prev hist 0.0047 
+Momentum proxy (substitute only): SMA20 26.7340 -> bearish
+10-bar change raw -7.4627% adj -7.4627%; Divergence: None
+Tenkan=26.1400 Kijun=27.0800 SpanA=29.1050 SpanB=29.8950 | Kumo Below | TK Bearish | Chikou Bearish Unobstructed | score -3 -> Strong Bearish
+Darvas: ceiling 32.5700 on 2026-09-04, floor 31.2000, status Breakdown Below, age 69 bars OLD BOX (context only); crossing day 2026-09-15 (62 bars ago) vol ratio 1.4946 inconclusive
+RS20: stock 20-bar change raw -13.0740% adj -13.0740%
+  ^STI: -8.6881% ; RS20 = -4.3858 pts lagging  [^STI to 2026-12-11]
+  D05.SI: -11.1302% ; RS20 = -1.9438 pts lagging  [D05.SI to 2026-12-11]
+  U11.SI: -10.4636% ; RS20 = -2.6104 pts lagging  [U11.SI to 2026-12-11]
+52w: high 32.5700 (2026-09-04) low 19.0400 (2025-12-12); from high -23.8563% from low 30.2521% (bars in window 251)
+20-bar HH 28.6900 LL 24.7800; 60-bar HH 32.3500 LL 24.7800; 120-bar HH 32.5700 LL 24.6500
+Levels above: Tenkan 26.1400 (+5.40%) | VWAP10 26.4069 (+6.48%) | Kijun 27.0800 (+9.19%)
+Levels below: 20-bar low / 60-bar low 24.7800 (-0.08%) | 120-bar low 24.6500 (-0.60%) | 52-week low 19.0400 (-23.23%)
+Signals: VWAP -1 Ichimoku -1 MACD -1 CVD -1 -> HIGH BEARISH (0 bull / 4 bear of 4); Volume Confirmation CONFIRMS; final HIGH BEARISH
 Calibration (past year): 5d 191/246 = 77.6423% ; 10d 175/241 = 72.6141%
-Outlook: start day 2026-12-11; missing sessions after last bar none; closures none; early closes none
-  Week 1 (to 2026-12-11) d=1.0: 26.0500 +/- 0.5501*1.0 -> 25.4999 - 26.6001
-  Week 2 cumulative (to 2026-12-18) d=6.0: 26.0500 +/- 0.5501*2.449 -> 24.7028 - 27.3972
+Outlook: start day 2026-12-14; missing sessions after last bar none; closures ['2026-12-25']; early closes ['2026-12-24']
+  Week 1 (to 2026-12-18) d=5.0: 24.8000 +/- 0.6015*2.236 -> 23.4550 - 26.1450
+  Week 2 cumulative (to 2026-12-25) d=8.5: 24.8000 +/- 0.6015*2.915 -> 23.0466 - 26.5534
 
 --- SCORES (statistics only, not advice: the readings behind the harness's pillars) ---
 Microstructure: BEARISH (0 bullish / 3 bearish of 4) - close vs VWAP10 bearish, CVD10 bearish, UDVR10 bearish, divergence/volume trend neutral
-Momentum: MIXED (1 bullish / 2 bearish of 3) - Ichimoku bearish, MACD bullish, RS20 bearish (-2.07 pts vs main benchmark)
-Structure: Darvas Breakdown Below (OLD BOX: context only); nearest support -1.69% (0.80 ATRs); nearest resistance +1.94% (0.92 ATRs)
+Momentum: BEARISH (0 bullish / 3 bearish of 3) - Ichimoku bearish, MACD bearish, RS20 bearish (-4.39 pts vs main benchmark)
+Structure: Darvas Breakdown Below (OLD BOX: context only); nearest support -0.08% (0.03 ATRs); nearest resistance +5.40% (2.23 ATRs)
 Broker rating changes, last 14 days: 0 upgrade(s), 1 downgrade(s)
   2026-12-09 downgrade: AEM Plunges 13% on Downgrade; DBS & OCBC Slide Ahead of Fed Decision
 
@@ -610,61 +611,61 @@ Broker rating changes, last 14 days: 0 upgrade(s), 1 downgrade(s)
 Week 2026-11-16 bars 5: O 28.63 C 26.54 H 28.69 L 26.38 prevC 28.53 chg raw -6.9751% adj -6.9751% up 1 dn 4 volx 1.0894 CVD -9,012,394 UD 0.1489 pos 0.0693 standout 2026-11-20 V 13,375,990 chg -3.2093% CLV -0.5362
 Week 2026-11-23 bars 5: O 26.06 C 26.8 H 27.2 L 25.86 prevC 26.54 chg raw 0.9797% adj 0.9797% up 3 dn 2 volx 0.8366 CVD 2,287,549 UD 1.1562 pos 0.7015 standout 2026-11-23 V 9,573,150 chg -0.4898% CLV 0.8644
 Week 2026-11-30 bars 5: O 26.95 C 27.16 H 27.5 L 26.8 prevC 26.8 chg raw 1.3433% adj 1.3433% up 3 dn 2 volx 0.8544 CVD -16,281,540 UD 1.9683 pos 0.5143 standout 2026-12-03 V 10,088,010 chg 1.3060% CLV -0.0448
-Week 2026-12-07 bars 4 (incomplete): O 26.95 C 26.05 H 26.95 L 25.61 prevC 27.16 chg raw -4.0869% adj -4.0869% up 0 dn 4 volx 0.7789 CVD -3,668,403 UD 0.0000 pos 0.3284 standout 2026-12-07 V 7,565,740 chg -2.9087% CLV -0.8125
+Week 2026-12-07 bars 5: O 26.95 C 24.8 H 26.95 L 24.78 prevC 27.16 chg raw -8.6892% adj -8.6892% up 0 dn 5 volx 0.9876 CVD -16,411,540 UD 0.0000 pos 0.0092 standout 2026-12-11 V 13,388,360 chg -4.7985% CLV -0.9518
 
 news_payload:
-NEWS PACK - from the user's own GitHub pipeline (fran8c/stock-data), run 2026-12-11 15:05 SGT. Collected by keyword rules from news feeds (Google News, Bing News, Yahoo Finance): every item is a candidate to check under news_rules D to I.
+NEWS PACK - from the user's own GitHub pipeline (fran8c/stock-data), run 2026-12-12 15:02 SGT. Collected by keyword rules from news feeds (Google News, Bing News, Yahoo Finance): every item is a candidate to check under news_rules D to I.
 Company: OCBC (O39 on SGX; Singapore) | sector words searched: Singapore banks | peers: DBS Group, UOB | home index: Straits Times Index | region: Asia
-Window: 2026-11-23 to 2026-12-11
+Window: 2026-11-28 to 2026-12-12
 SEARCH LOG
-COMPANY | Google News: "OCBC" (daily, last 30 days kept) | 228 | 126
-COMPANY | Bing News, 3 queries: "OCBC"; "OCBC" shares OR stock; "OCBC" results OR earnings OR dividend OR guidance (daily, counts combined) | 20 | 18
-COMPANY | Yahoo Finance news feed for O39.SI (daily) | 12 | 10
-COMPANY | C5: "OCBC" results date OR ex-dividend date 2026 | 4 | 4
+COMPANY | Google News: "OCBC" (daily, last 30 days kept) | 222 | 63
+COMPANY | Bing News, 3 queries: "OCBC"; "OCBC" shares OR stock; "OCBC" results OR earnings OR dividend OR guidance (daily, counts combined) | 20 | 11
+COMPANY | Yahoo Finance news feed for O39.SI (daily) | 12 | 2
+COMPANY | C5: "OCBC" results date OR ex-dividend date 2026 | 6 | 5
 SECTOR | S1: Singapore banks news December 2026 | 25 | 25
 SECTOR | S2: DBS Group UOB OCBC shares December 2026 | 25 | 25
-COUNTRY/MACRO | K1: Singapore stock market STI 10 December 2026 | 25 | 25
+COUNTRY/MACRO | K1: Singapore stock market STI 11 December 2026 | 25 | 25
 COUNTRY/MACRO | K2: Singapore MAS OR economy OR inflation December 2026 | 25 | 25
-COUNTRY/MACRO | K3: MAS next policy meeting date 2026 | 3 | 3
+COUNTRY/MACRO | K3: MAS next policy meeting date 2026 | 2 | 2
 COUNTRY/MACRO | K3: Singapore GDP release date 2026 | 25 | 25
 GLOBAL/REGIONAL | G1: global markets central banks oil December 2026 | 25 | 25
-GLOBAL/REGIONAL | G2: Asia markets 10 December 2026 | 25 | 25
+GLOBAL/REGIONAL | G2: Asia markets 11 December 2026 | 25 | 25
+DATE-SPECIFIC | D 2026-12-11: "OCBC" OR "Straits Times Index" 11 December 2026 | 25 | 25
 DATE-SPECIFIC | D 2026-12-07: "OCBC" OR "Straits Times Index" 7 December 2026 | 25 | 25
 DATE-SPECIFIC | D 2026-12-09: "OCBC" OR "Straits Times Index" 9 December 2026 | 25 | 25
-DATE-SPECIFIC | D 2026-11-24: "OCBC" OR "Straits Times Index" 24 November 2026 | 25 | 25
 ITEMS
-COMPANY | 2026-11-27 | Easy money days are over when it comes to Singapore industrials: OCBC | The Edge Singapore | https://news.google.com/rss/articles/CBMivwFBVV95cUxPbXNqMExrZzR5aEtjdWxmNy1yYTNUbWliSlgwNUxQd256T1pyNTRZak90eGZvT1BxQWpzSFdwcTg1T2pjZm1UT3ZoODJYUHhkemxHTWpFN3p3eGxIa0h3cFgwWU9lZDRTYWdGMGZualoxMFVZM3RoRmVJMU1Rc0lXSGpWVnFxYXFFdEs1cU1NcE1Damp0cFVkWlVZSVp3VDlLV1F4Ql82dUVnWkpvMHk0VW1RbjlMVVh3T21uVGRETQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
 COMPANY | 2026-12-01 | OCBC Al-Amin appoints former MARC chief Arshad Mohamed Ismail as new CEO | The Star | https://www.thestar.com.my/business/business-news/2026/12/01/ocbc-al-amin-appoints-former-marc-chief-arshad-mohamed-ismail-as-new-ceo | CORROBORATED | NEW/RECYCLED not checked | MANAGEMENT; reaction day 2026-12-01: chg -0.07%, gap +0.37%, vol 0.92x; OCBC Al-Amin Bank Bhd, a wholly owned Islamic banking subsidiary of OCBC Bank (Malaysia) Bhd has appointed Arshad Mohamed Ismail as its chief executive officer (CEO) with effect from Jan 6, 2027. | none stated
 COMPANY | 2026-12-02 | OCBC NISP Reports Termination Notification Regarding Conditional Share Agreement | TipRanks | https://www.tipranks.com/news/company-announcements/ocbc-nisp-reports-termination-notification-regarding-conditional-share-agreement | SINGLE-SOURCE | NEW/RECYCLED not checked | DEAL; reaction day 2026-12-02: chg -0.30%, gap +0.82%, vol 0.49x; PT Bank OCBC NISP Tbk ( ($ID:NISP) ) has shared an announcement. PT Bank OCBC NISP Tbk operates in the banking industry. On December 1, 2026, the bank received a ... | none stated
 COMPANY | 2026-12-04 | Singapore netballers set up Nations Cup final date with Samoa after revenge 66-24 win over Malaysia | The Straits Times | https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSGNPZzdvblNHblVDaVcyd0JtZmNic1hxTE1rVnNUX2hHRzQ4MWItM0JldlA4ZnRMSkNZVkVZeDQwUzJOTFVITDIxNjA5UmVWZ0Y4VHRyd2hqSEVsQzNfNlhMTGpHVmVUUkpkT1dPc1ZGUEVxV040d2MzcFRHczIxTDJrQTRHcFhxZkxjWVhDVFVaZkxCTms4akFqTmJtRnJkUlEwSXhzMU41YVZ2RmhxYTh4SEFfMHBXV21oWGpaZTk?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COMPANY | 2026-12-07 | Singapore Market Roundup (07-Dec-2026): OCBC's Cheng lowers Foundation Healthcare's fair value | Smartkarma | https://news.google.com/rss/articles/CBMixgFBVV95cUxNb1dIMUhHRlR0WjhRVEdNaVVqOGdvZVpaeEF6ZFRpOXhaSkUyQnlBMjBSOHZpeDlYSEMzZVNRSkxPcE55YTZhVVBOTnIwbnRiVVR1TmF4dDN6T2ZJN3VtaDFhOFZoYzdvSndNbWhiZVBBWTRNaDlOc25yazNURDVzSl9aUzZGck1sS2FxNWtoVG1BSWJZWlk4NnloTmVacFdKVGlNMGpINFQzRHctcXVVOFF1bXlfUWhRUEtPbUFXOXRMNUwzcWc?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | found by D 2026-12-07; headline only (no summary in the feed; open the link before relying on it) | none stated
 COMPANY | 2026-12-08 | OCBC expands SIT partnership for frontier tech; moves 2,000 staff to Punggol Digital District | The Business Times | https://www.businesstimes.com.sg/companies-markets/ocbc-expands-sit-partnership-frontier-tech-moves-2000-staff-punggol-digital-district | CORROBORATED | NEW/RECYCLED not checked | DEAL; reaction day 2026-12-08: chg -0.11%, gap -0.46%, vol 0.69x; It involves research in applied artificial intelligence, quantum technologies and smart building solutions Read more at The Business Times. | none stated
-COMPANY | 2026-12-08 | OCBC and SIT to Explore AI Agents, Quantum-Safe Banking | Fintech Singapore | https://news.google.com/rss/articles/CBMifkFVX3lxTE9PeXhWdl9FZTBWZElxMDRGMW9FQVFBWmVNRlpWMWdnUnNOdnY5cmpkYWxqVVNqUXlST0c0Q2pYSEwzcXU5a0lLbW1zWmRVdk4tLWMweWJ6dUNSZ2dUSjAyS1RZb18tNmdwWGpFLTVqcEVEemlfTXZSR3Y3bGZDZw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | found by D 2026-12-07; headline only (no summary in the feed; open the link before relying on it) | none stated
 COMPANY | 2026-12-09 | AEM Plunges 13% on Downgrade; DBS & OCBC Slide Ahead of Fed Decision | Moomoo | https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWmdCNTBHUFpRT2gzc2g2WnV0aFdrQWhxRC10QnRBQzY0bnlISzNLV1QtS1JmOTNSaVhMalFpN3h2WXRqcFotOHVpTWJTNmI1T1ZVS041NXdEQnpESVZtTVZFczlkci1TWXdGOXpKQ01FU2tqMGRnR3Y4QzNuUlNPd0hGeXpwU0hXc0tLRUc3RW9nZHZSalJ4SF91MmE5cm9nUFdHWG9NekY?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | RATING CHANGE; reaction day 2026-12-09: chg -1.06%, gap -1.03%, vol 0.95x BIG MOVE; headline only (no summary in the feed; open the link before relying on it) | none stated
 COMPANY | 2026-12-09 | OCBC, SIT extend partnership to develop AI, quantum technologies | TNGlobal | https://news.google.com/rss/articles/CBMinwFBVV95cUxQNTREVUc4QnFEblprRlVDVGdnQzJNbVFTSGVoaUdPUHl4Sk01UkhOdVFobnFacEZyVWZpUWVUcDRHT0RYWW5pR0FScExOTVBfdzVrMkhkQXYxaGpVQ1pxRXRTa2ZLbmNyR04wUzhfZnRocDhSbFFqeWpMcnhQZ1Y1Rlg5SnhBVGdkWnV3UWg2U1E4NkhEbzl2OUdYSkxPbDA?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | DEAL; reaction day 2026-12-09: chg -1.06%, gap -1.03%, vol 0.95x BIG MOVE; headline only (no summary in the feed; open the link before relying on it) | none stated
-COMPANY | 2026-12-09 | Oversea-Chinese Banking Corporation Limited (O39.SI) stock price, news, quote and history | Yahoo Finance Singapore | https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BY0taMi1oSDg1ZnlEUjVkY2YzS05sQnBieGc4Z0lhQkRwQVZOOG5RV0xUREFLelh5LTJBbG43VHBmdE9tOHFKUWpOZjg1UWtuN3p1Zw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-SECTOR | 2026-12-11 | DBS and Digital Challengers Lead Singapore Bank Customer Satisfaction Rankings 2026 | FF News | https://news.google.com/rss/articles/CBMiswFBVV95cUxQWDN3RjhnUGxWbjRVdW5wWDZxUlNZblBTdzdXYWVBekJBY0hXOTlkTnR3QVV4VDFuaWVrcldLWWFlV0JWV2p1dDBmTTdBQW1JTmFadTZYaGtyeXlPNnFNRERmYkVFa1A0elNaNmJGOURwRXdoZUp2U1BGR21YV0p4Mm52QUdObVVLTVBkeDBNemhmLWxkOGdQdE1rRWNYd010Zm5obWpQa0tXSUJKWFJIR2tfTQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-SECTOR | 2026-12-11 | Barclays Names Joanne Chan as Singapore Country CEO | Hubbis | https://news.google.com/rss/articles/CBMihgFBVV95cUxQSFhuNUcyUFNzRHFlRVJ1YVVUZ2Y3RFBhSUs3NFl3S0tmMGRSV2x1Tk1xV2dFRXRoNlVVQU5GQmRlVjZqNDF4MnJvNW16UEJmaHNsanJ4dlBGTW1DZlhuVFFSb1NIOWl4WjFGdzJVY0lwRm1KU29JRGZia1o2cFJKbHVHYm5yUQ?oc=5 | CORROBORATED | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-SECTOR | 2026-12-11 | Singapore’s three major bank stocks fall more than 2% in early trade as AI financing fears grow | 联合早报 | https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN3cxRkZnaExJdGoyMF91T08tU25fVWxBbDBYRU9RNkRhdFpnZ3IyRko3V1lYSUNyeDVORTJPM1F6MVhmWFphU0FfSk1pNkhpX3hmQlRYTUVnMW9Va0tqM0NqZEpmbTlwNlNkUEszdkVTYzJLT01uUkJpZl9BYjZNakp2YWgtYkhwM2ptbUFSUFFoRWlGV2lzd1VBTGtCdFlfUFRXZ2cwdF9xN3djWXdEc05qTjlRYW5TLTYxbURjcEtaakRLMFpuWQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-SECTOR | 2026-12-11 | Bloodbath across regional markets; STI opens 1.6% lower on Friday as banks lead losses | The Business Times | https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHFjakdVYmtNaTVvaG5FRmRhdXlJYVd2S2NnejB1c3ZxVnRyZm1aeGtOYjkzVEdOaWZpWEFyV01neG5zLWlMc3g5YjFTdlc5anFQWDBpWkdFQ0duOW9zRDNRVGR1YVY4OW42cVBNbzNGd25LczI2dGhrWGdJN1lTVmVET0M1SUFtRnd1Rnl6YXVHNDhveVZfaG5VelFmYVdadF8yTkNjakVVV2JHU1Q4YVM4RGdpQmw3NTdVUHI5UDBhOG90bTlLQw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-SECTOR | 2026-12-11 | Singapore’s Seviora signs MoU with Emirates Investment Bank | Fund Selector Asia | https://news.google.com/rss/articles/CBMikgFBVV95cUxQUkRCdXFlUGZ4Q2R5VFNtOHJIdXdaYmpKNjEwazNpZUJCUWZvTml1ODd2eWJLZFdHczBCSHl4R3g2M2hOUlRlXzF2MkN2VWUwTGhJSzlLaERSRGRNbWVVVFZTWjR5cnFvUTd0MEVwaEpodmotbEdJRUdrZnRtZVRGOW43aUJTOFYzZm5DdU9HTXJKZw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COMPANY | 2026-12-09 | S$10,000 in OCBC Shares: How Much Dividend Income Could You Receive in 2027? | Yahoo News Singapore | https://news.google.com/rss/articles/CBMickFVX3lxTFBia2x0ajNyZWdSNmliUXVMS2tORzBrejJsbDZTa05EdWFCZERUMnlZTnR1RUw2QmdKaVhOZFFtMGFXbGdnSk0yNHNoZ2VId0tidng4MFRzQS1MbzVXYkswc1dRN05iRThiRmdCTkwzM29sQQ?oc=5 | CORROBORATED | NEW/RECYCLED not checked | found by D 2026-12-07; headline only (no summary in the feed; open the link before relying on it) | none stated
+COMPANY | 2026-12-10 | Oversea-Chinese Banking Corporation Limited (O39.SI) stock price, news, quote and history | Yahoo Finance Singapore | https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BY0taMi1oSDg1ZnlEUjVkY2YzS05sQnBieGc4Z0lhQkRwQVZOOG5RV0xUREFLelh5LTJBbG43VHBmdE9tOHFKUWpOZjg1UWtuN3p1Zw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COMPANY | 2026-12-11 | Quarterly vs Half-Yearly Dividends: Which Is Better for Investors? | The Smart Investor | https://news.google.com/rss/articles/CBMingFBVV95cUxPZVBLODVLSFB4cENVcFA4UXFVbnJfTGQ4ZVRUSjBTN0IyUld0UlNVWEtKOTNDZkRvZUVPakt4R185Q0gxZTA1VmlEeXVsRF9TY3gxVFQ5SG83LU1paWUzR2VtRmpNZE9ZRHNFRHlzMFN5WmhTZnZXMDRGc2xBYmJPdFdUTGVpNmI2MXFJVEFDOGxlWlg3VG1JazhZaFcyQQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COMPANY | 2026-12-12 | Best Bank Offers in Singapore (December 2026): UOB Festive Savings, DBS Half-Priced Holidays, and More | MoneySmart | https://news.google.com/rss/articles/CBMidkFVX3lxTE9famtmQjVkRmJCTkJ0M0sxdElVRmN0WExWOGRMa1FSVGw5VTBPTkI4ZnJGa0JmSlQwbGxOMk5keFBsQktxdDNWcmJfZE5iRHF3R0I1ZWlTTXZzVy1RdVdNUUM5dmEyQU5SOUExNEowREpEbmphTXc?oc=5 | CORROBORATED | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
 SECTOR | 2026-12-11 | Singapore Bank Rankings 2026: How Gen Z and Baby Boomers Differ in Brand Loyalty | FF News | https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2FnbkdxM3lEUzFxTFBJNi1QZmFyaU1KanJ4eTJ4NXFvZVhzVmpWTnB4d0tyVGMtYWhZR19Dd180c3M5Y0FBZTdvdERxSGc2MnRub1dpbHRobGx3cTgxdzIzVFRIcTR2QnJxbEdUdmJlcklnVHExS0ZlaXo2VmFER0dZWlE1Umk5NE11dWdJTHNwdDhVc1pZbHJXQXZ2MzYyV1NHRlpYcVY0MmY4dzg2NExkMA?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+SECTOR | 2026-12-11 | Singapore’s three major bank stocks fall more than 2% in early trade as AI financing fears grow | 联合早报 | https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN3cxRkZnaExJdGoyMF91T08tU25fVWxBbDBYRU9RNkRhdFpnZ3IyRko3V1lYSUNyeDVORTJPM1F6MVhmWFphU0FfSk1pNkhpX3hmQlRYTUVnMW9Va0tqM0NqZEpmbTlwNlNkUEszdkVTYzJLT01uUkJpZl9BYjZNakp2YWgtYkhwM2ptbUFSUFFoRWlGV2lzd1VBTGtCdFlfUFRXZ2cwdF9xN3djWXdEc05qTjlRYW5TLTYxbURjcEtaakRLMFpuWQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+SECTOR | 2026-12-11 | Bloodbath across regional markets; STI opens 1.6% lower on Friday | The Business Times | https://news.google.com/rss/articles/CBMisAFBVV95cUxNOGQ5SVRNU2lHTHNmd3lqbW01R0RaR3F2TEdGbDlZb3V0UjFOcGJ5TWFnZVZHYkJ3ZGdFX28telJORDNBcV9wTmtqanlWYWk4a3hxRjBSR29lY2phb2F3OUVvRHg3VDFBTU5HSjd3MldtdTliWUpzZVljT1VraVpKS2x0ZHRhOUhyQjVpUER5M2JsM01YdEdmRVF6eDh3dVVDR29vSXhqZHkyRXRCRDZLRw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+SECTOR | 2026-12-11 | Singapore’s Seviora signs MoU with Emirates Investment Bank | Fund Selector Asia | https://news.google.com/rss/articles/CBMikgFBVV95cUxQUkRCdXFlUGZ4Q2R5VFNtOHJIdXdaYmpKNjEwazNpZUJCUWZvTml1ODd2eWJLZFdHczBCSHl4R3g2M2hOUlRlXzF2MkN2VWUwTGhJSzlLaERSRGRNbWVVVFZTWjR5cnFvUTd0MEVwaEpodmotbEdJRUdrZnRtZVRGOW43aUJTOFYzZm5DdU9HTXJKZw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+SECTOR | 2026-12-11 | DBS and Digital Challengers Lead Singapore Bank Customer Satisfaction Rankings 2026 | FF News | https://news.google.com/rss/articles/CBMiswFBVV95cUxQWDN3RjhnUGxWbjRVdW5wWDZxUlNZblBTdzdXYWVBekJBY0hXOTlkTnR3QVV4VDFuaWVrcldLWWFlV0JWV2p1dDBmTTdBQW1JTmFadTZYaGtyeXlPNnFNRERmYkVFa1A0elNaNmJGOURwRXdoZUp2U1BGR21YV0p4Mm52QUdObVVLTVBkeDBNemhmLWxkOGdQdE1rRWNYd010Zm5obWpQa0tXSUJKWFJIR2tfTQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+SECTOR | 2026-12-12 | 10 Best Savings Accounts in Singapore with the Highest Interest Rates (December 2026) | MoneySmart | https://news.google.com/rss/articles/CBMiggFBVV95cUxOUkFLQTdGM1RPSDZGSmkxYlZwUEt5MF93MjExRThTSDUzX0Nqc0V6clNyTk5jbGExU3dleVVBVHNOQ2lqY2dUSENXSzllVWROMFZQU0dFNFU2WWcyZHVUY3dxVFlnN2N4YkprODlTTTVqUGRwUWdzZ1dvTUxwTEs5cFBB?oc=5 | CORROBORATED | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COUNTRY/MACRO | 2026-12-11 | Wall Street sell-off spreads to Asia-Pacific as STI tumbles 2.69% below 4,800 | 联合早报 | https://news.google.com/rss/articles/CBMipwFBVV95cUxPWFI4SGlzRDFFNEVmdGYxdFdwUThPYU05bkViNE1TbWRudjdNRndfVkl3ZGNTRHlGTFIyZjRLazlUeHdiVVFaUGZGb1RSMWxKT1BSNWs1c0psVGM2LVV6WnJXZlE2bE8yZmE4bjNac0JQbEtRMjBLajVVa2NleFJSMzdXczlBVEdmcTN3S0JNelFFYVBrZVVfVFdWVC1MZTFfMWVtVFU0NA?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COUNTRY/MACRO | 2026-12-11 | STI Index (^STI) charts, data and news | Yahoo Finance Singapore | https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2RVVLTWwwbXljUFZNNGZEZlhya3NDbXp1YmFyaUNrNW42VDV5WjEzcE0weWVGdDZ2NkVfTGFLVTQxR3lERlRmeG9ENnNLU0JRUUowdg?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
 COUNTRY/MACRO | 2026-12-11 | Recent corrections an opportunity to increase exposure to Singapore: OCBC | The Edge Singapore | https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZmQzTjNjZUpSdWpJczY0RGZhZlc4OE1IU21JUnhqZU9FZHFaX09jT1Z4V3hmTGp3bVJsWXhoRWVtS1BrbDNGeFY0QXJiM3JaVkI1Z1Awakp3cmw1Y2xoRjRqZEhFaHlzQmxlY2hhbHk4OTVLRGVGQzdYWE5udVQyZjJLQ3U1MHhHVVNLX285R3g1T0Fvb1hLdGdMRDJYN01Rc2dyMkdlYUlJbHZfX3M3WWtDdmc5OGtlX1FGMHpZZUE1ZkU?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COUNTRY/MACRO | 2026-12-11 | Daily Markets Briefing: STI up 0.06%; Top stock is SIA | Singapore Business Review | https://news.google.com/rss/articles/CBMiggFBVV95cUxQRlhxanliM2dYSUdsN1JxWnpQOEtTcDcyZnUwb3dmSWttRzczYV84U2NfYmgzMXdUMk9WWVRYUXdCQTRoTVZjNHV2N3Brc3NVczlBVFhKd2dSZGxKZFF3RjlHUHJtYWdLbl9FZ0YtcVNYV2E5ZVdnWkQxOHN1WmtSSHJR?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COUNTRY/MACRO | 2026-12-11 | Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street | Yahoo Finance Singapore | https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNTItN1BtMm1XdDlZUkpkd2lvSEFjUmYxeEp1SDU0UjY4bzE0QjZMUmR4cWJLcUlPaU00SnIwdmpqY2pwTFlESnV0c244UjVvNEVyUlZsU3hYX3ZzeUpfV1FHSWRXNmcxNHBpSDBWZ2pEMkZmd3NKYnhSVGtsYVpFeXZZZHIzWVpLYUdWVUtSMnFnWTJ5VUJTdzRybnAwTTdqc1pvMkpQSExqeXBRZlVJSlM2Y3N3QjlSZ3JlbFd0LWViZXh1eC1GWkx0ZnJydWJlN2lTTUJkaw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COUNTRY/MACRO | 2026-12-11 | 2026 Year-in-Review: 4 SGX Blue Chips Crushing the Market by 2x | Yahoo News Singapore | https://news.google.com/rss/articles/CBMicEFVX3lxTE5nNm51SHlkUUNzcHFaSGltd2EycHJ2TGFBcU9mYnlGN1h2NjZ2WnZ5Ri15UjVoalg4T1NBMGlXajJQRWQ2Zy1qUGtaYk5yenZmalJOejk5Nk9XeEdyYktqM1ZtemhPaFVkSFpneFQ1MHY?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COUNTRY/MACRO | 2026-12-11 | Heading into 2027, growth undergoes reconfiguration | The Edge Singapore | https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSlNONmF3YUItaVNtY19PRnZnRDJraXJSZHFya2VaNURBTFNKanVBR3JkU0VadzYwSktENE05V1FiOTVWWVFiZGhWVjJXOE9XcnRpYUZrYnQ5NEI5OXFJSGFfNHJzVWR0LVZrM3ZNUjZFQTRBM0pDNzZFQWFqUmtvaXB3UUVLeUk0QVR6UnZLdF9FeFJHN2JCWU9JWGczcjRlVmtoOVFMZDN5UDA?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COUNTRY/MACRO | 2026-12-11 | Zacks Industry Outlook Highlights Super Group, Corsair and Accel | Yahoo Finance Singapore | https://news.google.com/rss/articles/CBMikgFBVV95cUxNd3hzSkl3cjluc19MS3ZaZUZDNHRhay0xNTZlc05nOFd1NmVORklXSFJWclgwX2J4S3FjR3c3VlYwZmFQWVpuQXZSb3MzdjBfV0J2a1NYbklkN0FDYnc5cmV4bGh2NjM2S1poOHp4Y2FMS2RRdHBZcWdfaFJXTHItT2JQUzBMWU1LREJqYld4aUdQQQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-GLOBAL/REGIONAL | 2026-12-10 | Crude Oil and Nasdaq Outlook: Geopolitical and Cyber Risks in Focus | FOREX.com | https://news.google.com/rss/articles/CBMiswFBVV95cUxOLTh0c2JsRmlVdWRGVHd3cHM5UzBUU1NqX1VqSDZHLXFmOUdOZ1NnNU0wTm5DU3RTcmFZRF8xakZCNkNfX2lEUWdtZE9qYmQ0WWJjWnhsOVRjQV91bndIYmFPR2dFRy1zV1VGbW5ISjFTMlZXaFpRNWtvUGFxM1RnTW9ZNmlCbGhBQzFqY1NkLVY5eTdpS01YVC1GSFBuNC1oZXZIbUc0cjlEZFBoZkI4VzhuQQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-GLOBAL/REGIONAL | 2026-12-10 | Putin Supports Central Bank Governor Nabiullina Amid War Economy | Global Banking & Finance Review | https://news.google.com/rss/articles/CBMimgFBVV95cUxOVlJxQTlFUUZoMEtlZU1VV1NDSncxRDFfSGVXSWUycmZ2eWdfeHB6RHJQZjlTaW5JdzVnSDJjalVCMlRjMlZPd1VlYzhWc0ZlZ00wWERfdXRhNU9QYWVLLXVYeDQzUnZ0a2dzNl9vTmZqOXo4ZHVRZHhuTnlnY1lTbWtXbDVqNFdndHUySkthbmk4RU1tYWR6UzVR?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-GLOBAL/REGIONAL | 2026-12-10 | Kazakhstan to build digital capital markets platform for oil, uranium, gold | jiji press | https://news.google.com/rss/articles/CBMifkFVX3lxTE93V1BRZVpjNS16VTV6RG1RM3pQVVFHNWZsYjREcVk4Yjd6eUs2UW53MDkxREZPNnZwdFFRZjhVb1ZGTTFxWG9BSVZKYlRIZndBOUxtZTZFdEsxVG1xd2YxWkJUbVJXUkY4alluUFg3bnRibXk1THRJYmJadEdaZw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-GLOBAL/REGIONAL | 2026-12-11 | Global growth forecast raised to 2.8% on AI boom: Fitch | Anadolu Ajansı | https://news.google.com/rss/articles/CBMimAFBVV95cUxQVmNzOWdUTjVhVGxXMkFqb3ZYZUZxbzdYcWQySXYwOWJXT0N5eDJlM2RreFN3X1pESmNPYU1pS0E3aHlLU0gyRUh6cFEwMXcwcXhYZktabFE0RFgzLXFiR2RreFdTQTlIa2xVREIzQ2hnb2RTbTF2aloyR2xMbkpQVjYtQTBNOXA0bGl0ZmtaYzdrTUR0Si1PQg?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-GLOBAL/REGIONAL | 2026-12-11 | Ukraine's Central Bank Governor Andriy Pyshnyi Resigns Amid Tensions | Global Banking & Finance Review | https://news.google.com/rss/articles/CBMilgFBVV95cUxQczVSelZwNlRQdm15LU9HcllWV25GbVRmUThJbzdyZ2JqeURHTWkwQkJXa3J0SUlKdW5KeVlTalNoNEpBUjNTaDRZS0NmcFVuNTJua0YyclpER3lCbWZHV21TQkVGV3E2dHlqc3NmSHZpY0s4aWZtRVBaemdDZ3F5LXprMVB5OGl3RzVLcXVlcnowZV9RM3c?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-GLOBAL/REGIONAL | 2026-12-11 | Canadian Quarterly Economic Forecast | TD Economics | https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ubV83T04yTWI5QzE1SlU0ZDYwQjJBdGpzWDY0LXV2Njh5MkxIWFRwYzdUWUMwX0hmWHdCNHNuQUwwVU5WUzVPS0FKZEpFU2VSYVBRZGUwUW5vNFZsOW9nLWhtXzh6QQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COUNTRY/MACRO | 2026-12-11 | Singapore stocks extend decline alongside regional indices; STI down 2.7% | The Business Times | https://news.google.com/rss/articles/CBMivwFBVV95cUxQQnN5S2llMWZxbE5raGYyTVVTVG1RY1lZUXRmQTE3OGhxYUwwM20zal9IVkxacWRRRExxNWM1LXhRcVpqZEE1ZlNqRnJYSmM5YktydkhIY3hMTEExNDh5bzNUclJyMEtVdmMwcERCVzFzUEhVUGRTRURvZzY2LVJTb1d1RmEwQ09wY3NXa2dJVi1GT3Zfbkx5XzZFX1M1a196TDJMWnNjUXhtYi02V1ZjTG9RcVg3TjYweXBsOUJacw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COUNTRY/MACRO | 2026-12-12 | Iggy's Journal: The STI Fell 2.69% and Brent Fell 6% on Friday | Longbridge | https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwRi1YWUh1eUhQdXFrcGw1algtS0oydllmakJXbDM1NjVhOVREMW1sZU9wbXMxME9nNDhZbno5c00wZ3ZWNG5TcmplemNWLTlDRzlWNWNWbkY?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COUNTRY/MACRO | 2026-12-12 | Singapore Stocks Suffer Worst Fall As STI Sheds 131 Points | BusinessToday Malaysia | https://news.google.com/rss/articles/CBMipgFBVV95cUxPOUhLRVNKcXJGcWtwNzdKWTYxSUR5VUh0dl85Xy0xbGllTW93OE1IZXExa0NDMjZYYTVHRXJBaHVsWUIwTDExdXk3aDQ5SEczTnV4VEUxU2R4OThlMjZTdHlvcUNQUFhMNElRMjZvT2JpOTYweGh3R1pSMVVqQlVlOXpjUW1vQktudjd0UjNNMlhwN1JjLTNJVGRvSm9iVjEybjByMlZR?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+GLOBAL/REGIONAL | 2026-12-12 | Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks | Bloomberg | https://news.google.com/rss/articles/CBMingFBVV95cUxPVUdOWGN5UFlyUjJSSVlUQnpRcGlrN05ERzZwRUUzQmxSd1k2YTNvem83alFSdTM5dlpJUDEtWGdvcGU4S2tRVm56Um5uOHpfRlc1TWZ6aThvVkdfXzBoNjZCZ3M4enJMdXU0Tjk2WmdiRnk2dWZGNENNazNYREpvMHBFSGwxa2YtcUtodHRNaldPWDh4SVdnbS1saXFiUQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+GLOBAL/REGIONAL | 2026-12-12 | Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war | The Guardian | https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+GLOBAL/REGIONAL | 2026-12-12 | Treasuries Extend Gains as Tech Stock Losses Fuel Haven Bids | Bloomberg | https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUdhMUNTaUZxTEF1V0ZDSzZLa1M3YTM5RnBjbnRoVDFqNmRPYlVtVWxCVjNjWFphOWZVcGRvRTNWQlBBYjcxMk5KQldubHBXY2JBX2hNa1JCQUx6ZzkyRFluYUZ0ckRZUUNlS0ctWUZYZWZfSzZXRklieklNTDgzYmtsXzFDY0ZqeDJnOEhGUS1CVG1DMVpteDJGcHc0QXFSbXZLUk5JSlFmVlBlemFERA?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+GLOBAL/REGIONAL | 2026-12-12 | US stocks end mostly higher and bonds gain as oil drops | Reuters | https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+GLOBAL/REGIONAL | 2026-12-12 | Why The Tech Sell-off And Oil Drop Hit Both Ends Of Global M | ИФЗ РАН | https://news.google.com/rss/articles/CBMie0FVX3lxTFBOenY2NFdIZUVkNG1fd0NtQlJsaDJPZEp6dVpjRTBSWjMyR0NEaUlEYnZJN1lJWWE3ODBfdDVqa3ViSjNFY2JMak1Qdi1SUTZxTFNQQmtRSTB5a2lrOGY5aHI0RWwxczNpcUFiUzFCMllEX1BDckFhQW1hYw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+GLOBAL/REGIONAL | 2026-12-12 | BSE SENSEX Jumps to 84,605.19 Amid US-Iran Negotiations and Russia-Ukraine Talks | BBN Times | https://news.google.com/rss/articles/CBMitgFBVV95cUxNYzdIbDF3dTdtYmdielNyekphUjZweW0yN1pTT1lWbWIyMTJTR3c3UDdnNTVyY1JyTlNCVC1PZE9RTHRZcXdBU19ERjVjWDFnLTR0SUVWaXdNeUF4bTZSZ1FRMWJWbl9lWVlfWGp4X3JNV2ttWXZuS1ZRNTBzSnVneXRqaVJ2TDhhTkhMMzc5d2pqb3RQd0tXa3JhRWZ2enlhZ3NvX20tLVY5dC1QZnBHbWo0LTd2Zw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
 BACKGROUND (up to 2: dated up to 30 days before the window and still in force)
 none collected (the pipeline does not search for background items)
 CATALYSTS (future-dated events)
-2027-02-26 | results release (Yahoo date; estimated if the company has not confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/ | retrieved 2026-12-11
+2027-02-26 | results release (Yahoo date; estimated if the company has not confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/ | retrieved 2026-12-12
 NOT FOUND
 none
 
