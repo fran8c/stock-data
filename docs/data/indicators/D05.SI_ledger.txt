@@ -1,6 +1,6 @@
 INDICATOR LEDGER - D05.SI (SGX, SGD) - official figures computed by the pipeline
-as of 2026-12-16 | last bar 2026-12-16 | expected session 2026-12-16 | bars used 1256 | excluded none
-comparator ^STI ends 2026-12-16 (same as stock)
+as of 2026-12-17 | last bar 2026-12-16 | expected session 2026-12-16 | bars used 1256 | excluded none
+comparator ^STI ends 2026-12-15 -> 1 session(s) before the stock
 comparator O39.SI ends 2026-12-16 (same as stock)
 comparator U11.SI ends 2026-12-16 (same as stock)
 ex-dates in last 60 days: 2026-11-13 0.81
@@ -31,7 +31,7 @@ Momentum proxy (substitute only): SMA20 65.1480 -> bearish
 Tenkan=63.5500 Kijun=65.8000 SpanA=72.7850 SpanB=74.0250 | Kumo Below | TK Bearish | Chikou Bearish Unobstructed | score -3 -> Strong Bearish
 Darvas: ceiling 79.0500 on 2026-09-04, floor 77.4000, status Breakdown Below, age 72 bars OLD BOX (context only); crossing day 2026-09-10 (68 bars ago) vol ratio 1.1770 inconclusive
 RS20: stock 20-bar change raw -9.1724% adj -9.1724%
-  ^STI: -5.9366% ; RS20 = -3.2358 pts lagging  [^STI to 2026-12-16]
+  ^STI: -5.8433% ; RS20 = -3.3291 pts lagging  [^STI to 2026-12-15]
   O39.SI: -9.6715% ; RS20 = 0.4991 pts in line  [O39.SI to 2026-12-16]
   U11.SI: -5.8954% ; RS20 = -3.2770 pts lagging  [U11.SI to 2026-12-16]
 52w: high 79.0500 (2026-09-04) low 53.5000 (2026-03-09); from high -23.0867% from low 13.6449% (bars in window 251)
@@ -46,7 +46,7 @@ Outlook: start day 2026-12-17; missing sessions after last bar none; closures ['
 
 --- SCORES (statistics only, not advice: the readings behind the harness's pillars) ---
 Microstructure: BEARISH (0 bullish / 4 bearish of 4) - close vs VWAP10 bearish, CVD10 bearish, UDVR10 bearish, divergence/volume trend bearish
-Momentum: BEARISH (0 bullish / 3 bearish of 3) - Ichimoku bearish, MACD bearish, RS20 bearish (-3.24 pts vs main benchmark)
+Momentum: BEARISH (0 bullish / 3 bearish of 3) - Ichimoku bearish, MACD bearish, RS20 bearish (-3.33 pts vs main benchmark)
 Structure: Darvas Breakdown Below (OLD BOX: context only); nearest support -1.32% (0.65 ATRs); nearest resistance +4.52% (2.25 ATRs)
 Broker rating changes, last 14 days: 1 upgrade(s), 0 downgrade(s)
   2026-12-16 upgrade: Sea Ltd. Raised to Buy From Hold by DBS Group Research >SE

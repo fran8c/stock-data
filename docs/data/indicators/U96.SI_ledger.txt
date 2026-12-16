@@ -1,6 +1,6 @@
 INDICATOR LEDGER - U96.SI (SGX, SGD) - official figures computed by the pipeline
-as of 2026-12-16 | last bar 2026-12-16 | expected session 2026-12-16 | bars used 1256 | excluded none
-comparator ^STI ends 2026-12-16 (same as stock)
+as of 2026-12-17 | last bar 2026-12-16 | expected session 2026-12-16 | bars used 1256 | excluded none
+comparator ^STI ends 2026-12-15 -> 1 session(s) before the stock
 ex-dates in last 60 days: none
 
 --- LAST 10 BARS ---
@@ -29,7 +29,7 @@ Momentum proxy (substitute only): SMA20 5.6980 -> bullish
 Tenkan=5.9250 Kijun=5.8350 SpanA=5.8300 SpanB=5.9150 | Kumo Above | TK Bullish | Chikou Bullish Unobstructed | score 3 -> Strong Bullish
 Darvas: ceiling 7.2000 on 2026-04-16, floor 6.8100, status Breakdown Below, age 169 bars OLD BOX (context only); crossing day 2026-04-27 (162 bars ago) vol ratio 0.4767 fakeout / liquidity-trap risk
 RS20: stock 20-bar change raw 11.7647% adj 11.7647%
-  ^STI: -5.9366% ; RS20 = 17.7013 pts leading  [^STI to 2026-12-16]
+  ^STI: -5.8433% ; RS20 = 17.6080 pts leading  [^STI to 2026-12-15]
 52w: high 7.2000 (2026-04-16) low 5.2200 (2026-07-27); from high -12.9167% from low 20.1149% (bars in window 251)
 20-bar HH 6.2900 LL 5.3800; 60-bar HH 6.2900 LL 5.3800; 120-bar HH 6.4600 LL 5.2200
 Levels above: 20-bar high / 60-bar high 6.2900 (+0.32%) | 120-bar high 6.4600 (+3.03%) | Darvas floor 6.8100 (+8.61%)
@@ -42,7 +42,7 @@ Outlook: start day 2026-12-17; missing sessions after last bar none; closures ['
 
 --- SCORES (statistics only, not advice: the readings behind the harness's pillars) ---
 Microstructure: BULLISH (4 bullish / 0 bearish of 4) - close vs VWAP10 bullish, CVD10 bullish, UDVR10 bullish, divergence/volume trend bullish
-Momentum: BULLISH (3 bullish / 0 bearish of 3) - Ichimoku bullish, MACD bullish, RS20 bullish (+17.70 pts vs main benchmark)
+Momentum: BULLISH (3 bullish / 0 bearish of 3) - Ichimoku bullish, MACD bullish, RS20 bullish (+17.61 pts vs main benchmark)
 Structure: Darvas Breakdown Below (OLD BOX: context only); nearest support -5.66% (2.28 ATRs); nearest resistance +0.32% (0.13 ATRs)
 Broker rating changes, last 14 days: 0 upgrade(s), 0 downgrade(s)
 

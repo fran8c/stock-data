@@ -1,7 +1,7 @@
 {
  "symbol": "D05.SI",
  "market": "SGX",
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "expected_session": "2026-12-16",
  "last_bar": "2026-12-16",
  "bars_used": 1256,
@@ -11,10 +11,10 @@
  "main_comparator": "^STI",
  "comparators": {
   "^STI": {
-   "last_date": "2026-12-16",
-   "sessions_behind_stock": 0,
-   "rs20_pts": -3.2358,
-   "chg20_pct": -5.9366,
+   "last_date": "2026-12-15",
+   "sessions_behind_stock": 1,
+   "rs20_pts": -3.3291,
+   "chg20_pct": -5.8433,
    "label": "lagging"
   },
   "O39.SI": {
@@ -110,16 +110,16 @@
   "darvas_crossing_bars_ago": 68,
   "darvas_crossing_vol_ratio": 1.177,
   "darvas_crossing_volume_label": "inconclusive",
-  "rs20_STI": -3.2358,
-  "chg20_STI_pct": -5.9366,
-  "STI_close_date": "2026-12-16",
+  "rs20_STI": -3.3291,
+  "chg20_STI_pct": -5.8433,
+  "STI_close_date": "2026-12-15",
   "rs20_O39_SI": 0.4991,
   "chg20_O39_SI_pct": -9.6715,
   "O39_SI_close_date": "2026-12-16",
   "rs20_U11_SI": -3.277,
   "chg20_U11_SI_pct": -5.8954,
   "U11_SI_close_date": "2026-12-16",
-  "rs20_main": -3.2358,
+  "rs20_main": -3.3291,
   "rs20_main_label": "lagging",
   "signal_vwap": -1,
   "signal_ichimoku": -1,
@@ -218,7 +218,7 @@
    "label": "BEARISH",
    "bullish": 0,
    "bearish": 3,
-   "readings": "Ichimoku bearish, MACD bearish, RS20 bearish (-3.24 pts vs main benchmark)"
+   "readings": "Ichimoku bearish, MACD bearish, RS20 bearish (-3.33 pts vs main benchmark)"
   },
   "structure": {
    "darvas_status": "Breakdown Below",
