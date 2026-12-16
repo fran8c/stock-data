@@ -1,6 +1,6 @@
 INDICATOR LEDGER - O39.SI (SGX, SGD) - official figures computed by the pipeline
-as of 2026-12-15 | last bar 2026-12-15 | expected session 2026-12-15 | bars used 1256 | excluded none
-comparator ^STI ends 2026-12-15 (same as stock)
+as of 2026-12-16 | last bar 2026-12-15 | expected session 2026-12-15 | bars used 1255 | excluded none
+comparator ^STI ends 2026-12-14 -> 1 session(s) before the stock
 comparator D05.SI ends 2026-12-15 (same as stock)
 comparator U11.SI ends 2026-12-15 (same as stock)
 ex-dates in last 60 days: none
@@ -31,7 +31,7 @@ Momentum proxy (substitute only): SMA20 26.4145 -> bearish
 Tenkan=26.0150 Kijun=26.9550 SpanA=29.0850 SpanB=29.8950 | Kumo Below | TK Bearish | Chikou Bearish Unobstructed | score -3 -> Strong Bearish
 Darvas: ceiling 32.5700 on 2026-09-04, floor 31.2000, status Breakdown Below, age 71 bars OLD BOX (context only); crossing day 2026-09-15 (64 bars ago) vol ratio 1.4946 inconclusive
 RS20: stock 20-bar change raw -11.1272% adj -11.1272%
-  ^STI: -6.8428% ; RS20 = -4.2843 pts lagging  [^STI to 2026-12-15]
+  ^STI: -5.6231% ; RS20 = -5.5041 pts lagging  [^STI to 2026-12-14]
   D05.SI: -9.8523% ; RS20 = -1.2749 pts lagging  [D05.SI to 2026-12-15]
   U11.SI: -7.7929% ; RS20 = -3.3343 pts lagging  [U11.SI to 2026-12-15]
 52w: high 32.5700 (2026-09-04) low 19.2000 (2025-12-17); from high -24.4704% from low 28.1250% (bars in window 251)
@@ -46,7 +46,7 @@ Outlook: start day 2026-12-16; missing sessions after last bar none; closures ['
 
 --- SCORES (statistics only, not advice: the readings behind the harness's pillars) ---
 Microstructure: BEARISH (0 bullish / 4 bearish of 4) - close vs VWAP10 bearish, CVD10 bearish, UDVR10 bearish, divergence/volume trend bearish
-Momentum: BEARISH (0 bullish / 3 bearish of 3) - Ichimoku bearish, MACD bearish, RS20 bearish (-4.28 pts vs main benchmark)
+Momentum: BEARISH (0 bullish / 3 bearish of 3) - Ichimoku bearish, MACD bearish, RS20 bearish (-5.50 pts vs main benchmark)
 Structure: Darvas Breakdown Below (OLD BOX: context only); nearest support -0.28% (0.12 ATRs); nearest resistance +5.55% (2.38 ATRs)
 Broker rating changes, last 14 days: 0 upgrade(s), 1 downgrade(s)
   2026-12-09 downgrade: AEM Plunges 13% on Downgrade; DBS & OCBC Slide Ahead of Fed Decision
