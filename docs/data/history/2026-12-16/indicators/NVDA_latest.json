@@ -2,7 +2,7 @@
  "symbol": "NVDA",
  "market": "US",
  "as_of": "2026-12-16",
- "expected_session": "2026-12-14",
+ "expected_session": "2026-12-15",
  "last_bar": "2026-12-15",
  "bars_used": 1254,
  "bars_excluded": [],
@@ -48,29 +48,29 @@
  },
  "values": {
   "date": "2026-12-15",
-  "open": 123.15,
-  "high": 123.565,
+  "open": 123.14,
+  "high": 123.57,
   "low": 119.11,
   "close": 119.22,
-  "volume": 293397073,
+  "volume": 297959200,
   "dividend": 0.0,
   "chg_raw_pct": -3.5593,
   "chg_pct": -3.5593,
-  "gap_pct": -0.3802,
-  "clv": -0.9506,
-  "vol_delta": -278908328.6543,
-  "cvd10": -284792947.2962,
-  "vwap10": 133.0365,
-  "close_vs_vwap10_pct": -10.3855,
+  "gap_pct": -0.3883,
+  "clv": -0.9507,
+  "vol_delta": -283261660.9865,
+  "cvd10": -289146279.6284,
+  "vwap10": 133.0158,
+  "close_vs_vwap10_pct": -10.3716,
   "avg_vol20_prior": 334719285.0,
-  "vol_ratio": 0.8765,
+  "vol_ratio": 0.8902,
   "up_days10": 2,
   "down_days10": 8,
   "up_vol10": 547790000.0,
-  "down_vol10": 2156009273.0,
-  "udvr10": 0.2541,
+  "down_vol10": 2160571400.0,
+  "udvr10": 0.2535,
   "udvr10_label": "selling-dominated",
-  "vt5_20": 0.7015,
+  "vt5_20": 0.7039,
   "vt5_20_label": "quieter than usual",
   "chg5_raw_pct": -8.1934,
   "chg5_pct": -8.1934,
@@ -157,15 +157,15 @@
   "outlook_d2": 6.5,
   "outlook_week2_low": 95.1705,
   "outlook_week2_high": 143.2695,
-  "nearest_resistance": 133.0365,
+  "nearest_resistance": 133.0158,
   "nearest_support": 119.11
  },
  "reference_levels": {
   "above": [
    {
     "name": "VWAP10",
-    "price": 133.0365,
-    "dist_pct": 11.5891
+    "price": 133.0158,
+    "dist_pct": 11.5717
    },
    {
     "name": "Tenkan",
@@ -222,14 +222,14 @@
   }
  ],
  "overnight": {
-  "price": 119.1766,
-  "time_et": "2026-12-15 16:30",
-  "session": "AFTER-HOURS",
-  "volume_since_close": 764962,
+  "price": 121.62,
+  "time_et": "2026-12-16 08:35",
+  "session": "PRE-MARKET",
+  "volume_since_close": null,
   "close_time_et": "16:00",
   "last_close": 119.22,
   "last_bar": "2026-12-15",
-  "move_pct": -0.0364,
+  "move_pct": 2.0131,
   "source": "Yahoo Finance 5-minute bars with extended hours (prepost=True), via the pipeline"
  },
  "scores": {
@@ -251,8 +251,8 @@
    "darvas_old_box": false,
    "support_dist_pct": -0.0923,
    "support_dist_atr": 0.0117,
-   "resistance_dist_pct": 11.5891,
-   "resistance_dist_atr": 1.465
+   "resistance_dist_pct": 11.5717,
+   "resistance_dist_atr": 1.4628
   },
   "ratings_14d": {
    "upgrades": 0,
