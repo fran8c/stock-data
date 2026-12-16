@@ -34979,7 +34979,7 @@
   "url": "https://indiplomacy.com/2026/12/15/sembcorp-acquires-33-stakes-in-b-grimm-powers-gas-and-lng-businesses-in-thailand-for-s441-million/",
   "summary": "Singapore-based Sembcorp Industries (Sembcorp) has announced a strategic investment of approximately S$441 million to acquire a 33 per cent interest in two energy businesses under Thailand’s B.Grimm ...",
   "via": "google",
-  "tag": "SINGLE-SOURCE"
+  "tag": "CORROBORATED"
  },
  "U96.SI::dailymarketsbriefingstiup093topstockissembcorpind": {
   "ticker": "U96.SI",
@@ -36769,8 +36769,8 @@
   "date": "2026-12-16",
   "title": "Analysts raise target prices on Sembcorp, citing promising energy, land sale deals",
   "source": "The Business Times",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc0ZaUldYaUpWUGs0VWhxRzB3MHNCa1VneW5hdW1BRzlmV09sMXdKMmFoTGtuRHRJQ0dKb3Z0OUVZbkExLWdHZ2xNWEswVXJPUURleGszektxNDlCaUFLX0tPWVBKWjVkTW42Z0hER0NJWHpxdkl0SHpvUzljSGw0RGtIQVF3VUhBc0JMQVF3cnJFQnJVWUUwSGpNUDlCQV82M014b3gxWnJ6ZHVVMXZfTl9DdHplVUhULTRRWHNuU0NqUTM1RFVF?oc=5",
-  "summary": "",
+  "url": "https://www.msn.com/en-sg/money/top-stocks/analysts-raise-target-prices-on-sembcorp-citing-promising-energy-land-sale-deals/ar-AA2jEmIh",
+  "summary": "[SINGAPORE] Analysts have raised their target prices on Sembcorp Industries after seeing promise in their recent moves in energy investments, data centre and land sale agreements.",
   "via": "google",
   "tag": "SINGLE-SOURCE"
  },
@@ -36800,9 +36800,10 @@
   "title": "TotalEnergies, Sembcorp to develop LNG bunkering in Singapore",
   "source": "marketscreener.com",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbldSem9JWHJzNmZOM193M0JzZ0NUMHFrZ0JrUzR4RHhFdktvNUphRnNvQ3oyVnlHSUF3eXM5NlFqTGtHRGpVSm9GaUM3UnE3dHFSWElySjNuVEhfVWdrcEw5aHZQa29GcGdPc1hKZHFMdjZNRXFpT19tczY5YTIxN2ZxdW5xRklrdThNMm16OW5ocGttdEtkRXRJbTFPdmtYbGRHWGhLR29FaTY4T3pHelVEaw?oc=5",
-  "summary": "",
+  "summary": "PARIS-- TotalEnergies (Paris:TTE) (LSE:TTE) (NYSE:TTE) and Sembcorp Fuels1 have signed an agreement for the establishment of a 50:50 joint venture (JV), Sembcorp TotalEnergies LNG Bunkering Pte. Ltd., ... [summary from Business Wire]",
   "via": "google",
-  "tag": "SINGLE-SOURCE"
+  "tag": "CORROBORATED",
+  "borrowed": true
  },
  "U96.SI::sembcorpstocksgd441millionbgrimmstaketargetsthaipower": {
   "ticker": "U96.SI",
@@ -37240,9 +37241,10 @@
   "title": "Exclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
   "source": "WSJ",
   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWWZMSG11dkRZbWpvS0t0UnN4XzN3eWJNNVBidHFJSnUxc1BIeF84MmtSM0J2UVBIelVZaWNoMEtjSUd5em96SkpVVlR0SE1yWUpoRzQ2VC1mS1ppR2VoeUhHa1Rrb2ZrWk9ZMlUtV3dOMktxcGxoRnRybjJfR2JrTktPd1NXS1JnZjRxMm5iWEhnNUJIZ29oMFFFd1ZYekJyc2hlWE5hVTdzTS10UHBkYlFn?oc=5",
-  "summary": "",
+  "summary": "The state inquiry focuses on what Nvidia’s board and leaders knew about the CEO’s relationship with a former Megaspeed executive and dealings with her company. [summary from The Wall Street Journal on MSN]",
   "via": "google",
-  "tag": "SINGLE-SOURCE"
+  "tag": "CORROBORATED",
+  "borrowed": true
  },
  "NVDA::stolennvidiachipsworth200millionarerecoveredinsoutherncalifornia": {
   "ticker": "NVDA",
@@ -37703,6 +37705,468 @@
   "source": "Zacks",
   "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-inc-pltr-increases-214503022.html",
   "summary": "In the most recent trading session, Palantir Technologies Inc. (PLTR) closed at $177.96, indicating a +1.18% shift from the previous trading day.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "D05.SI::macquarieadjustsdbsgroupspricetargettosg7126": {
+  "ticker": "D05.SI",
+  "date": "2026-12-14",
+  "title": "Macquarie Adjusts DBS Group's Price Target to SG$71.26",
+  "source": "www.marketscreener.com",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlh0YnJiMGotVGxJUXU1NGpRckFGV1FQRVdob29jUV9PcTJ1d0s4b29DOVlxMWJ1NklmUHM2TW9MOVVrbmlYTXdNOGF0U2IxYmpDRW03YkV1Tlg3Tjlha3ppZFhEMlB4clY2eWtNamMxT0xEOVVYNFlEajZ3cjNmelp5ZlBhUmNsWDcwemZVNDFDdmNIWlRuSm54a0daS3otLXliUzhCc2FtRG8?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "D05.SI::journeyindiaslargestbanksbitoindiasoldestgoldloanlendermuthootfincorpharshadjainsjourneyacrossindiasevolvingbankinglands": {
+  "ticker": "D05.SI",
+  "date": "2026-12-14",
+  "title": "Journey India’s largest Bank SBI to India’s oldest Gold Loan Lender Muthoot Fincorp: Harshad Jain’s journey across India’s evolving banking landscape",
+  "source": "IWMBuzz",
+  "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPbHNnMjFGb2lFUE0yLWJtdVhTaWNrSW9nVmtybExoamtiTnN2eGlrSFhMdm5Mb1ViUGJuQ1Q4VWc2djNZTWZlYmZheDVRYlpYSHR6bDRPNXJrV09EM1NEZy0yVW5LVGwyRDd6aS0wU2JYdnNuelFyeVhqaVJZVXM4cll1a0dZMEZlZmlWQzRWaldpZGtld0hhTHE3WlU5NnRnZ2RYbl9YdFAzRDA5RHpvUDYwc3dGVkc1THN1el9QMDBTSklWMW5BbFhFZnVTWkUxRGZDVVc1UW5zd3BMRWloOXZhVEJDM29MSWtUal84ZUxNd0Zfck52WGFRWURzN0RtVnpsYVJQWXZlQkxZdTZsSUMwNlRfUjZVUTl6WE9fTVBwUFhhMVRn?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "O39.SI::usdollarrallylooksincreasinglystretchedocbc": {
+  "ticker": "O39.SI",
+  "date": "2026-12-16",
+  "title": "US Dollar: Rally looks increasingly stretched - OCBC",
+  "source": "FXStreet",
+  "url": "https://www.fxstreet.com/news/us-dollar-rally-looks-increasingly-stretched-ocbc-202612160653",
+  "summary": "OCBC FX Strategist Christopher Wong notes that persistent producer price pressures, elevated US Treasury yields and fragile risk sentiment support the US Dollar (USD). However, stretched long ...",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U11.SI::singaporesharesedgehigherdespitemixedwallstreetsession": {
+  "ticker": "U11.SI",
+  "date": "2026-12-04",
+  "title": "Singapore Shares Edge Higher Despite Mixed Wall Street Session",
+  "source": "BusinessToday Malaysia",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaEdwY0ZXdTNlS2dobkh5WlRpQ1pYSzBJMjg0bjZxWWRjVDRHYnFvUFRtaWxqTmhtT1NpZklkUnRPQkF1LWNzSUFzWW91MWEzYWg0UkQ4QnB4ZGRER3FIX2dVdnZPak0tZXZ6QTU1ZGpTQmtvaXZxcUo2aXBfUml4YXdxY0E2MTFvdGVtYjlLaEkwVEtKVVpZVkMyQXpkcmZ5ZWE2VnFHVlpqZ1E?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U96.SI::sembcorpindustriesandtotalenergiestoformlngbunkeringjointventureinsingapore": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "Sembcorp Industries and TotalEnergies to form LNG bunkering joint venture in Singapore",
+  "source": "联合早报",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNjNPSVItYzA0Q2dYWEhVV29JOTRGQ05oSm1KaDZQZjI4dFFTMXhEX0w4ZDRNVGpkajh0bThoc0RVMWY5QjJUdy1kQWN2d0QxUENRdUp2NjI5X2JGOG8yWnNFRm5nQjJtVGlRa0cxRDdWdUkxb1MwSWpOZXpDR0FtTDN2RWszZVFfSVNmUGwwMzJ0ZEtEQmhVS0xEbDFsQldLNmNJMTMtTDdQZFlReHhpeUdjZEdCSHVFSHlSakhzTnZzVUVuNWc?oc=5",
+  "summary": "TotalEnergies and Sembcorp sign a 50:50 agreement to establish an LNG bunkering joint venture in Singapore, with an 18,600-cubic-metre ... [summary from Grafa]",
+  "via": "google",
+  "borrowed": true,
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::totalenergiesandsembcorpannouncelngbunkeringjvinsingapore": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "TotalEnergies and Sembcorp Announce LNG Bunkering JV in Singapore",
+  "source": "Ship & Bunker",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU055UUFLRGVzdUxiWG1hTXctUzg0S2REQnktRzVGZ0hJejlPOGZtcmVxQWdTZ3ZlRnVTbjNCN3N0OHB5NlR6ZXZBMXJvT3ExR0dDci1CekVxUDlvRXdWUVVRRVRkQVNRRW5yNFowWk5oZ196VHdIVUR4Mi03N0pfYUtrUTVnODc1M1NMZU9aczlmdGF2NEcwMEJqV1RqdnVBdUFYN0ZvN0dOc1FW?oc=5",
+  "summary": "The 50:50 joint venture Sembcorp TotalEnergies LNG Bunkering has been formed after the pair’s consortium won an LNG bunkering licence along with seven others from the Maritime and Port Authority of ... [summary from Upstream Online]",
+  "via": "google",
+  "borrowed": true,
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::totalenergiesandsembcorpteamuponlngbunkeringinsingapore": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "TotalEnergies and Sembcorp team up on LNG bunkering in Singapore",
+  "source": "Upstream Online",
+  "url": "https://www.upstreamonline.com/lng/totalenergies-and-sembcorp-team-up-on-lng-bunkering-in-singapore/2-1-2089941",
+  "summary": "The 50:50 joint venture Sembcorp TotalEnergies LNG Bunkering has been formed after the pair’s consortium won an LNG bunkering licence along with seven others from the Maritime and Port Authority of ...",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::totalenergiessembcorpjoinforcesonlngbunkeringinsingapore": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "TotalEnergies, Sembcorp Join Forces on LNG Bunkering in Singapore",
+  "source": "Maritime Logistics News",
+  "url": "https://www.marinelink.com/news/totalenergies-sembcorp-join-forces-lng-545111",
+  "summary": "TotalEnergies and Sembcorp Fuels have agreed to establish a 50:50 joint venture to provide liquefied natural gas (LNG) bunkering services in ...",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::totalenergiessembcorpfuelsagreeonsingaporelngventure": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "TotalEnergies, Sembcorp Fuels agree on Singapore LNG venture",
+  "source": "Offshore Technology",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN1hCNWdxMG1NWFZ2ZzRwSkE1R3ZNSi1Xb1ctZi10Z0hWX3RBS3o5SkhESnBtTDU1d08xMElyamFtY0xRUlhHdndnbWt4a0c3bVZjdm91Z0YtS1dTWW9JNVFZeWRDbHltaUxrUGxyZGZsR2pxcndtNFZrMHI1QTFBWGR5d2taZVBKaDcyZ3lzbw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::totalenergiesandsembcorplaunchsingaporelngbunkeringventure": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "TotalEnergies and Sembcorp launch Singapore LNG bunkering venture",
+  "source": "Splash247",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZV94UGRUZV9xQ2lzNmotZFdlc1h4OFNMdld1WU9XVXRkclA2N2hFUFFTMVliNXA0eE1pdXdzOHNGelFFZTRwWjNTMGNyZFJuUlFqb3JDVktjY2Y4ZTY2dnJDZE1UWXgxVkJMSXJGV0ZuUUhOZHRrT0poaVV2U2dQM3ZVTWN3VHM3N2VlUmFPVUcyZw?oc=5",
+  "summary": "TotalEnergies and Sembcorp sign a 50:50 agreement to establish an LNG bunkering joint venture in Singapore, with an 18,600-cubic-metre ... [summary from Grafa]",
+  "via": "google",
+  "borrowed": true,
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::totalenergiessembcorpfuelslaunchjointventureforlngbunkeringinsingapore": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "TotalEnergies, Sembcorp Fuels Launch Joint Venture for LNG Bunkering in Singapore",
+  "source": "marketscreener.com",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT183R0p6MmlJbG9VRFhxNzRPWDR5bkZfVkE0RGhxOVJzMWN3NzJRSFZqckJkYjB2VHJ2V0ZsTVJoWU1LMTFpNXFza1JGNW9fVmhlT3p3dUpjbmtQZnM2Rm12empnQUk5dzVrYU1ueEQ1dTF5VHJOMV81cGs3cmc5cVM3b0dnYUIwWkZqZWJreWZNeWlkUWN2VUg3OXV2R0Rvb0RoS2Nib2pObHZXZnQzYmhreEZjMkxNVlZBeEFENVo5NW9HZGFNbUVQMVd0QQ?oc=5",
+  "summary": "TotalEnergies and Sembcorp sign a 50:50 agreement to establish an LNG bunkering joint venture in Singapore, with an 18,600-cubic-metre ... [summary from Grafa]",
+  "via": "google",
+  "borrowed": true,
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::totalenergiessembcorptoestablishlngbunkeringjvinsingapore": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "TotalEnergies, Sembcorp to Establish LNG Bunkering JV in Singapore",
+  "source": "www.marketscreener.com",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTWVSMlFGeVhNSUY2bk10OURET2QyMDhQWVRmeUlrc3B4Tkp0cy1fUVlJWWhnUzhrY1JLLWxmRjhQNW5rOUhXYk9zbXZiTElGbGE1VG0tY2M0TEdndnJENnNpRV9RQUgxSXAxU0lVYlBxemdHY0tVdzJmZmczbUFEb1Z5NGRFRTRERmNKNlpuanFMNE9OM2gxSWFCUkxHZ3J4blJkWHdqZFJvWmRtNlNiMGY5VFhFZExSZ1E?oc=5",
+  "summary": "The 50:50 joint venture Sembcorp TotalEnergies LNG Bunkering has been formed after the pair’s consortium won an LNG bunkering licence along with seven others from the Maritime and Port Authority of ... [summary from Upstream Online]",
+  "via": "google",
+  "borrowed": true,
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::totalenergiessembcorpfuelsformlngbunkeringjvinsingapore": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "TotalEnergies, Sembcorp Fuels Form LNG Bunkering JV in Singapore",
+  "source": "www.marketscreener.com",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcHlINVV1NlZlZE1ET3F1SllQY21lYkZPby1rd3J3NmRNOEhaZlRMWEx6a1dfLTVPZThPb09oQ3FLLTlfWHBlY1dqUEV6VXhyNW1qeVVaWWJlU19GczVuV0lTekp1ZndjUXVrMHRNM1NyNXlTcUVqWkJ4d2FXLUgzS0ZzN1BaZnA3Q1FTcnotMGFBQlV6bmV3ZW1YWHFwVFdUQ1J5RGE2d3hJZ0JFbXA2RUJrcGJCY1E?oc=5",
+  "summary": "French energy giant TotalEnergies and Singapore's Sembcorp Fuels, a unit of Sembcorp, have signed a deal to establish a 50:50 joint venture to provide liquefied natural gas (LNG) bunkering solutions ... [summary from LNG Prime]",
+  "via": "google",
+  "borrowed": true,
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::totalenergiessembcorptoformsingaporelngbunkeringjv": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "TotalEnergies, Sembcorp to form Singapore LNG bunkering JV",
+  "source": "LNG Prime",
+  "url": "https://lngprime.com/asia/totalenergies-sembcorp-to-form-singapore-lng-bunkering-jv/201634/",
+  "summary": "French energy giant TotalEnergies and Singapore's Sembcorp Fuels, a unit of Sembcorp, have signed a deal to establish a 50:50 joint venture to provide liquefied natural gas (LNG) bunkering solutions ...",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::totalenergiesandsembcorppartnertodeveloplngbunkeringinsingapore": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "TotalEnergies and Sembcorp Partner to Develop LNG Bunkering in Singapore",
+  "source": "Business Wire",
+  "url": "https://finance.yahoo.com/energy/articles/totalenergies-sembcorp-partner-develop-lng-074300348.html",
+  "summary": "PARIS-- TotalEnergies (Paris:TTE) (LSE:TTE) (NYSE:TTE) and Sembcorp Fuels1 have signed an agreement for the establishment of a 50:50 joint venture (JV), Sembcorp TotalEnergies LNG Bunkering Pte. Ltd., ...",
+  "via": "google",
+  "tag": "PRIMARY"
+ },
+ "U96.SI::totalenergiespartnerswithsembcorptodeveloplngbunkeringinsingaporewithan18600mlngbunkervesseltobedeployedfromjanuary2027": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "TotalEnergies partners with Sembcorp to develop LNG bunkering in Singapore, with an 18,600 m³ LNG bunker vessel to be deployed from January 2027",
+  "source": "marketscreener.com",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONmdCTDhNektNWmpMMk9GWnRONU5lbks4SVU4TFJGWkFkcWRPdFNFdmY1amRpdXhaVTducHU1cUdHUUdYS0JuNGJidXV3T3Y0T3dTTG9ZVWhrWUJtMVVCdXJoY25ral91T21GQkRHRXdpYkdyTjU1bnYteU85R0x0c25Cby1OODE1NHU5elJWaUczME5BeFpMLTdEbm9pU3RKNkFBaGlMNDUyXzVBWldOeU5TN25uQ2JpcDBSaGpOTmxlWFg2Wkl6d0NkSTBLNW5hQTUwZl9GWlRoSlg2bFRSZzgybC03Zw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U96.SI::totalenergiesandsembcorpformlngbunkeringjointventureinsingapore": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "TotalEnergies and Sembcorp form LNG bunkering joint venture in Singapore",
+  "source": "StreetInsider",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGJlVXJZY3dKVVhyMnk3b094Y2lGOENSVXI5cUV2TlN0OVBId29FYWQxaEtXQ0ZuSVh3M1VYT2c4MFNnZmd5dlZHMWZjQzJoYlVXSnBBekdOOHMtYmJtSW5mSHVfQ000MDkxbko5YlktZFNpeEEwaVprZjE1XzdoR0ZrdG5mVHlmeEN6aVJlVF9UN1ZyMWJJMnRaRldPVkRaVzdMamljQmdYYkRaREZRNkdmcmtNRzhEQW5DcjIzYzhvT1BXbEhsbW9mNA?oc=5",
+  "summary": "TotalEnergies and Sembcorp sign a 50:50 agreement to establish an LNG bunkering joint venture in Singapore, with an 18,600-cubic-metre ... [summary from Grafa]",
+  "via": "google",
+  "borrowed": true,
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::singaporelngbunkeringhas5050jv": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "Singapore LNG bunkering has 50:50 JV",
+  "source": "Oil & Gas Middle East",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBVzE3djdLREt0Z1hFc1hZTTRxaElZaGFOZ01NWmtGeFdPTVBYRGlzXzRTYjVNU3BUTjQ1VlJzb0dNWTQycUJoNWl3d3NTcDlYSURyYUtlLVY0VGlWRXhWb255NHFvbzRiUFc1cEwxYVUtcW01YUE?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U96.SI::totalenergiesseandsembcorpfuelsestablishjointventuretodeveloplngbunkeringinsingapore": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "TotalEnergies SE And Sembcorp Fuels Establish Joint Venture To Develop LNG Bunkering In Singapore",
+  "source": "marketscreener.com",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTHh3ZE1JVUVNVzhYZ2puSlE4TERKeEVfUWhSaDBfQ0tXQzVacF9GMDgxVHFMQTNmbkoyRXBxVkdIcUlkQ19BODR2YndKRHk2QUpQQ2lrSGlOampXNHNTaGw3S08yVkp6ZjRrLTg3eTBNVk1fYVZ2cElpOE5VQm5YY08xakZXTmptYXUzUG85eUFwT1BKSWRwYVNUUXNRR2ttaWh1cW9lMWk4bFVITFVzYU1iYW9Ebzh3dl9LaElrVXc1ckNPSGFIMGdHSmw0dVFjOS12LWZaWExqS2NOWExocHFKZHk?oc=5",
+  "summary": "TotalEnergies and Sembcorp sign a 50:50 agreement to establish an LNG bunkering joint venture in Singapore, with an 18,600-cubic-metre ... [summary from Grafa]",
+  "via": "google",
+  "borrowed": true,
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::totalenergiestargetsgrowingmarinefuelmarketwithsembcorppartnership": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "TotalEnergies Targets Growing Marine Fuel Market With Sembcorp Partnership",
+  "source": "Benzinga",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOUduMkJLWURhMkNYeFQ4YVlNaXotYWIxdFg2bW14T1BjYnQycmQtb21PZVhFWjhOTTFHOS1kRGpBTml3QXMxa25qUDRUOHZwSC0xd0NwRlByZTdPUmxtLTJtNlJKUGVqTlJqSVVYOHBBdnlXbm1aMldZTU9qM3BfLUt3eG1rMFJLc0p3cjZ0V25Ld3Z5T25udEt4VmdiY0U2SzRGNks0SmNtVVdwbkItUXA3QUg4bmNyOUwwQTBaZDdFRjVZT3JjdDd1THg?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U96.SI::sembcorpindustriestoinvests441millioninthailandsbgrimmpowerbusinessesexpandinggasandlngfootprint": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "Sembcorp Industries to Invest S$441 Million in Thailand’s B.Grimm Power Businesses, Expanding Gas and LNG Footprint.",
+  "source": "CXO Digitalpulse",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPM3liYVdEZjVwZ3pzY1VBV050Y0Q1WW1hRGQ2TGdCYTNFZXUyWG1YN3oySHJnUXJkVFR2OVpsR2tuaTE5TzlHOE0tbnpJRlJmY1BYY21ST25GbGFaTk9HZkYwWGJEOW9ydDRBczN6aFBpNDlQSk1ZeE5jQ2dlOHZUVTUyNHh6dGo1eGpYUmxwMDhRaG1HM3ZNclNBMG4xcUY4MlltcFFTN2FCTWdsMEJVSVowYTR3TkFRWUFUQ2FYRVlWQXI2eU9tdi1WLXdiZFFnNHliTHVIQXNXNXZlVUE?oc=5",
+  "summary": "Singapore-based Sembcorp Industries (Sembcorp) has announced a strategic investment of approximately S$441 million to acquire a 33 per cent interest in two energy businesses under Thailand’s B.Grimm ... [summary from INDiplomacy]",
+  "via": "google",
+  "borrowed": true,
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::totalenergiesandsembcorpformlngbunkeringjv": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "TotalEnergies and Sembcorp Form LNG Bunkering JV",
+  "source": "grafa.com",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQazlELUp1WTVvVE1sV2xSeXBHUU9zY2pLTHZrcjk3R0kxdlpjYlpnSkdOQmwxdlFjUktxT3plVXZHM0dYU0oxZHJKeTNNRUNPS2JqdnhibkFFdjl2d3djRlp3cklwMXJFVkh1Tmc4YnZyQkpSV0lDeWtPNVpoZU11MDNrdnp1WnNwWGFOMVNkUGp6dTZJTFNCOUFERm9GLWVRUXc?oc=5",
+  "summary": "French energy giant TotalEnergies and Singapore's Sembcorp Fuels, a unit of Sembcorp, have signed a deal to establish a 50:50 joint venture to provide liquefied natural gas (LNG) bunkering solutions ... [summary from LNG Prime]",
+  "via": "google",
+  "borrowed": true,
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::totalenergiessigns5050lngbunkeringventurewithsembcorp": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "TotalEnergies Signs 50:50 LNG Bunkering Venture With Sembcorp",
+  "source": "AskTraders.com",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWDUxYlNMV3VCaFpvY2ZlcVJrZm9QOXMwRE1OOHNxb0dDYXlqdWlzUzZsc19SRFhtakdpSGQyNE5OM0hoRkNiZVdhUTh0LWZNZndTaXlBN1FETmZVa1Q4azBnQ1ZEUzgyZ21DRGQ2bGh5RlRLMjFBNlJDU1FKbFFCUzFUSWFBN1ZtdU1Ma0tBQzNvM3YtenBRZzFIMF9BZw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::totalenergiestteformssembcorplngbunkeringjointventureinsingapore": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "TotalEnergies (TTE) Forms Sembcorp LNG Bunkering Joint Venture in Singapore",
+  "source": "GuruFocus",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd1NCVUh1Mm0zOTVSSG54R1o2YVd4RHE3aTFiRFUxMlk2VE00T1pEMkdpZU4tS1JuZE9hSG5Iczl4TDVZLUc5T0xKcFdoVi1BbTBEb1FHYnFhUFA1R0NaVmhEQmNiYlBJb0RuT0FTWjc4YVhodDQwTDZGN0U4WHRRWk1uNG9CV1dtRGhQOXU0dTc1QmRhbDdZZlB4eFRwSzB5UFpWdzMyRGJoWVdCZmVhTG5R?oc=5",
+  "summary": "TotalEnergies and Sembcorp sign a 50:50 agreement to establish an LNG bunkering joint venture in Singapore, with an 18,600-cubic-metre ... [summary from Grafa]",
+  "via": "google",
+  "borrowed": true,
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::totalenergiesandsembcorpformsingaporelngbunkeringjointventurette": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "TotalEnergies and Sembcorp Form Singapore LNG Bunkering Joint Venture (TTE)",
+  "source": "GuruFocus",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQmNTNmt1LU80LVRWMk9zeFdHRFRhZTlUZ1JldUk5c2g5MkZoTlFSaEw2Y014dElsUjlzT2RFOVFPVGpMajh2VjBaN0pwNjJnR1hvNHI3TjRzSmlpNGEtMWJTdXFuN0lPMldodjROUnRoeGNBOFFmV01CSlB0YWh1V0NzVkRzWmFVMWFNWUFsQkp6Nmd4aTJyenN5OENhV3hWdzNxWHVQSloyWGxQNzdlaHZ3?oc=5",
+  "summary": "TotalEnergies and Sembcorp sign a 50:50 agreement to establish an LNG bunkering joint venture in Singapore, with an 18,600-cubic-metre ... [summary from Grafa]",
+  "via": "google",
+  "borrowed": true,
+  "tag": "CORROBORATED"
+ },
+ "U96.SI::lngsupplyinsingaporethroughalliancebetweentotalenergiesandsembcorp": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "LNG supply in Singapore through alliance between TotalEnergies and Sembcorp",
+  "source": "inspenet",
+  "url": "https://inspenet.com/en/news/lng-supply-singapore-sembcorp/",
+  "summary": "LNG supply in Singapore will grow with TotalEnergies and Sembcorp deploying an 18,600 m³ vessel to supply ships from January 2027.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U96.SI::totalenergiesandsembcorpform5050lngbunkeringjointventureinsingapore": {
+  "ticker": "U96.SI",
+  "date": "2026-12-16",
+  "title": "TotalEnergies and Sembcorp Form 50:50 LNG Bunkering Joint Venture in Singapore",
+  "source": "Grafa",
+  "url": "https://grafa.com/en/news/united-states/totalenergies-sembcorp-lng-bunkering-joint-venture-singapore",
+  "summary": "TotalEnergies and Sembcorp sign a 50:50 agreement to establish an LNG bunkering joint venture in Singapore, with an 18,600-cubic-metre ...",
+  "via": "bing",
+  "tag": "CORROBORATED"
+ },
+ "Z74.SI::singtelsquantumsafenetworkwinsfuturetechaward": {
+  "ticker": "Z74.SI",
+  "date": "2026-12-16",
+  "title": "Singtel’s quantum-safe network wins future tech award",
+  "source": "quantumzeitgeist",
+  "url": "https://quantumzeitgeist.com/quantum-safe-network-singtel-wins-award/",
+  "summary": "Singtel won the 2026 World Communication Award for its Hybrid Quantum-safe Network. It protects sensitive data for enterprises using AI and global expansion.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "Z74.SI::dividendwindfall3temaseklinkedbluechipspayingyouextra": {
+  "ticker": "Z74.SI",
+  "date": "2026-12-16",
+  "title": "Dividend Windfall? 3 Temasek-Linked Blue Chips Paying You Extra",
+  "source": "Yahoo News Singapore",
+  "url": "https://sg.news.yahoo.com/dividend-windfall-3-temasek-linked-093000165.html",
+  "summary": "Three Temasek-linked blue chips paid extra dividends, but investors should look beyond the bonus to see how much of each total payout it represents. The post Dividend Windfall? 3 Temasek-Linked Blue ...",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::buyspacexspcxnoworwaitforthesales": {
+  "ticker": "SPCX",
+  "date": "2026-12-15",
+  "title": "Buy SpaceX (SPCX) Now Or Wait For The Sales?",
+  "source": "Trefis",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcGFfNlZObEpodnY1TkFEQ0JQZnJOZHlSUlVyTTJEN0M5OEdmdGxvRGVOeEFlVHVGYi14Mm1SVC1yeWVzUzliUjlpdGxOckVfbDNYVUx0bUxzWWZuSXpnZEZjMHRfdWtDclVieFVSLWxMZzZHQjFYMV9uVDZVdmE2bG8yVUp1bEk2Y1RMRHhqZVJmRVYyUGU0QzRqazhhRGl3bVItNQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::marvelltechnologyincmrvloptionschain": {
+  "ticker": "MRVL",
+  "date": "2026-12-15",
+  "title": "Marvell Technology, Inc. (MRVL) options chain",
+  "source": "Yahoo Finance Australia",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcWlfQ3ZFdmFjS3JWa0M3Q3A3aFo4eTZnX3BtdGlCekFnLTNzN1lXSkRvWThYQVNlZjVGTHBoOGZDd2g2a1JJRzZVOEFWbnlQU0JJMzlER01WTjJzTzh1S1BVbjJWLVRLcGJPcU9BVlZ2QlBud1RXYmZ5c3diN0tSMVlmTWpTLTNhTzVMSk9Rb2pidw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::jensenhuangcalledmarvellthenexttrilliondollarcompanyitsup77inayeartakeprofitsorbuymore": {
+  "ticker": "MRVL",
+  "date": "2026-12-16",
+  "title": "Jensen Huang Called Marvell “the Next Trillion Dollar Company.” It’s Up 77% in a Year. Take Profits, or Buy More?",
+  "source": "TIKR",
+  "url": "https://www.tikr.com/blog/jensen-huang-called-marvell-the-next-trillion-dollar-company-its-up-77-in-a-year-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261216-x6wvp2wr",
+  "summary": "Key TakeawaysMarvell stock is up 77% in the past year, but it’s 53% below its June record close after its all-stock deal for Lumentum and a wave of worries about AI spending. The business kept speeding up: third-quarter revenue hit a record $3.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::semiconductorstocksriseafterchinasaystrumpvowedtocooperateinchipsector": {
+  "ticker": "MU",
+  "date": "2026-12-16",
+  "title": "Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
+  "summary": "Chip stocks rose on Wednesday after China signaled the US would cooperate with Beijing in the chip sector.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::uberstockisdown42fromitsrecordisittimetobuythedip": {
+  "ticker": "MU",
+  "date": "2026-12-16",
+  "title": "Uber Stock Is Down 42% From Its Record. Is It Time to Buy the Dip?",
+  "source": "24/7 Wall St.",
+  "url": "https://247wallst.com/investing/2026/12/16/uber-stock-is-down-42-from-its-record-is-it-time-to-buy-the-dip/",
+  "summary": "Wall Street still calls Uber a Buy, yet the stock just hit a two-year low while Wells Fargo warns that driverless rivals could reshape who profits from every ride. Which side of that standoff is right?",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::thekeyquestionsuscommercesecretarylutnickcouldfaceovernvidiascandal": {
+  "ticker": "NVDA",
+  "date": "2026-12-16",
+  "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+  "source": "BBC",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95di11UFdkMzF3YTNDNktWRlhkUlZ0OVhNNGkybzMtVFVHbEg0dkpqTERVTVFOanpUd2QxTncyR0k5OHRWeVVSZ081R2VKQUZVUmVJN3QxSk00d28?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::200millioninstolennvidiachipsrecoveredincaliforniapolicesay": {
+  "ticker": "NVDA",
+  "date": "2026-12-16",
+  "title": "$200 million in stolen Nvidia chips recovered in California, police say",
+  "source": "ABC News on MSN",
+  "url": "https://www.msn.com/en-us/money/general/200-million-in-nvidia-chips-recovered-in-california-police-say/ar-AA2jGEUf",
+  "summary": "Two men were arrested in connection with the alleged thefts, police said.",
+  "via": "bing",
+  "tag": "CORROBORATED"
+ },
+ "NVDA::historysuggeststhisiswhathappenstonvidiastockaftera47plunge": {
+  "ticker": "NVDA",
+  "date": "2026-12-15",
+  "title": "History Suggests This Is What Happens to Nvidia Stock After a 47% Plunge",
+  "source": "The Motley Fool",
+  "url": "https://www.fool.com/investing/2026/12/15/history-suggests-what-happens-nvidia-stock-after-47-plunge/",
+  "summary": "Unfortunately, the short answer is that history can only tell Nvidia shareholders to prepare for more pain, at least for now. In fact, two of the declines led to the semiconductor stock falling by 85% ...",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::newyorkattorneygeneralprobesnvidiaoverhuangsaffairsmegaspeeddealings": {
+  "ticker": "NVDA",
+  "date": "2026-12-16",
+  "title": "New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
+  "source": "The Wall Street Journal on MSN",
+  "url": "https://www.msn.com/en-us/news/other/new-york-attorney-general-probes-nvidia-over-huang-s-affairs-megaspeed-dealings/ar-AA2jDC6Y",
+  "summary": "The state inquiry focuses on what Nvidia’s board and leaders knew about the CEO’s relationship with a former Megaspeed executive and dealings with her company.",
+  "via": "bing",
+  "tag": "CORROBORATED"
+ },
+ "NVDA::nvidiasinvestmentsandcommitmentsarenow54ofitsequityitsstartingtolooklikegmacandfordmotorcredit": {
+  "ticker": "NVDA",
+  "date": "2026-12-15",
+  "title": "Nvidia’s Investments and Commitments Are Now 54% of Its Equity. It’s Starting to Look Like “GMAC and Ford Motor Credit”",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-investments-commitments-now-54-170336354.html",
+  "summary": "Key TakeawaysNvidia’s late 10-Q shows $114 billion of equity investments on Oct. 25, and with commitments added, that comes to about 54% of shareholders’ equity.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::semiconductorstocksriseafterchinasaystrumpvowedtocooperateinchipsector": {
+  "ticker": "NVDA",
+  "date": "2026-12-16",
+  "title": "Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
+  "summary": "Chip stocks rose on Wednesday after China signaled the US would cooperate with Beijing in the chip sector.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::howmuchdoesoracleactuallydependonnvidia": {
+  "ticker": "NVDA",
+  "date": "2026-12-16",
+  "title": "How much does Oracle actually depend on Nvidia?",
+  "source": "Investing.com",
+  "url": "https://finance.yahoo.com/technology/articles/much-does-oracle-actually-depend-134035549.html",
+  "summary": "Investing.com – For much of its nearly five-decade history, Oracle has been a technology powerhouse in its own right, selling mission-critical software to some of the world’s largest corporations.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::uberstockisdown42fromitsrecordisittimetobuythedip": {
+  "ticker": "NVDA",
+  "date": "2026-12-16",
+  "title": "Uber Stock Is Down 42% From Its Record. Is It Time to Buy the Dip?",
+  "source": "24/7 Wall St.",
+  "url": "https://247wallst.com/investing/2026/12/16/uber-stock-is-down-42-from-its-record-is-it-time-to-buy-the-dip/",
+  "summary": "Wall Street still calls Uber a Buy, yet the stock just hit a two-year low while Wells Fargo warns that driverless rivals could reshape who profits from every ride. Which side of that standoff is right?",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::wfpunderrenewedpressureoverpalantircontract": {
+  "ticker": "PLTR",
+  "date": "2026-12-12",
+  "title": "WFP under renewed pressure over Palantir contract",
+  "source": "Devex",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa1JncXdvNU1xWFdoQzJXWExWZGIzVFNXNHo0Qk1yWTl1OWNwZXNNS1liandtdVd4SlpoWHJZZDdjaEVKWkx4YW5OTjZiUVlXOVc5b1pXOU1lRWZoLXk2RDFCOHlHZDRxR3Z1NmY4WmpVUjQydDZtUG5TRklDdTlkNU5DQmJ5NllHZkg4?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::palantirpartyroilsredhook": {
+  "ticker": "PLTR",
+  "date": "2026-12-12",
+  "title": "Palantir Party Roils Red Hook",
+  "source": "Red Hook Star-Revue",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JaENub3lpa21sNUdsR0JsaE1ybmJ4cXpqcEp0UFhQWktaOTNWUmMyNWMxUWkyT0txZmQtbW1VbnVjeHVMMUtwcnA5SkdibU5TWUxLaFdHRU1qZ3gwdDVuSW5rZVoxYUQy?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::howardlutnickhearingcouldbethestrawthatbrokethecamelsbackfornvidiastockjensenhuang": {
+  "ticker": "PLTR",
+  "date": "2026-12-16",
+  "title": "Howard Lutnick Hearing ‘Could Be the Straw that Broke the Camel’s Back’ for Nvidia Stock, Jensen Huang",
+  "source": "Benzinga",
+  "url": "https://finance.yahoo.com/technology/articles/howard-lutnick-hearing-could-straw-123009553.html",
+  "summary": "Quick Read Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee on Dec. 17 about the Nvidia timeline. -Analyst Dan Ives says the hearing could decide whether Jensen Huang stays on as Nvidia’s CEO. Ives expects a “bumpy...",
   "via": "yahoo",
   "tag": "SINGLE-SOURCE"
  }

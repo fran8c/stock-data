@@ -4,7 +4,7 @@
 
 | | Last close | Date | 1 day | 1 year |
 |---|---:|---|---:|---:|
-| Straits Times Index | 4,821.84 | 2026-12-14 | +0.9% | +5.3% |
+| Straits Times Index | 4,754.80 | 2026-12-16 | -0.1% | +3.8% |
 | S&P 500 | 6,893.46 | 2026-12-15 | -1.3% | +1.4% |
 | Nasdaq Composite | 23,106.43 | 2026-12-15 | -0.9% | -0.0% |
 | Dow Jones Industrial Average | 47,713.51 | 2026-12-15 | -1.6% | -0.8% |
@@ -13,13 +13,13 @@
 
 | | Last close | Date | 1 day | 1 year |
 |---|---:|---|---:|---:|
-| DBS Group | 61.03 SGD | 2026-12-15 | -2.2% | +10.0% |
-| OCBC | 24.60 SGD | 2026-12-15 | -1.6% | +26.5% |
-| UOB | 33.84 SGD | 2026-12-15 | -1.7% | -2.6% |
-| Keppel Ltd | 8.41 SGD | 2026-12-15 | -0.5% | -16.4% |
-| Yangzijiang Shipbuilding | 4.50 SGD | 2026-12-15 | +2.0% | +29.3% |
-| Sembcorp Industries | 6.17 SGD | 2026-12-15 | +1.6% | +4.2% |
-| Singtel | 4.24 SGD | 2026-12-15 | +0.7% | -7.0% |
+| DBS Group | 60.80 SGD | 2026-12-16 | -0.4% | +9.6% |
+| OCBC | 24.75 SGD | 2026-12-16 | +0.6% | +27.3% |
+| UOB | 34.00 SGD | 2026-12-16 | +0.5% | -2.2% |
+| Keppel Ltd | 8.33 SGD | 2026-12-16 | -1.0% | -17.2% |
+| Yangzijiang Shipbuilding | 4.43 SGD | 2026-12-16 | -1.6% | +27.3% |
+| Sembcorp Industries | 6.27 SGD | 2026-12-16 | +1.6% | +5.9% |
+| Singtel | 4.24 SGD | 2026-12-16 | +0.0% | -7.0% |
 | SpaceX | 149.25 USD | 2026-12-15 | +1.6% | -7.3% * |
 | Marvell Technology | 149.16 USD | 2026-12-15 | +1.1% | +77.4% |
 | Micron Technology | 743.26 USD | 2026-12-15 | +0.5% | +219.7% |
@@ -28,7 +28,7 @@
 
 \* Less than a year of prices: SpaceX since 2026-06-12.
 
-**Biggest 1-day moves:** Nvidia -3.6%, DBS Group -2.2%, Yangzijiang Shipbuilding +2.0%
+**Biggest 1-day moves:** Nvidia -3.6%, Sembcorp Industries +1.6%, SpaceX +1.6%
 
 **Coming up (next 14 days):** 2026-12-17 MU results
 
