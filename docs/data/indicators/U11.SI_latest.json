@@ -1,20 +1,20 @@
 {
  "symbol": "U11.SI",
  "market": "SGX",
- "as_of": "2026-12-17",
- "expected_session": "2026-12-16",
+ "as_of": "2026-12-18",
+ "expected_session": "2026-12-17",
  "last_bar": "2026-12-16",
- "bars_used": 1256,
+ "bars_used": 1255,
  "bars_excluded": [],
  "currency": "SGD",
  "tick": 0.01,
  "main_comparator": "^STI",
  "comparators": {
   "^STI": {
-   "last_date": "2026-12-15",
-   "sessions_behind_stock": 1,
-   "rs20_pts": -0.0521,
-   "chg20_pct": -5.8433,
+   "last_date": "2026-12-16",
+   "sessions_behind_stock": 0,
+   "rs20_pts": 0.0413,
+   "chg20_pct": -5.9366,
    "label": "in line"
   },
   "D05.SI": {
@@ -110,16 +110,16 @@
   "darvas_crossing_bars_ago": 88,
   "darvas_crossing_vol_ratio": 1.1063,
   "darvas_crossing_volume_label": "inconclusive",
-  "rs20_STI": -0.0521,
-  "chg20_STI_pct": -5.8433,
-  "STI_close_date": "2026-12-15",
+  "rs20_STI": 0.0413,
+  "chg20_STI_pct": -5.9366,
+  "STI_close_date": "2026-12-16",
   "rs20_D05_SI": 3.277,
   "chg20_D05_SI_pct": -9.1724,
   "D05_SI_close_date": "2026-12-16",
   "rs20_O39_SI": 3.7762,
   "chg20_O39_SI_pct": -9.6715,
   "O39_SI_close_date": "2026-12-16",
-  "rs20_main": -0.0521,
+  "rs20_main": 0.0413,
   "rs20_main_label": "in line",
   "signal_vwap": -1,
   "signal_ichimoku": -1,
@@ -168,10 +168,12 @@
   "notes": []
  },
  "outlook": {
-  "start_day": "2026-12-17",
+  "start_day": "2026-12-18",
   "week1_end": "2026-12-18",
   "week2_end": "2026-12-25",
-  "missing_sessions": [],
+  "missing_sessions": [
+   "2026-12-17"
+  ],
   "closures": [
    "2026-12-25"
   ],
@@ -208,7 +210,7 @@
    "label": "BEARISH",
    "bullish": 0,
    "bearish": 2,
-   "readings": "Ichimoku bearish, MACD bearish, RS20 neutral (-0.05 pts vs main benchmark)"
+   "readings": "Ichimoku bearish, MACD bearish, RS20 neutral (+0.04 pts vs main benchmark)"
   },
   "structure": {
    "darvas_status": "Breakdown Below",

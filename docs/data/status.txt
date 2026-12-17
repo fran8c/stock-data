@@ -1,14 +1,22 @@
 RUN STATUS: OK with gaps
-Run time: 2026-12-17 16:17 SGT
+Run time: 2026-12-18 02:58 SGT
 Market data from (each market runs about 5 hours after its close):
-  - SGX: 2026-12-17 06:10 SGT, latest SGX session expected 2026-12-16
+  - SGX: 2026-12-18 02:58 SGT, latest SGX session expected 2026-12-17
   - US: 2026-12-17 16:17 SGT, latest US session expected 2026-12-16
 
 CRITICAL (0): these gaps break the harnesses
   - none
 
-GAPS (24): expected, marked NOT RETRIEVED in the files
-  - [SGX] ^STI: benchmark ends 2026-12-15, misses the SGX session of 2026-12-16 after 2 re-pull(s) - the harness will mark that session as not in the data
+GAPS (32): expected, marked NOT RETRIEVED in the files
+  - [SGX] BN4.SI: price file ends 2026-12-16, misses the SGX session of 2026-12-17 after 2 re-pull(s) - the harness will mark that session as not in the data
+  - [SGX] BS6.SI: price file ends 2026-12-16, misses the SGX session of 2026-12-17 after 2 re-pull(s) - the harness will mark that session as not in the data
+  - [SGX] C07.SI: peer price file ends 2026-12-16, misses the SGX session of 2026-12-17 after 2 re-pull(s) - the harness will mark that session as not in the data
+  - [SGX] D05.SI: price file ends 2026-12-16, misses the SGX session of 2026-12-17 after 2 re-pull(s) - the harness will mark that session as not in the data
+  - [SGX] O39.SI: price file ends 2026-12-16, misses the SGX session of 2026-12-17 after 2 re-pull(s) - the harness will mark that session as not in the data
+  - [SGX] U11.SI: price file ends 2026-12-16, misses the SGX session of 2026-12-17 after 2 re-pull(s) - the harness will mark that session as not in the data
+  - [SGX] U96.SI: price file ends 2026-12-16, misses the SGX session of 2026-12-17 after 2 re-pull(s) - the harness will mark that session as not in the data
+  - [SGX] Z74.SI: price file ends 2026-12-16, misses the SGX session of 2026-12-17 after 2 re-pull(s) - the harness will mark that session as not in the data
+  - [SGX] ^STI: benchmark ends 2026-12-16, misses the SGX session of 2026-12-17 after 2 re-pull(s) - the harness will mark that session as not in the data
   - [SGX] D05.SI: P/B range covers only 46 months, not 5 years
   - [SGX] D05.SI: CET1 and its minimum need the bank's own disclosure
   - [SGX] O39.SI: P/B range covers only 46 months, not 5 years
@@ -31,4 +39,4 @@ GAPS (24): expected, marked NOT RETRIEVED in the files
   - Singapore MAS core inflation: feed not yet connected; see the MAS core inflation page
   - Singapore real GDP growth: feed not yet connected; see SingStat GDP releases
   - Singapore manufacturing PMI (SIPMM): published as a press release, not a data feed
-  - News: 1891 items have no summary (paywall or site blocks automated visits)
+  - News: 1820 items have no summary (paywall or site blocks automated visits)
