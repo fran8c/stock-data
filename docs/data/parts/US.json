@@ -1,10 +1,10 @@
 {
  "market": "US",
- "run_stamp": "2026-12-16 21:45 SGT",
- "expected": "2026-12-15",
+ "run_stamp": "2026-12-17 16:17 SGT",
+ "expected": "2026-12-16",
  "critical": [],
  "warnings": [
-  "SPCX: only 129 daily bars (less than a year of history)",
+  "SPCX: only 130 daily bars (less than a year of history)",
   "SPCX: 5-year P/E range - no positive annual figures in Yahoo's statements",
   "MRVL: 5-year P/E range - no positive annual figures in Yahoo's statements",
   "MU: 5-year P/E range - no positive annual figures in Yahoo's statements",
@@ -14,11 +14,11 @@
  ],
  "stale": [],
  "blocks": {
-  "SPCX": "## SPCX - SpaceX (company)\nSPCX latest close | 149.2500 USD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/history/ | 2026-12-15\nSPCX 3-month average daily volume | 102,313,232 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/history/ | 2026-12-15\nSPCX sector | Industrials | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/profile/ | retrieved 2026-12-16\nSPCX trailing EPS | 0.2400 USD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/key-statistics/ | retrieved 2026-12-16\nSPCX forward EPS | 2.9144 USD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/key-statistics/ | retrieved 2026-12-16\nSPCX trailing P/E | 621.88 | Price / trailing 12-month EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/key-statistics/ | retrieved 2026-12-16\nSPCX forward P/E | 51.21 | Price / forward EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/key-statistics/ | retrieved 2026-12-16\nSPCX 5-year P/E high | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/financials/ | retrieved 2026-12-16\nSPCX 5-year P/E median | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/financials/ | retrieved 2026-12-16\nSPCX 5-year P/E low | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/financials/ | retrieved 2026-12-16\nSPCX dividend per share, trailing 12 months | 0.0000 USD | Sum of cash dividends with ex-dates since 2025-12-16 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/history/?filter=div | 2026-12-16\nSPCX net debt/EBITDA | -4.31x | (Total debt - cash) / EBITDA, last 12 months; negative = net cash | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/key-statistics/ | retrieved 2026-12-16\nSPCX next results date | 2027-02-09 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/ | retrieved 2026-12-16\nSPCX most recent results date | 2026-10-20 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/ | retrieved 2026-12-16\nSPCX ex-dividend date | NOT RETRIEVED | No ex-dividend date reported | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/ | retrieved 2026-12-16",
-  "MRVL": "## MRVL - Marvell Technology (company)\nMRVL latest close | 149.1600 USD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/history/ | 2026-12-15\nMRVL 3-month average daily volume | 26,162,713 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/history/ | 2026-12-15\nMRVL sector | Technology | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/profile/ | retrieved 2026-12-16\nMRVL trailing EPS | 1.6000 USD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/key-statistics/ | retrieved 2026-12-16\nMRVL forward EPS | 8.6533 USD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/key-statistics/ | retrieved 2026-12-16\nMRVL trailing P/E | 93.22 | Price / trailing 12-month EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/key-statistics/ | retrieved 2026-12-16\nMRVL forward P/E | 17.24 | Price / forward EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/key-statistics/ | retrieved 2026-12-16\nMRVL 5-year P/E high | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/financials/ | retrieved 2026-12-16\nMRVL 5-year P/E median | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/financials/ | retrieved 2026-12-16\nMRVL 5-year P/E low | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/financials/ | retrieved 2026-12-16\nMRVL dividend per share, trailing 12 months | 0.2400 USD | Sum of cash dividends with ex-dates since 2025-12-16 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/history/?filter=div | 2026-12-16\nMRVL net debt/EBITDA | 0.44x | (Total debt - cash) / EBITDA, last 12 months; negative = net cash | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/key-statistics/ | retrieved 2026-12-16\nMRVL next results date | 2027-03-04 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/ | retrieved 2026-12-16\nMRVL most recent results date | 2026-12-01 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/ | retrieved 2026-12-16\nMRVL ex-dividend date | 2027-01-08 | Ex-dividend date per Yahoo - upcoming | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/ | retrieved 2026-12-16",
-  "MU": "## MU - Micron Technology (company)\nMU latest close | 743.2600 USD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/history/ | 2026-12-15\nMU 3-month average daily volume | 32,168,765 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/history/ | 2026-12-15\nMU sector | Technology | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/profile/ | retrieved 2026-12-16\nMU trailing EPS | 74.6900 USD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/key-statistics/ | retrieved 2026-12-16\nMU forward EPS | 203.7682 USD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/key-statistics/ | retrieved 2026-12-16\nMU trailing P/E | 9.95 | Price / trailing 12-month EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/key-statistics/ | retrieved 2026-12-16\nMU forward P/E | 3.65 | Price / forward EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/key-statistics/ | retrieved 2026-12-16\nMU 5-year P/E high | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/financials/ | retrieved 2026-12-16\nMU 5-year P/E median | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/financials/ | retrieved 2026-12-16\nMU 5-year P/E low | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/financials/ | retrieved 2026-12-16\nMU dividend per share, trailing 12 months | 0.5650 USD | Sum of cash dividends with ex-dates since 2025-12-16 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/history/?filter=div | 2026-12-16\nMU net debt/EBITDA | -0.35x | (Total debt - cash) / EBITDA, last 12 months; negative = net cash | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/key-statistics/ | retrieved 2026-12-16\nMU next results date | 2026-12-17 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/ | retrieved 2026-12-16\nMU most recent results date | 2026-09-30 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/ | retrieved 2026-12-16\nMU ex-dividend date | 2026-10-14 | Ex-dividend date per Yahoo - most recent (no future date announced yet) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/ | retrieved 2026-12-16",
-  "NVDA": "## NVDA - Nvidia (company)\nNVDA latest close | 119.2200 USD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/history/ | 2026-12-15\nNVDA 3-month average daily volume | 215,100,786 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/history/ | 2026-12-15\nNVDA sector | Technology | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/profile/ | retrieved 2026-12-16\nNVDA trailing EPS | 8.9800 USD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/key-statistics/ | retrieved 2026-12-16\nNVDA forward EPS | 16.6224 USD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/key-statistics/ | retrieved 2026-12-16\nNVDA trailing P/E | 13.28 | Price / trailing 12-month EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/key-statistics/ | retrieved 2026-12-16\nNVDA forward P/E | 7.17 | Price / forward EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/key-statistics/ | retrieved 2026-12-16\nNVDA 5-year P/E high | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/financials/ | retrieved 2026-12-16\nNVDA 5-year P/E median | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/financials/ | retrieved 2026-12-16\nNVDA 5-year P/E low | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/financials/ | retrieved 2026-12-16\nNVDA dividend per share, trailing 12 months | 0.7600 USD | Sum of cash dividends with ex-dates since 2025-12-16 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/history/?filter=div | 2026-12-16\nNVDA net debt/EBITDA | -0.16x | (Total debt - cash) / EBITDA, last 12 months; negative = net cash | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/key-statistics/ | retrieved 2026-12-16\nNVDA next results date | 2027-02-24 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/ | retrieved 2026-12-16\nNVDA most recent results date | 2026-11-17 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/ | retrieved 2026-12-16\nNVDA ex-dividend date | 2026-12-02 | Ex-dividend date per Yahoo - most recent (no future date announced yet) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/ | retrieved 2026-12-16",
-  "PLTR": "## PLTR - Palantir (company)\nPLTR latest close | 177.9600 USD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/history/ | 2026-12-15\nPLTR 3-month average daily volume | 22,782,173 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/history/ | 2026-12-15\nPLTR sector | Technology | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/profile/ | retrieved 2026-12-16\nPLTR trailing EPS | 1.4900 USD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/key-statistics/ | retrieved 2026-12-16\nPLTR forward EPS | 2.5449 USD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/key-statistics/ | retrieved 2026-12-16\nPLTR trailing P/E | 119.44 | Price / trailing 12-month EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/key-statistics/ | retrieved 2026-12-16\nPLTR forward P/E | 69.93 | Price / forward EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/key-statistics/ | retrieved 2026-12-16\nPLTR 5-year P/E high | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/financials/ | retrieved 2026-12-16\nPLTR 5-year P/E median | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/financials/ | retrieved 2026-12-16\nPLTR 5-year P/E low | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/financials/ | retrieved 2026-12-16\nPLTR dividend per share, trailing 12 months | 0.0000 USD | Sum of cash dividends with ex-dates since 2025-12-16 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/history/?filter=div | 2026-12-16\nPLTR net debt/EBITDA | -3.08x | (Total debt - cash) / EBITDA, last 12 months; negative = net cash | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/key-statistics/ | retrieved 2026-12-16\nPLTR next results date | 2027-02-01 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/ | retrieved 2026-12-16\nPLTR most recent results date | 2026-11-02 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/ | retrieved 2026-12-16\nPLTR ex-dividend date | NOT RETRIEVED | No ex-dividend date reported | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/ | retrieved 2026-12-16"
+  "SPCX": "## SPCX - SpaceX (company)\nSPCX latest close | 147.2100 USD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/history/ | 2026-12-16\nSPCX 3-month average daily volume | 102,854,113 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/history/ | 2026-12-16\nSPCX sector | Industrials | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/profile/ | retrieved 2026-12-17\nSPCX trailing EPS | 0.2400 USD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/key-statistics/ | retrieved 2026-12-17\nSPCX forward EPS | 2.7423 USD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/key-statistics/ | retrieved 2026-12-17\nSPCX trailing P/E | 613.38 | Price / trailing 12-month EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/key-statistics/ | retrieved 2026-12-17\nSPCX forward P/E | 53.68 | Price / forward EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/key-statistics/ | retrieved 2026-12-17\nSPCX 5-year P/E high | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/financials/ | retrieved 2026-12-17\nSPCX 5-year P/E median | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/financials/ | retrieved 2026-12-17\nSPCX 5-year P/E low | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/financials/ | retrieved 2026-12-17\nSPCX dividend per share, trailing 12 months | 0.0000 USD | Sum of cash dividends with ex-dates since 2025-12-17 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/history/?filter=div | 2026-12-17\nSPCX net debt/EBITDA | -4.31x | (Total debt - cash) / EBITDA, last 12 months; negative = net cash | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/key-statistics/ | retrieved 2026-12-17\nSPCX next results date | 2027-02-09 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/ | retrieved 2026-12-17\nSPCX most recent results date | 2026-10-20 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/ | retrieved 2026-12-17\nSPCX ex-dividend date | NOT RETRIEVED | No ex-dividend date reported | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/ | retrieved 2026-12-17",
+  "MRVL": "## MRVL - Marvell Technology (company)\nMRVL latest close | 159.1500 USD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/history/ | 2026-12-16\nMRVL 3-month average daily volume | 26,210,368 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/history/ | 2026-12-16\nMRVL sector | Technology | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/profile/ | retrieved 2026-12-17\nMRVL trailing EPS | 3.2200 USD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/key-statistics/ | retrieved 2026-12-17\nMRVL forward EPS | 8.7528 USD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/key-statistics/ | retrieved 2026-12-17\nMRVL trailing P/E | 49.43 | Price / trailing 12-month EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/key-statistics/ | retrieved 2026-12-17\nMRVL forward P/E | 18.18 | Price / forward EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/key-statistics/ | retrieved 2026-12-17\nMRVL 5-year P/E high | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/financials/ | retrieved 2026-12-17\nMRVL 5-year P/E median | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/financials/ | retrieved 2026-12-17\nMRVL 5-year P/E low | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/financials/ | retrieved 2026-12-17\nMRVL dividend per share, trailing 12 months | 0.2400 USD | Sum of cash dividends with ex-dates since 2025-12-17 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/history/?filter=div | 2026-12-17\nMRVL net debt/EBITDA | 0.44x | (Total debt - cash) / EBITDA, last 12 months; negative = net cash | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/key-statistics/ | retrieved 2026-12-17\nMRVL next results date | 2027-03-04 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/ | retrieved 2026-12-17\nMRVL most recent results date | 2026-12-01 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/ | retrieved 2026-12-17\nMRVL ex-dividend date | 2027-01-08 | Ex-dividend date per Yahoo - upcoming | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MRVL/ | retrieved 2026-12-17",
+  "MU": "## MU - Micron Technology (company)\nMU latest close | 801.7900 USD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/history/ | 2026-12-16\nMU 3-month average daily volume | 32,505,340 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/history/ | 2026-12-16\nMU sector | Technology | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/profile/ | retrieved 2026-12-17\nMU trailing EPS | 74.3300 USD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/key-statistics/ | retrieved 2026-12-17\nMU forward EPS | 203.7682 USD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/key-statistics/ | retrieved 2026-12-17\nMU trailing P/E | 10.79 | Price / trailing 12-month EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/key-statistics/ | retrieved 2026-12-17\nMU forward P/E | 3.93 | Price / forward EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/key-statistics/ | retrieved 2026-12-17\nMU 5-year P/E high | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/financials/ | retrieved 2026-12-17\nMU 5-year P/E median | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/financials/ | retrieved 2026-12-17\nMU 5-year P/E low | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/financials/ | retrieved 2026-12-17\nMU dividend per share, trailing 12 months | 0.5650 USD | Sum of cash dividends with ex-dates since 2025-12-17 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/history/?filter=div | 2026-12-17\nMU net debt/EBITDA | -0.35x | (Total debt - cash) / EBITDA, last 12 months; negative = net cash | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/key-statistics/ | retrieved 2026-12-17\nMU next results date | 2026-12-17 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/ | retrieved 2026-12-17\nMU most recent results date | 2026-09-30 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/ | retrieved 2026-12-17\nMU ex-dividend date | 2026-10-14 | Ex-dividend date per Yahoo - most recent (no future date announced yet) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/MU/ | retrieved 2026-12-17",
+  "NVDA": "## NVDA - Nvidia (company)\nNVDA latest close | 123.2800 USD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/history/ | 2026-12-16\nNVDA 3-month average daily volume | 218,611,240 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/history/ | 2026-12-16\nNVDA sector | Technology | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/profile/ | retrieved 2026-12-17\nNVDA trailing EPS | 9.3100 USD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/key-statistics/ | retrieved 2026-12-17\nNVDA forward EPS | 16.6224 USD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/key-statistics/ | retrieved 2026-12-17\nNVDA trailing P/E | 13.24 | Price / trailing 12-month EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/key-statistics/ | retrieved 2026-12-17\nNVDA forward P/E | 7.42 | Price / forward EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/key-statistics/ | retrieved 2026-12-17\nNVDA 5-year P/E high | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/financials/ | retrieved 2026-12-17\nNVDA 5-year P/E median | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/financials/ | retrieved 2026-12-17\nNVDA 5-year P/E low | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/financials/ | retrieved 2026-12-17\nNVDA dividend per share, trailing 12 months | 0.7600 USD | Sum of cash dividends with ex-dates since 2025-12-17 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/history/?filter=div | 2026-12-17\nNVDA net debt/EBITDA | -0.16x | (Total debt - cash) / EBITDA, last 12 months; negative = net cash | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/key-statistics/ | retrieved 2026-12-17\nNVDA next results date | 2027-02-24 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/ | retrieved 2026-12-17\nNVDA most recent results date | 2026-11-17 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/ | retrieved 2026-12-17\nNVDA ex-dividend date | 2026-12-02 | Ex-dividend date per Yahoo - most recent (no future date announced yet) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/ | retrieved 2026-12-17",
+  "PLTR": "## PLTR - Palantir (company)\nPLTR latest close | 182.9600 USD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/history/ | 2026-12-16\nPLTR 3-month average daily volume | 22,685,160 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/history/ | 2026-12-16\nPLTR sector | Technology | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/profile/ | retrieved 2026-12-17\nPLTR trailing EPS | 1.5200 USD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/key-statistics/ | retrieved 2026-12-17\nPLTR forward EPS | 2.5661 USD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/key-statistics/ | retrieved 2026-12-17\nPLTR trailing P/E | 120.37 | Price / trailing 12-month EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/key-statistics/ | retrieved 2026-12-17\nPLTR forward P/E | 71.30 | Price / forward EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/key-statistics/ | retrieved 2026-12-17\nPLTR 5-year P/E high | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/financials/ | retrieved 2026-12-17\nPLTR 5-year P/E median | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/financials/ | retrieved 2026-12-17\nPLTR 5-year P/E low | NOT RETRIEVED | no positive annual figures in Yahoo's statements | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/financials/ | retrieved 2026-12-17\nPLTR dividend per share, trailing 12 months | 0.0000 USD | Sum of cash dividends with ex-dates since 2025-12-17 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/history/?filter=div | 2026-12-17\nPLTR net debt/EBITDA | -3.08x | (Total debt - cash) / EBITDA, last 12 months; negative = net cash | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/key-statistics/ | retrieved 2026-12-17\nPLTR next results date | 2027-02-01 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/ | retrieved 2026-12-17\nPLTR most recent results date | 2026-11-02 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/ | retrieved 2026-12-17\nPLTR ex-dividend date | NOT RETRIEVED | No ex-dividend date reported | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/ | retrieved 2026-12-17"
  },
  "stocks": {
   "SPCX": {
@@ -27,10 +27,10 @@
    "kind": "company",
    "currency": "USD",
    "sector": "Industrials",
-   "last_close": 149.25,
-   "last_date": "2026-12-15",
-   "chg_1d": 1.5651582170806533,
-   "chg_1y": -7.26933830382106,
+   "last_close": 147.21,
+   "last_date": "2026-12-16",
+   "chg_1d": -1.3668341708542697,
+   "chg_1y": -8.536812674743699,
    "first_date": "2026-06-12",
    "closes": [
     160.95,
@@ -161,7 +161,8 @@
     139.22,
     144.76,
     146.95,
-    149.25
+    149.25,
+    147.21
    ]
   },
   "MRVL": {
@@ -170,13 +171,12 @@
    "kind": "company",
    "currency": "USD",
    "sector": "Technology",
-   "last_close": 149.16,
-   "last_date": "2026-12-15",
-   "chg_1d": 1.118568232662187,
-   "chg_1y": 77.42357559176878,
-   "first_date": "2025-12-16",
+   "last_close": 159.15,
+   "last_date": "2026-12-16",
+   "chg_1d": 6.6975060337892245,
+   "chg_1y": 94.79804161566707,
+   "first_date": "2025-12-17",
    "closes": [
-    84.07,
     81.7,
     84.47,
     84.09,
@@ -426,7 +426,8 @@
     145.17,
     148.86,
     147.51,
-    149.16
+    149.16,
+    159.15
    ]
   },
   "MU": {
@@ -435,13 +436,12 @@
    "kind": "company",
    "currency": "USD",
    "sector": "Technology",
-   "last_close": 743.26,
-   "last_date": "2026-12-15",
-   "chg_1d": 0.4880686811329804,
-   "chg_1y": 219.66797127005293,
-   "first_date": "2025-12-16",
+   "last_close": 801.79,
+   "last_date": "2026-12-16",
+   "chg_1d": 7.874767914323377,
+   "chg_1y": 255.52944306491662,
+   "first_date": "2025-12-17",
    "closes": [
-    232.51,
     225.52,
     248.55,
     265.92,
@@ -691,7 +691,8 @@
     709.77,
     756.75,
     739.65,
-    743.26
+    743.26,
+    801.79
    ]
   },
   "NVDA": {
@@ -700,13 +701,12 @@
    "kind": "company",
    "currency": "USD",
    "sector": "Technology",
-   "last_close": 119.22,
-   "last_date": "2026-12-15",
-   "chg_1d": -3.5592946125222458,
-   "chg_1y": -32.91694800810263,
-   "first_date": "2025-12-16",
+   "last_close": 123.28,
+   "last_date": "2026-12-16",
+   "chg_1d": 3.4054688810602363,
+   "chg_1y": -27.881127881127878,
+   "first_date": "2025-12-17",
    "closes": [
-    177.72,
     170.94,
     174.14,
     180.99,
@@ -956,7 +956,8 @@
     125.57,
     127.53,
     123.62,
-    119.22
+    119.22,
+    123.28
    ]
   },
   "PLTR": {
@@ -965,13 +966,12 @@
    "kind": "company",
    "currency": "USD",
    "sector": "Technology",
-   "last_close": 177.96,
-   "last_date": "2026-12-15",
-   "chg_1d": 1.1768719085792467,
-   "chg_1y": -5.214380825565912,
-   "first_date": "2025-12-16",
+   "last_close": 182.96,
+   "last_date": "2026-12-16",
+   "chg_1d": 2.8096201393571496,
+   "chg_1y": 3.198149923853588,
+   "first_date": "2025-12-17",
    "closes": [
-    187.75,
     177.29,
     185.69,
     193.38,
@@ -1221,7 +1221,8 @@
     180.87,
     179.83,
     175.89,
-    177.96
+    177.96,
+    182.96
    ]
   }
  },
@@ -1229,13 +1230,12 @@
   "^GSPC": {
    "symbol": "^GSPC",
    "name": "S&P 500",
-   "last_close": 6893.46,
-   "last_date": "2026-12-15",
-   "chg_1d": -1.3045895199913282,
-   "chg_1y": 1.3705388138259167,
-   "first_date": "2025-12-16",
+   "last_close": 6974.0801,
+   "last_date": "2026-12-16",
+   "chg_1d": 1.1695157439080006,
+   "chg_1y": 3.7588711402522623,
+   "first_date": "2025-12-17",
    "closes": [
-    6800.26,
     6721.43,
     6774.76,
     6834.5,
@@ -1485,19 +1485,19 @@
     7046.57,
     7066.17,
     6984.58,
-    6893.46
+    6893.46,
+    6974.08
    ]
   },
   "^IXIC": {
    "symbol": "^IXIC",
    "name": "Nasdaq Composite",
-   "last_close": 23106.4297,
-   "last_date": "2026-12-15",
-   "chg_1d": -0.8680015015820164,
-   "chg_1y": -0.02176928590437166,
-   "first_date": "2025-12-16",
+   "last_close": 23448.5,
+   "last_date": "2026-12-16",
+   "chg_1d": 1.48041174876965,
+   "chg_1y": 3.327762046349836,
+   "first_date": "2025-12-17",
    "closes": [
-    23111.46,
     22693.32,
     23006.36,
     23307.62,
@@ -1747,19 +1747,19 @@
     23334.34,
     23587.96,
     23308.75,
-    23106.43
+    23106.43,
+    23448.5
    ]
   },
   "^DJI": {
    "symbol": "^DJI",
    "name": "Dow Jones Industrial Average",
-   "last_close": 47713.5117,
-   "last_date": "2026-12-15",
-   "chg_1d": -1.6207141860785979,
-   "chg_1y": -0.8329131235531362,
-   "first_date": "2025-12-16",
+   "last_close": 47916.4219,
+   "last_date": "2026-12-16",
+   "chg_1d": 0.42526779683667026,
+   "chg_1y": 0.06359503788508913,
+   "first_date": "2025-12-17",
    "closes": [
-    48114.26,
     47885.97,
     47951.85,
     48134.89,
@@ -2009,7 +2009,8 @@
     49148.59,
     48993.88,
     48499.55,
-    47713.51
+    47713.51,
+    47916.42
    ]
   }
  }

@@ -1,13 +1,12 @@
 INDICATOR LEDGER - SPCX (US, USD) - official figures computed by the pipeline
-as of 2026-12-16 | last bar 2026-12-15 | expected session 2026-12-15 | bars used 129 | excluded none
-comparator ^GSPC ends 2026-12-15 (same as stock)
-comparator ^IXIC ends 2026-12-15 (same as stock)
-comparator ^DJI ends 2026-12-15 (same as stock)
+as of 2026-12-17 | last bar 2026-12-16 | expected session 2026-12-16 | bars used 130 | excluded none
+comparator ^GSPC ends 2026-12-16 (same as stock)
+comparator ^IXIC ends 2026-12-16 (same as stock)
+comparator ^DJI ends 2026-12-16 (same as stock)
 ex-dates in last 60 days: none
 
 --- LAST 10 BARS ---
       date     open     high      low    close         volume  avg_vol20_prior     clv      vol_delta  chg_raw_pct  chg_pct  gap_pct  vol_ratio
-2026-12-02 135.2500 140.2800 135.2500 139.8700  58239800.0000   103561485.0000  0.8370  48745438.9662       1.7236   1.7236  -1.6364     0.5624
 2026-12-03 138.4100 140.7600 137.7100 138.7400  68760800.0000   102811375.0000 -0.3246 -22319079.3443      -0.8079  -0.8079  -1.0438     0.6688
 2026-12-04 136.1100 137.6800 130.6900 132.0100  71974600.0000    99477245.0000 -0.6223 -44791060.0858      -4.8508  -4.8508  -1.8956     0.7235
 2026-12-07 131.6600 132.7200 126.8800 128.2000  84786400.0000    94508165.0000 -0.5479 -46458301.3699      -2.8861  -2.8861  -0.2651     0.8971
@@ -16,43 +15,43 @@ ex-dates in last 60 days: none
 2026-12-10 138.6000 143.2900 137.3800 139.2200  94395100.0000    93686710.0000 -0.3773 -35617778.8494       0.8987   0.8987   0.4493     1.0076
 2026-12-11 138.6700 146.9000 136.6000 144.7600 220803700.0000    92696010.0000  0.5845 129052259.6116       3.9793   3.9793  -0.3951     2.3820
 2026-12-14 144.7900 148.8300 143.7900 146.9500 109501600.0000    98938105.0000  0.2540  27809930.1587       1.5128   1.5128   0.0207     1.1068
-2026-12-15 146.9800 150.3800 145.8000 149.2500 105455000.0000   100487410.0000  0.5066  53418253.2751       1.5652   1.5652   0.0204     1.0494
-CVD10=260,847,035
-VWAP10 = 139.6406; Close vs VWAP 6.88%
-Volume ratio = 105,455,000 / 100,487,410.0 = 1.0494
-UDVR10 (adjusted classification): up 7 vol 788,282,400 | down 3 vol 225,521,800 | ratio 3.4954 buying-dominated
-VT5/20 = 1.4152 busier; 5-bar chg raw 10.4492% adj 10.4492%
-ATR14 (Wilder) = 7.4328; last 14 TR: 15.52, 7.00, 8.44, 3.21, 5.03, 3.05, 8.05, 5.84, 7.67, 8.56, 5.91, 10.30, 5.04, 4.58
-ATR14 one-step check: previous ATR14 7.6522; latest TR = max(H-L, |H-prevC|, |L-prevC|) = 4.5800; (13 x 7.6522 + 4.5800) / 14 = 7.4328
-Expected 5-day range = 149.2500 +/- 7.4328*2.236 = 132.6303 - 165.8697
-MACD=0.9883 Signal=-1.0722 Hist=2.0605; prev hist 1.7434 
-Momentum proxy (substitute only): SMA20 136.9570 -> bullish
-10-bar change raw 8.5455% adj 8.5455%; Divergence: None
-Tenkan=138.6300 Kijun=131.6550 SpanA=142.1400 SpanB=148.4050 | Kumo Above | TK Bullish | Chikou Bullish Unobstructed | score 3 -> Strong Bullish
-Darvas: ceiling 176.4200 on 2026-10-06, floor 160.0000, status Breakdown Below, age 49 bars; crossing day 2026-10-13 (44 bars ago) vol ratio 0.7208 fakeout / liquidity-trap risk
-RS20: stock 20-bar change raw 8.6561% adj 8.6561%
-  ^GSPC: -7.0535% ; RS20 = 15.7096 pts leading  [^GSPC to 2026-12-15]
-  ^IXIC: -5.7256% ; RS20 = 14.3817 pts leading  [^IXIC to 2026-12-15]
-  ^DJI: -7.5466% ; RS20 = 16.2027 pts leading  [^DJI to 2026-12-15]
-52w high/low: INSUFFICIENT DATA (have 129, need 240)
-20-bar HH 150.3800 LL 112.9300; 60-bar HH 176.4200 LL 112.9300; 120-bar HH 176.4200 LL 104.8300
-Levels above: 20-bar high 150.3800 (+0.76%) | Darvas floor 160.0000 (+7.20%) | Darvas ceiling / 60-bar high / 120-bar high 176.4200 (+18.20%)
-Levels below: Kumo top 148.4050 (-0.57%) | Kumo bottom 142.1400 (-4.76%) | VWAP10 139.6406 (-6.44%)
+2026-12-15 146.9800 150.3800 145.8000 149.2500 105866200.0000   100487410.0000  0.5066  53626546.7249       1.5652   1.5652   0.0204     1.0535
+2026-12-16 150.5800 151.0000 144.3300 147.2100 117650700.0000   100697615.0000 -0.1364 -16051294.9025      -1.3668  -1.3668   0.8911     1.1684
+CVD10=196,258,594
+VWAP10 = 140.5704; Close vs VWAP 4.72%
+Volume ratio = 117,650,700 / 100,697,615.0 = 1.1684
+UDVR10 (adjusted classification): up 6 vol 730,453,800 | down 4 vol 343,172,500 | ratio 2.1285 buying-dominated
+VT5/20 = 1.3838 busier; 5-bar chg raw 6.6894% adj 6.6894%
+ATR14 (Wilder) = 7.3783; last 14 TR: 7.00, 8.44, 3.21, 5.03, 3.05, 8.05, 5.84, 7.67, 8.56, 5.91, 10.30, 5.04, 4.58, 6.67
+ATR14 one-step check: previous ATR14 7.4328; latest TR = max(H-L, |H-prevC|, |L-prevC|) = 6.6700; (13 x 7.4328 + 6.6700) / 14 = 7.3783
+Expected 5-day range = 147.2100 +/- 7.3783*2.236 = 130.7121 - 163.7079
+MACD=1.4664 Signal=-0.5645 Hist=2.0308; prev hist 2.0605 
+Momentum proxy (substitute only): SMA20 137.2325 -> bullish
+10-bar change raw 5.2477% adj 5.2477%; Divergence: None
+Tenkan=138.9400 Kijun=131.9650 SpanA=141.3500 SpanB=148.4050 | Kumo Inside | TK Bullish | Chikou Bullish Unobstructed | score 2 -> Weak Bullish
+Darvas: ceiling 176.4200 on 2026-10-06, floor 160.0000, status Breakdown Below, age 50 bars; crossing day 2026-10-13 (45 bars ago) vol ratio 0.7208 fakeout / liquidity-trap risk
+RS20: stock 20-bar change raw 3.8885% adj 3.8885%
+  ^GSPC: -4.9921% ; RS20 = 8.8806 pts leading  [^GSPC to 2026-12-16]
+  ^IXIC: -3.6167% ; RS20 = 7.5052 pts leading  [^IXIC to 2026-12-16]
+  ^DJI: -5.6009% ; RS20 = 9.4894 pts leading  [^DJI to 2026-12-16]
+52w high/low: INSUFFICIENT DATA (have 130, need 240)
+20-bar HH 151.0000 LL 112.9300; 60-bar HH 176.4200 LL 112.9300; 120-bar HH 176.4200 LL 104.8300
+Levels above: Kumo top 148.4050 (+0.81%) | 20-bar high 151.0000 (+2.57%) | Darvas floor 160.0000 (+8.69%)
+Levels below: Kumo bottom 141.3500 (-3.98%) | VWAP10 140.5704 (-4.51%) | Tenkan 138.9400 (-5.62%)
 Signals: VWAP 1 Ichimoku 1 MACD 1 CVD 1 -> HIGH BULLISH (4 bull / 0 bear of 4); Volume Confirmation CONFIRMS; final HIGH BULLISH
-Calibration (past year): 5d 100/110 = 90.9091% ; 10d 104/105 = 99.0476%
-Outlook: start day 2026-12-16; missing sessions after last bar none; closures ['2026-12-25']; early closes ['2026-12-24']
-  Week 1 (to 2026-12-18) d=3.0: 149.2500 +/- 7.4328*1.732 -> 136.3764 - 162.1236
-  Week 2 cumulative (to 2026-12-25) d=6.5: 149.2500 +/- 7.4328*2.55 -> 130.2964 - 168.2036
+Calibration (past year): 5d 101/111 = 90.991% ; 10d 105/106 = 99.0566%
+Outlook: start day 2026-12-17; missing sessions after last bar none; closures ['2026-12-25']; early closes ['2026-12-24']
+  Week 1 (to 2026-12-18) d=2.0: 147.2100 +/- 7.3783*1.414 -> 136.7771 - 157.6429
+  Week 2 cumulative (to 2026-12-25) d=5.5: 147.2100 +/- 7.3783*2.345 -> 129.9079 - 164.5121
 
 --- SCORES (statistics only, not advice: the readings behind the harness's pillars) ---
 Microstructure: BULLISH (4 bullish / 0 bearish of 4) - close vs VWAP10 bullish, CVD10 bullish, UDVR10 bullish, divergence/volume trend bullish
-Momentum: BULLISH (3 bullish / 0 bearish of 3) - Ichimoku bullish, MACD bullish, RS20 bullish (+15.71 pts vs main benchmark)
-Structure: Darvas Breakdown Below; nearest support -0.57% (0.11 ATRs); nearest resistance +0.76% (0.15 ATRs)
-Broker rating changes, last 14 days: 1 upgrade(s), 0 downgrade(s)
-  2026-12-01 upgrade: Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX
+Momentum: BULLISH (3 bullish / 0 bearish of 3) - Ichimoku bullish, MACD bullish, RS20 bullish (+8.88 pts vs main benchmark)
+Structure: Darvas Breakdown Below; nearest support -3.98% (0.79 ATRs); nearest resistance +0.81% (0.16 ATRs)
+Broker rating changes, last 14 days: 0 upgrade(s), 0 downgrade(s)
 
 --- WEEKS (last 4) ---
 Week 2026-11-23 bars 4: O 140.04 C 133.59 H 141.87 L 112.93 prevC 127.79 chg raw 4.5387% adj 4.5387% up 3 dn 1 volx 0.9652 CVD 22,339,931 UD 2.8435 pos 0.7139 standout 2026-11-25 V 148,279,900 chg 1.2956% CLV 0.8698
 Week 2026-11-30 bars 5: O 131.44 C 132.01 H 140.76 L 130.06 prevC 133.59 chg raw -1.1827% adj -1.1827% up 2 dn 3 volx 0.7201 CVD -7,234,659 UD 0.6713 pos 0.1822 standout 2026-11-30 V 93,963,700 chg 3.2413% CLV 0.8626
 Week 2026-12-07 bars 5: O 131.66 C 144.76 H 146.9 L 126.88 prevC 132.01 chg raw 9.6584% adj 9.6584% up 4 dn 1 volx 1.2695 CVD 197,983,552 UD 6.0751 pos 0.8931 standout 2026-12-11 V 220,803,700 chg 3.9793% CLV 0.5845
-Week 2026-12-14 bars 2 (incomplete): O 144.79 C 149.25 H 150.38 L 143.79 prevC 144.76 chg raw 3.1017% adj 3.1017% up 2 dn 0 volx 1.0863 CVD 81,228,183 UD n/a pos 0.8285 standout 2026-12-14 V 109,501,600 chg 1.5128% CLV 0.2540
+Week 2026-12-14 bars 3 (incomplete): O 144.79 C 147.21 H 151.0 L 143.79 prevC 144.76 chg raw 1.6925% adj 1.6925% up 2 dn 1 volx 1.1220 CVD 65,385,182 UD 1.8306 pos 0.4743 standout 2026-12-16 V 117,650,700 chg -1.3668% CLV -0.1364
