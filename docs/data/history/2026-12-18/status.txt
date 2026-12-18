@@ -1,13 +1,13 @@
 RUN STATUS: OK with gaps
-Run time: 2026-12-18 02:58 SGT
+Run time: 2026-12-18 15:58 SGT
 Market data from (each market runs about 5 hours after its close):
   - SGX: 2026-12-18 02:58 SGT, latest SGX session expected 2026-12-17
-  - US: 2026-12-17 16:17 SGT, latest US session expected 2026-12-16
+  - US: 2026-12-18 15:58 SGT, latest US session expected 2026-12-17
 
 CRITICAL (0): these gaps break the harnesses
   - none
 
-GAPS (32): expected, marked NOT RETRIEVED in the files
+GAPS (33): expected, marked NOT RETRIEVED in the files
   - [SGX] BN4.SI: price file ends 2026-12-16, misses the SGX session of 2026-12-17 after 2 re-pull(s) - the harness will mark that session as not in the data
   - [SGX] BS6.SI: price file ends 2026-12-16, misses the SGX session of 2026-12-17 after 2 re-pull(s) - the harness will mark that session as not in the data
   - [SGX] C07.SI: peer price file ends 2026-12-16, misses the SGX session of 2026-12-17 after 2 re-pull(s) - the harness will mark that session as not in the data
@@ -28,15 +28,16 @@ GAPS (32): expected, marked NOT RETRIEVED in the files
   - [SGX] U96.SI: 5-year P/E range - no positive annual figures in Yahoo's statements
   - [SGX] Z74.SI: 5-year P/E range - no positive annual figures in Yahoo's statements
   - [SGX] No peers in peers.txt for: BS6.SI, U96.SI, Z74.SI - the harness will suggest some
-  - [US] SPCX: only 130 daily bars (less than a year of history)
-  - [US] SPCX: 5-year P/E range - no positive annual figures in Yahoo's statements
-  - [US] MRVL: 5-year P/E range - no positive annual figures in Yahoo's statements
-  - [US] MU: 5-year P/E range - no positive annual figures in Yahoo's statements
-  - [US] NVDA: 5-year P/E range - no positive annual figures in Yahoo's statements
-  - [US] PLTR: 5-year P/E range - no positive annual figures in Yahoo's statements
+  - [US] SPCX: only 131 daily bars (less than a year of history)
+  - [US] SPCX: 5-year P/E range marked UNRELIABLE (covers only 7 months; high above 100 means earnings were near zero in part of the period)
+  - [US] MRVL: 5-year P/E range marked UNRELIABLE (covers only 9 months)
+  - [US] MU: 5-year P/E range marked UNRELIABLE (covers only 27 months; high is 26x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)
+  - [US] MU: next results date not yet announced (last was 2026-12-17)
+  - [US] NVDA: 5-year P/E range marked UNRELIABLE (high is 19x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)
+  - [US] PLTR: 5-year P/E range marked UNRELIABLE (covers only 35 months; high is 6x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)
   - [US] No peers in peers.txt for: SPCX, MU, PLTR - the harness will suggest some
   - US manufacturing PMI (ISM): ISM data is licensed and not on a free feed; add from the ISM release
   - Singapore MAS core inflation: feed not yet connected; see the MAS core inflation page
   - Singapore real GDP growth: feed not yet connected; see SingStat GDP releases
   - Singapore manufacturing PMI (SIPMM): published as a press release, not a data feed
-  - News: 1820 items have no summary (paywall or site blocks automated visits)
+  - News: 1866 items have no summary (paywall or site blocks automated visits)
