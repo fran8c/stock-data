@@ -500,6 +500,59 @@ def keep_dropped_bars(symbol, hist):
     return out
 
 
+SGX_HISTORIC = "https://api.sgx.com/securities/v1.1/charts/historic/stocks/code/{code}/1w"
+SGX_SRC = "SGX website (api.sgx.com), backup only"
+
+
+def sgx_backfill(symbol, hist, want):
+    """
+    Backup for SGX stocks only (not the STI, which SGX's site does not serve here).
+    When Yahoo still misses a session after the re-pulls, take the missing day(s)
+    from the SGX website's last-week history. Yahoo stays the main source: on later
+    runs, any day Yahoo sends replaces the SGX-filled one (Yahoo's figures win).
+    SGX quotes volume in thousands of shares, so it is multiplied by 1,000.
+    Returns (hist, [dates filled]).
+    """
+    if not symbol.endswith(".SI") or hist is None or hist.empty:
+        return hist, []
+    code = symbol[:-3]
+    try:
+        rows = get(SGX_HISTORIC.format(code=code)).json().get("data", {}).get("historic", []) or []
+    except Exception as e:  # noqa: BLE001
+        R.warn(f"{symbol}: SGX website backup failed ({e.__class__.__name__})")
+        return hist, []
+    have = set(hist.index.strftime("%Y-%m-%d"))
+    last = hist.index[-1].strftime("%Y-%m-%d")
+    add = []
+    for r in rows:
+        tt = str(r.get("trading_time") or "")[:8]
+        if len(tt) != 8 or r.get("nc") != code:
+            continue
+        d = f"{tt[:4]}-{tt[4:6]}-{tt[6:]}"
+        if d in have or d <= last or d > want:
+            continue      # only days after Yahoo's last bar, up to the expected session
+        o, h, l, c, v = (num(r.get(k)) for k in ("o", "h", "l", "lt", "vl"))
+        if None in (o, h, l, c, v) or v <= 0 or not (l <= min(o, c) and h >= max(o, c)):
+            R.warn(f"{symbol}: SGX website bar for {d} incomplete or inconsistent - not used")
+            continue
+        add.append((d, o, h, l, c, round(v * 1000)))
+    if not add:
+        return hist, []
+    idx = pd.DatetimeIndex(pd.to_datetime([a[0] for a in add]))
+    if hist.index.tz is not None:
+        idx = idx.tz_localize(hist.index.tz)
+    idx.name = hist.index.name
+    extra = pd.DataFrame(index=idx, columns=hist.columns, dtype="float64")
+    for col, i in (("Open", 1), ("High", 2), ("Low", 3), ("Close", 4), ("Volume", 5)):
+        if col in extra.columns:
+            extra[col] = [a[i] for a in add]
+    if "Adj Close" in extra.columns:
+        extra["Adj Close"] = extra["Close"]
+    filled = [a[0] for a in add]
+    R.warn(f"{symbol}: Yahoo missed {', '.join(filled)} - filled from the SGX website (backup source)")
+    return pd.concat([hist, extra]).sort_index(), filled
+
+
 def missing_sessions(prices, ref_prices, lookback=60):
     """Trading days in the benchmark's last `lookback` bars that this price file lacks."""
     first = prices["Date"].iloc[0]
@@ -1454,6 +1507,15 @@ def main():
         for sym in list(lag):
             pull(sym, fresh=True)
         lag = behind(last_dates(), expected)
+
+    # Backup: SGX stocks Yahoo still misses are filled from the SGX website.
+    for sym, (d, want) in list(lag.items()):
+        if sym.endswith(".SI") and sym in hist:
+            R.scope = market_of(sym)
+            h, filled = sgx_backfill(sym, hist[sym], want)
+            if filled:
+                hist[sym], prices[sym] = h, write_prices(sym, h)
+    lag = behind(last_dates(), expected)
 
     stale = {m: [] for m in markets}
     for sym, (d, want) in lag.items():
