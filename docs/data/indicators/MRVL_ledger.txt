@@ -35,7 +35,7 @@ Darvas: ceiling 301.2700 on 2026-10-06, floor 265.7900, status Breakdown Below, 
 RS20: stock 20-bar change raw 26.5256% adj 26.5256%
   ^GSPC: 1.7489% ; RS20 = 24.7767 pts leading  [^GSPC to 2026-12-18]
   ^IXIC: 4.2254% ; RS20 = 22.3002 pts leading  [^IXIC to 2026-12-18]
-  ^DJI: 0.9727% ; RS20 = 25.5530 pts leading  [^DJI to 2026-12-18]
+  ^DJI: 0.9727% ; RS20 = 25.5529 pts leading  [^DJI to 2026-12-18]
   AVGO: 12.8083% ; RS20 = 13.7173 pts leading  [AVGO to 2026-12-18]
   NVDA: -3.2607% ; RS20 = 29.7863 pts leading  [NVDA to 2026-12-18]
 52w: high 329.8800 (2026-06-18) low 70.6900 (2026-02-05); from high -46.8898% from low 147.8427% (bars in window 251)

@@ -33,7 +33,7 @@ Darvas: ceiling 1,108.7200 on 2026-09-25, floor 1,032.0000, status Breakdown Bel
 RS20: stock 20-bar change raw 16.7907% adj 16.7907%
   ^GSPC: 1.7489% ; RS20 = 15.0418 pts leading  [^GSPC to 2026-12-18]
   ^IXIC: 4.2254% ; RS20 = 12.5654 pts leading  [^IXIC to 2026-12-18]
-  ^DJI: 0.9727% ; RS20 = 15.8181 pts leading  [^DJI to 2026-12-18]
+  ^DJI: 0.9727% ; RS20 = 15.8180 pts leading  [^DJI to 2026-12-18]
 52w: high 1,255.0000 (2026-06-25) low 251.7500 (2025-12-19); from high -35.7474% from low 220.3059% (bars in window 251)
 20-bar HH 877.0000 LL 548.1300; 60-bar HH 1,108.7200 LL 548.1300; 120-bar HH 1,108.7200 LL 548.1300
 Levels above: Kumo bottom 823.9400 (+2.18%) | 20-bar high 877.0000 (+8.76%) | Kumo top 879.3600 (+9.05%)

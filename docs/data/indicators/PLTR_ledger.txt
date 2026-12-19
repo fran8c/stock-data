@@ -33,7 +33,7 @@ Darvas: ceiling 212.9400 on 2026-10-12, floor 192.6000, status Inside, age 48 ba
 RS20: stock 20-bar change raw 32.9125% adj 32.9125%
   ^GSPC: 1.7489% ; RS20 = 31.1636 pts leading  [^GSPC to 2026-12-18]
   ^IXIC: 4.2254% ; RS20 = 28.6872 pts leading  [^IXIC to 2026-12-18]
-  ^DJI: 0.9727% ; RS20 = 31.9399 pts leading  [^DJI to 2026-12-18]
+  ^DJI: 0.9727% ; RS20 = 31.9398 pts leading  [^DJI to 2026-12-18]
 52w: high 212.9400 (2026-10-12) low 106.3700 (2026-06-25); from high -4.0763% from low 92.0278% (bars in window 251)
 20-bar HH 206.3200 LL 142.2800; 60-bar HH 212.9400 LL 142.2800; 120-bar HH 212.9400 LL 117.8900
 Levels above: 20-bar high 206.3200 (+1.01%) | Darvas ceiling / 60-bar high / 120-bar high / 52-week high 212.9400 (+4.25%)

@@ -27,7 +27,7 @@
   "^DJI": {
    "last_date": "2026-12-18",
    "sessions_behind_stock": 0,
-   "rs20_pts": -4.0621,
+   "rs20_pts": -4.0622,
    "chg20_pct": 0.9727,
    "label": "lagging"
   },
@@ -130,7 +130,7 @@
   "rs20_IXIC": -7.3148,
   "chg20_IXIC_pct": 4.2254,
   "IXIC_close_date": "2026-12-18",
-  "rs20_DJI": -4.0621,
+  "rs20_DJI": -4.0622,
   "chg20_DJI_pct": 0.9727,
   "DJI_close_date": "2026-12-18",
   "rs20_AMD": -7.924,

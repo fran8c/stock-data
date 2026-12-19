@@ -7,7 +7,7 @@
 | Straits Times Index | 4,705.43 | 2026-12-18 | +0.4% | +3.0% |
 | S&P 500 | 7,301.33 | 2026-12-18 | +1.5% | +6.8% |
 | Nasdaq Composite | 24,888.18 | 2026-12-18 | +1.9% | +6.8% |
-| Dow Jones Industrial Average | 49,574.60 | 2026-12-18 | +1.2% | +3.0% |
+| Dow Jones Industrial Average | 49,574.63 | 2026-12-18 | +1.2% | +3.0% |
 
 **Watchlist**
 
@@ -38,5 +38,5 @@ Prices are each market's latest close. SGX and US dates can differ because of ti
 - OCBC (O39 on SGX, as of 2026-12-19): data only https://fran8c.github.io/stock-data/data/harness/O39.SI_data.txt
 - DBS Group (D05 on SGX, as of 2026-12-19): data only https://fran8c.github.io/stock-data/data/harness/D05.SI_data.txt
 - Keppel Ltd (BN4 on SGX, as of 2026-12-19): data only https://fran8c.github.io/stock-data/data/harness/BN4.SI_data.txt
-- Marvell Technology (MRVL on NASDAQ, as of 2026-12-18): data only https://fran8c.github.io/stock-data/data/harness/MRVL_data.txt
-- Nvidia (NVDA on NASDAQ, as of 2026-12-18): data only https://fran8c.github.io/stock-data/data/harness/NVDA_data.txt
+- Marvell Technology (MRVL on NASDAQ, as of 2026-12-19): data only https://fran8c.github.io/stock-data/data/harness/MRVL_data.txt
+- Nvidia (NVDA on NASDAQ, as of 2026-12-19): data only https://fran8c.github.io/stock-data/data/harness/NVDA_data.txt
