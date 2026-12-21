@@ -1,13 +1,12 @@
 INDICATOR LEDGER - O39.SI (SGX, SGD) - official figures computed by the pipeline
-as of 2026-12-19 | last bar 2026-12-18 | expected session 2026-12-18 | bars used 1256 | excluded none
-comparator ^STI ends 2026-12-18 (same as stock)
-comparator D05.SI ends 2026-12-18 (same as stock)
-comparator U11.SI ends 2026-12-18 (same as stock)
+as of 2026-12-22 | last bar 2026-12-21 | expected session 2026-12-21 | bars used 1256 | excluded none
+comparator ^STI ends 2026-12-18 -> 1 session(s) before the stock
+comparator D05.SI ends 2026-12-21 (same as stock)
+comparator U11.SI ends 2026-12-21 (same as stock)
 ex-dates in last 60 days: none
 
 --- LAST 10 BARS ---
       date    open    high     low   close        volume  avg_vol20_prior     clv      vol_delta  chg_raw_pct  chg_pct  gap_pct  vol_ratio
-2026-12-07 26.9500 26.9500 26.3100 26.3700  7565740.0000     7346262.7000 -0.8125  -6147163.7500      -2.9087  -2.9087  -0.7732     1.0299
 2026-12-08 26.2500 26.4300 26.1600 26.3400  4888050.0000     7108848.7000  0.3333   1629350.0000      -0.1138  -0.1138  -0.4551     0.6876
 2026-12-09 26.0700 26.2600 25.6100 26.0600  6370130.0000     6675405.7000  0.3846   2450050.0000      -1.0630  -1.0630  -1.0251     0.9543
 2026-12-10 26.1500 26.2800 25.9500 26.0500  4063160.0000     6559733.7000 -0.3939  -1600638.7879      -0.0384  -0.0384   0.3454     0.6194
@@ -17,42 +16,43 @@ ex-dates in last 60 days: none
 2026-12-16 24.4000 24.7700 24.1500 24.7500  7031550.0000     6959735.8000  0.9355   6577901.6129       0.6098   0.6098  -0.8130     1.0103
 2026-12-17 24.9600 24.9600 24.1100 24.1800  6904840.0000     6979358.8000 -0.8353  -5767572.2353      -2.3030  -2.3030   0.8485     0.9893
 2026-12-18 24.3800 24.5900 24.2600 24.3400  7246650.0000     7080857.3000 -0.5152  -3733122.7273       0.6617   0.6617   0.8271     1.0234
-CVD10=-23,306,287
-VWAP10 = 25.2263; Close vs VWAP -3.51%
-Volume ratio = 7,246,650 / 7,080,857.3 = 1.0234
-UDVR10 (adjusted classification): up 3 vol 20,431,690 | down 7 vol 50,062,580 | ratio 0.4081 selling-dominated
-VT5/20 = 0.9855 normal; 5-bar chg raw -1.8548% adj -1.8548%
-ATR14 (Wilder) = 0.5840; last 14 TR: 0.34, 0.33, 0.70, 0.34, 0.85, 0.27, 0.73, 0.33, 1.27, 0.34, 0.47, 0.62, 0.85, 0.41
-ATR14 one-step check: previous ATR14 0.5974; latest TR = max(H-L, |H-prevC|, |L-prevC|) = 0.4100; (13 x 0.5974 + 0.4100) / 14 = 0.5840
-Expected 5-day range = 24.3400 +/- 0.5840*2.236 = 23.0341 - 25.6459
-MACD=-0.9360 Signal=-0.7900 Hist=-0.1459; prev hist -0.1582 
-Momentum proxy (substitute only): SMA20 26.0100 -> bearish
-10-bar change raw -10.3829% adj -10.3829%; Divergence: None
-Tenkan=25.2700 Kijun=26.4050 SpanA=28.9100 SpanB=29.8950 | Kumo Below | TK Bearish | Chikou Bearish Unobstructed | score -3 -> Strong Bearish
-Darvas: ceiling 32.5700 on 2026-09-04, floor 31.2000, status Breakdown Below, age 74 bars OLD BOX (context only); crossing day 2026-09-15 (67 bars ago) vol ratio 1.4946 inconclusive
-RS20: stock 20-bar change raw -8.2894% adj -8.2894%
-  ^STI: -5.4217% ; RS20 = -2.8677 pts lagging  [^STI to 2026-12-18]
-  D05.SI: -10.3010% ; RS20 = 2.0116 pts leading  [D05.SI to 2026-12-18]
-  U11.SI: -5.3924% ; RS20 = -2.8969 pts lagging  [U11.SI to 2026-12-18]
-52w: high 32.5700 (2026-09-04) low 19.5000 (2025-12-19); from high -25.2687% from low 24.8205% (bars in window 251)
+2026-12-21 24.4000 24.7300 24.2600 24.6600  4176283.0000     6774390.3000  0.7021   2932283.8085       1.3147   1.3147   0.2465     0.6165
+CVD10=-14,226,840
+VWAP10 = 25.0357; Close vs VWAP -1.50%
+Volume ratio = 4,176,283 / 6,774,390.3 = 0.6165
+UDVR10 (adjusted classification): up 4 vol 24,607,973 | down 6 vol 42,496,840 | ratio 0.5791 selling-dominated
+VT5/20 = 0.9149 normal; 5-bar chg raw -1.3600% adj -1.3600%
+ATR14 (Wilder) = 0.5759; last 14 TR: 0.33, 0.70, 0.34, 0.85, 0.27, 0.73, 0.33, 1.27, 0.34, 0.47, 0.62, 0.85, 0.41, 0.47
+ATR14 one-step check: previous ATR14 0.5840; latest TR = max(H-L, |H-prevC|, |L-prevC|) = 0.4700; (13 x 0.5840 + 0.4700) / 14 = 0.5759
+Expected 5-day range = 24.6600 +/- 0.5759*2.236 = 23.3723 - 25.9477
+MACD=-0.9187 Signal=-0.8158 Hist=-0.1030; prev hist -0.1459 
+Momentum proxy (substitute only): SMA20 25.9225 -> bearish
+10-bar change raw -6.4846% adj -6.4846%; Divergence: None
+Tenkan=25.1950 Kijun=26.4000 SpanA=28.4800 SpanB=29.8950 | Kumo Below | TK Bearish | Chikou Bearish Unobstructed | score -3 -> Strong Bearish
+Darvas: ceiling 32.5700 on 2026-09-04, floor 31.2000, status Breakdown Below, age 75 bars OLD BOX (context only); crossing day 2026-09-15 (68 bars ago) vol ratio 1.4946 inconclusive
+RS20: stock 20-bar change raw -6.6263% adj -6.6263%
+  ^STI: -5.0139% ; RS20 = -1.6124 pts lagging  [^STI to 2026-12-18]
+  D05.SI: -7.8315% ; RS20 = 1.2052 pts leading  [D05.SI to 2026-12-21]
+  U11.SI: -3.2442% ; RS20 = -3.3821 pts lagging  [U11.SI to 2026-12-21]
+52w: high 32.5700 (2026-09-04) low 19.6600 (2025-12-22); from high -24.2862% from low 25.4323% (bars in window 251)
 20-bar HH 27.5000 LL 24.1100; 60-bar HH 32.3500 LL 24.1100; 120-bar HH 32.5700 LL 24.1100
-Levels above: VWAP10 25.2263 (+3.64%) | Tenkan 25.2700 (+3.82%) | Kijun 26.4050 (+8.48%)
-Levels below: 20-bar low / 60-bar low / 120-bar low 24.1100 (-0.94%) | 52-week low 19.5000 (-19.89%)
+Levels above: VWAP10 25.0357 (+1.52%) | Tenkan 25.1950 (+2.17%) | Kijun 26.4000 (+7.06%)
+Levels below: 20-bar low / 60-bar low / 120-bar low 24.1100 (-2.23%) | 52-week low 19.6600 (-20.28%)
 Signals: VWAP -1 Ichimoku -1 MACD -1 CVD -1 -> HIGH BEARISH (0 bull / 4 bear of 4); Volume Confirmation CONFIRMS; final HIGH BEARISH
-Calibration (past year): 5d 189/246 = 76.8293% ; 10d 170/241 = 70.5394%
-Outlook: start day 2026-12-21; missing sessions after last bar none; closures ['2026-12-25', '2027-01-01']; early closes ['2026-12-24', '2026-12-31']
-  Week 1 (to 2026-12-25) d=3.5: 24.3400 +/- 0.5840*1.871 -> 23.2472 - 25.4328
-  Week 2 cumulative (to 2027-01-01) d=7.0: 24.3400 +/- 0.5840*2.646 -> 22.7946 - 25.8854
+Calibration (past year): 5d 189/246 = 76.8293% ; 10d 171/241 = 70.9544%
+Outlook: start day 2026-12-22; missing sessions after last bar none; closures ['2026-12-25', '2027-01-01']; early closes ['2026-12-24', '2026-12-31']
+  Week 1 (to 2026-12-25) d=2.5: 24.6600 +/- 0.5759*1.581 -> 23.7495 - 25.5705
+  Week 2 cumulative (to 2027-01-01) d=6.0: 24.6600 +/- 0.5759*2.449 -> 23.2496 - 26.0704
 
 --- SCORES (statistics only, not advice: the readings behind the harness's pillars) ---
 Microstructure: BEARISH (0 bullish / 3 bearish of 4) - close vs VWAP10 bearish, CVD10 bearish, UDVR10 bearish, divergence/volume trend neutral
-Momentum: BEARISH (0 bullish / 3 bearish of 3) - Ichimoku bearish, MACD bearish, RS20 bearish (-2.87 pts vs main benchmark)
-Structure: Darvas Breakdown Below (OLD BOX: context only); nearest support -0.94% (0.39 ATRs); nearest resistance +3.64% (1.52 ATRs)
+Momentum: BEARISH (0 bullish / 3 bearish of 3) - Ichimoku bearish, MACD bearish, RS20 bearish (-1.61 pts vs main benchmark)
+Structure: Darvas Breakdown Below (OLD BOX: context only); nearest support -2.23% (0.95 ATRs); nearest resistance +1.52% (0.65 ATRs)
 Broker rating changes, last 14 days: 0 upgrade(s), 1 downgrade(s)
   2026-12-09 downgrade: AEM Plunges 13% on Downgrade; DBS & OCBC Slide Ahead of Fed Decision
 
 --- WEEKS (last 4) ---
-Week 2026-11-23 bars 5: O 26.06 C 26.8 H 27.2 L 25.86 prevC 26.54 chg raw 0.9797% adj 0.9797% up 3 dn 2 volx 0.8366 CVD 2,287,549 UD 1.1562 pos 0.7015 standout 2026-11-23 V 9,573,150 chg -0.4898% CLV 0.8644
 Week 2026-11-30 bars 5: O 26.95 C 27.16 H 27.5 L 26.8 prevC 26.8 chg raw 1.3433% adj 1.3433% up 3 dn 2 volx 0.8544 CVD -16,281,540 UD 1.9683 pos 0.5143 standout 2026-12-03 V 10,088,010 chg 1.3060% CLV -0.0448
 Week 2026-12-07 bars 5: O 26.95 C 24.8 H 26.95 L 24.78 prevC 27.16 chg raw -8.6892% adj -8.6892% up 0 dn 5 volx 0.9876 CVD -16,411,540 UD 0.0000 pos 0.0092 standout 2026-12-11 V 13,388,360 chg -4.7985% CLV -0.9518
 Week 2026-12-14 bars 5: O 24.94 C 24.34 H 25.14 L 24.11 prevC 24.8 chg raw -1.8548% adj -1.8548% up 3 dn 2 volx 0.9855 CVD -6,894,747 UD 1.4819 pos 0.2233 standout 2026-12-18 V 7,246,650 chg 0.6617% CLV -0.5152
+Week 2026-12-21 bars 1 (incomplete): O 24.4 C 24.66 H 24.73 L 24.26 prevC 24.34 chg raw 1.3147% adj 1.3147% up 1 dn 0 volx 0.6165 CVD 2,932,284 UD n/a pos 0.8511 standout 2026-12-21 V 4,176,283 chg 1.3147% CLV 0.7021
