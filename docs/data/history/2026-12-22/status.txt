@@ -1,8 +1,8 @@
 RUN STATUS: OK with gaps
-Run time: 2026-12-22 08:39 SGT
+Run time: 2026-12-22 16:41 SGT
 Market data from (each market runs about 5 hours after its close):
   - SGX: 2026-12-22 08:39 SGT, latest SGX session expected 2026-12-21
-  - US: 2026-12-22 08:39 SGT, latest US session expected 2026-12-21
+  - US: 2026-12-22 16:41 SGT, latest US session expected 2026-12-21
 
 CRITICAL (0): these gaps break the harnesses
   - none
@@ -31,4 +31,4 @@ GAPS (24): expected, marked NOT RETRIEVED in the files
   - Singapore MAS core inflation: feed not yet connected; see the MAS core inflation page
   - Singapore real GDP growth: feed not yet connected; see SingStat GDP releases
   - Singapore manufacturing PMI (SIPMM): published as a press release, not a data feed
-  - News: 1634 items have no summary (paywall or site blocks automated visits)
+  - News: 1644 items have no summary (paywall or site blocks automated visits)

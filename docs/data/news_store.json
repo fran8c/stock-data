@@ -33117,7 +33117,7 @@
   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ibWJWazhodHg4QWk3cWZiYUlicHp5eGhRblV0UEtHSk1ybXRnc09XeTRVY1BEX3ZManZ3VFk5TmlINTJHUU93VGw1SFJIMDJ5Mm1pMkt4OGRjZ2ZMMTluYmVaTW5tVWpGTDVXWW0yT25RTFYyaGpOZXQwYm8?oc=5",
   "summary": "",
   "via": "google",
-  "tag": "SINGLE-SOURCE"
+  "tag": "CORROBORATED"
  },
  "SPCX::elonmusksspacexstockgiveawayhowtoclaimshares": {
   "ticker": "SPCX",
@@ -33144,8 +33144,8 @@
   "date": "2026-12-22",
   "title": "Musk, SpaceX begin distributing shares to millions of children in US",
   "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
-  "summary": "",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/musk-spacex-begin-distributing-shares-213024795.html",
+  "summary": "By Gram Slattery PALM BEACH, Florida, Dec 21 (Reuters) - Elon Musk and his SpaceX company began depositing shares worth roughly $2.8 billion into the investment accounts of 9.2 million American",
   "via": "google",
   "tag": "SINGLE-SOURCE"
  },
@@ -33177,7 +33177,7 @@
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSUNhLVpiWmN1ZjZWUWNMbmVsbERVdVYtT3E2NmJuNHhuRFlCU3F0VXZnQm9rdWw0UGh5SEh0MjIyeVhkV2NBOGJyOGt6NFlOdGlkb3NyMU1DNlNjelUwRUNSTFFKMXRhd1dIUnVwa2JmbjJJdFZCd0ZFZlNkVWp2dUVfcw?oc=5",
   "summary": "",
   "via": "google",
-  "tag": "SINGLE-SOURCE"
+  "tag": "CORROBORATED"
  },
  "SPCX::freespacexshareshittrumpaccountsearlywhoactuallyqualifies": {
   "ticker": "SPCX",
@@ -33197,7 +33197,7 @@
   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUEwwbkhUODRDdFZfdFpSOFZYNnBSVVhJTkpJWUFMNVRmY1hhWlJkMnBhempNRXU2Ml9IOWVXZ3J5ZFVNYUttVVlDZDJhX1BVM012c2hPb2VGMEhDc2FPdVBmMS0xeWFtZThjY0tvV3NaUjR2QmRuZjNnR3pXTWpKS3U2OEUwWU1CdmlTMjFycFF6czBxVHlMU3dR0gGfAUFVX3lxTE5FeXJYUDkyc0RfZHR2ekhMZ045SmdoQmg1dG51UWxNSUpDYlNrdVJJQmx4U1J5WHprb3k2NlhaQkpoT05ESEpiQjQ3b0pua3BJM1RIbEhLc2NPRGVDNGpjRWpOUl9jZGJMZEdXb3AxVk01VlF4NWlVUGRxQlF5aDVlNEFFQTUyVG55c3dCcnpBckRkcW82TklFQjdXM2F3cw?oc=5",
   "summary": "",
   "via": "google",
-  "tag": "SINGLE-SOURCE"
+  "tag": "CORROBORATED"
  },
  "SPCX::elonmuskandspacexdonate20billiontotrumpaccountsforchildren": {
   "ticker": "SPCX",
@@ -33205,9 +33205,10 @@
   "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
   "source": "The New York Times",
   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQczd1SnFlNWNsdnNtMXMwMUJMb181UlRnMEN1Z2tHdU1LQ05TdzdxNjJ6WE1Nb3BwcHdxU08xSTY1VHdtZmxSamhJaWJmRVBoc282NmRUQXI5V19JNU9mTDhqZi01bzdtbXVobkJfNGJabFZiLWRFOWNTUmVXc3RncHBJR1hHOTA?oc=5",
-  "summary": "",
+  "summary": "SpaceX and Elon Musk gave two shares to 9.2 million Trump Accounts. Find out who qualified, where parents can check, and how the stock gift differs from cash. [summary from TechRepublic]",
   "via": "google",
-  "tag": "SINGLE-SOURCE"
+  "tag": "CORROBORATED",
+  "borrowed": true
  },
  "SPCX::spacexstockrisesafterboostercatchonedownonetogo": {
   "ticker": "SPCX",
@@ -33827,7 +33828,7 @@
   "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html",
   "summary": "Nvidia CEO Jensen Huang sent a letter to employees ahead of the holidays, acknowledging his mistakes and saying he's 'all in' on the company.",
   "via": "google",
-  "tag": "SINGLE-SOURCE"
+  "tag": "CORROBORATED"
  },
  "NVDA::nvidiastockfacesanothertestassenatepasseschipexportcurbs": {
   "ticker": "NVDA",
@@ -33844,8 +33845,8 @@
   "date": "2026-12-22",
   "title": "Prediction: Nvidia Stock Will Be Here 1 Year From Now",
   "source": "The Motley Fool",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbFFvdGhqX2tCanB0NUJtN1hVTXFBMjZjaUVVeHc2d21wQkFjVXp4WGdiWGYwZ09WY1lmM011SUNmb09FdzN5a20yZGJLWTEyR05ucFRleUJFY1NnSDFvY3A0eUVUd3ZVZng4MnktaU1nUm0tZFVKTW1VY1JXekxjTldFRlhObFRRc25VSFJBc0VuU2xzRlgtQ3g3dw?oc=5",
-  "summary": "",
+  "url": "https://www.fool.com/investing/2026/12/21/prediction-nvidia-stock-will-be-here-1-year-from-now/",
+  "summary": "Nvidia 's ( NVDA +0.17%) stock has declined 24% over the past 12 months, underperforming the S&P 500 's ( ^GSPC +0.65%) 8% gain. The leading AI chipmaker's stock lost its luster as CEO Jensen Huang ...",
   "via": "google",
   "tag": "SINGLE-SOURCE"
  },
@@ -33917,7 +33918,7 @@
   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWVoalNpLUtUM0t6aEJ4YWJHX1F4V0lCX0ZQQ0FDS1MwUDd1LVlrWEdBeTZiZzBMdURMS2dQdXAtMTBNWmpfVV9aYTh2M3FnU2FSVUJubmprSE5LSk1vSDRqWUNGZUdubGF5a2NESnhFdm0ydUdxcnRsbnJEeXhJRDdSYk80dGQxNUpvYmlBZWFldXpQcTdNQWZKY2poUTBv0gGmAUFVX3lxTFBBSjVKWEx1WG42djBaa3FsUmNHSU1xbHhNSUxrdlhfTDBxT2lSeWZQZVhVU2JVLVA0eHM1QzBRNTNTelJ3VGMxeG8yd0NFZ3M2QkpTdlUtTGktM1ZhalVod2V6cHBDaGU1NjJuNGtQV3lzc3RlZG9NX25fZ3dFWjZLdkdWOXJyd1JLTTBJaFM2eUVxWTlPT1ljRm1veF9MMXZMTTU5V2c?oc=5",
   "summary": "",
   "via": "google",
-  "tag": "SINGLE-SOURCE"
+  "tag": "CORROBORATED"
  },
  "NVDA::nvidiacustomermegaspeedcouldfacefurtheractioninsingapore": {
   "ticker": "NVDA",
@@ -34296,6 +34297,497 @@
   "source": "GuruFocus.com",
   "url": "https://finance.yahoo.com/technology/ai/articles/top-bank-picks-palantir-microsoft-175429873.html",
   "summary": "Yorkville Ives Names 5 Tech Stocks Poised to Win Big From the Next AI Boom",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::spacexstayawayfromthisstocknasdaqspcx": {
+  "ticker": "SPCX",
+  "date": "2026-12-22",
+  "title": "SpaceX: Stay Away From This Stock (NASDAQ:SPCX)",
+  "source": "Seeking Alpha",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYVS13NE9jZXpkMzlRYWRDSTgxUHRNVXJXVjlTb21NX0ZsQ0VTcG5UVE1pZHRvNGF5YmUyNFJWbHhaNmQ1WFp0SjJ0TVhla3JtbFp5dkxaejFIdjlIUkQzY2VnVVFWekxYbEotNGFXdlNReVZtT1BhSE9KTVh6Zw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::elonmusksspacexstockdonationtotrumpaccountscomeswithalittleshamelessselfpromo": {
+  "ticker": "SPCX",
+  "date": "2026-12-22",
+  "title": "Elon Musk's SpaceX stock donation to Trump Accounts comes with a little shameless self-promo",
+  "source": "Business Insider",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTEluZ2F0TFZVQTVuVnV0aEFrTXF6WU5zNmg0ZjhISUVyRkFZWE4tRjlmTTIxVV92U0tsWGx4UEpjUm9GTEFteW9oZ0E2TFZaUWpCZUl3dW9meW5mTFpEOGdESE5KaS1qVU5ac3Y3Q3ZGVnRqajNmemljVlVIbEJjcUxDR1hiVy1wZy03R1JR?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::spacexdeposits2sharesworth300intoclaimedtrumpaccountsforchildren": {
+  "ticker": "SPCX",
+  "date": "2026-12-22",
+  "title": "SpaceX deposits 2 shares, worth $300+, into claimed Trump Accounts for children",
+  "source": "Spectrum News",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdmdLR2dpdjlDa2E1WlJ0ZC16aE5NckxjZXM0a0c1MnFsV2VNbTM2SVNwM3BoYXFqX2FjU1l0RVhaZWZhS3NqdHJiM1BKNTVVOGI4NlJ2Z0RWR0p3OVpYbE5YZnc5bHBYZlVscXp2SG1nUGxLRy1fZGlYNWJ5eTNxcTNKNEd6Nzh0SzF5QkhwQ0hTdw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::trumpaccountselonmusksspacexgivesmillionsofsharestokids": {
+  "ticker": "SPCX",
+  "date": "2026-12-22",
+  "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+  "source": "BBC",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbW1TQ1NzNmpqRUR6d2hmdVZIakpHZmVINmdUMzV5dEdLUFM4WHhtTXpQVFZTUE1hVUowQWlSaHdmdDZUcDJjblZsSWVUMDB4MFRFNW1oRFM1QmM?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "SPCX::spacexsharesdonatedbycompanyandelonmusklandinkidstrumpaccounts": {
+  "ticker": "SPCX",
+  "date": "2026-12-22",
+  "title": "SpaceX shares donated by company and Elon Musk land in kids' Trump Accounts",
+  "source": "CBS News",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55WEszaGgxdVI5QTBLT3N2S0Z1bzZDazdtMERaY2R3aXVESnEzQlNTY1B5Um5abV9lbVk1N2JwMmh3TDZQRDN6Y2t4VGdKNy0wY2FZNHNWS0M3MUxGZ21Tal9RcFpWeUV2bXNBLXpIUi1ycmJoRU5SWGticno?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "SPCX::2spacexsharesarriveinmillionsoftrumpaccountsforchildren": {
+  "ticker": "SPCX",
+  "date": "2026-12-22",
+  "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+  "source": "NPR",
+  "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+  "summary": "Lago. The rocket company SpaceX said it would donate one share to each account, and CEO Elon Musk said he'd match it with another.",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "SPCX::elonmuskandspacexdonatesharestotrumpaccountsforchildren": {
+  "ticker": "SPCX",
+  "date": "2026-12-22",
+  "title": "Elon Musk and SpaceX donate shares to Trump Accounts for children",
+  "source": "CNN",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTjR6Zk9EbzIxS0ZuUmsxVXhMZU1mcGhWUFlwZDZWUkJTaThHazhFN0ZtbnNYTXB2NWtySjFTd2diQVBfMENCRVB0QUxpUko2ZzlWYndOV2Nxb3pMUWtUTHNsSllweXVYX1VoX1dhZGsxTFFTMFdhaWZLTGFTTHVMVXo0VnozWnpDSXhNQ1A0YmctM096dnNfVElXNXZxQWM?oc=5",
+  "summary": "SpaceX and Elon Musk gave two shares to 9.2 million Trump Accounts. Find out who qualified, where parents can check, and how the stock gift differs from cash. [summary from TechRepublic]",
+  "via": "google",
+  "borrowed": true,
+  "tag": "CORROBORATED"
+ },
+ "SPCX::spacexannouncesstockgiftsformillionsofchildrenwithtrumpaccounts": {
+  "ticker": "SPCX",
+  "date": "2026-12-22",
+  "title": "SpaceX announces stock gifts for millions of children with Trump Accounts",
+  "source": "KXXV",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSmNQRS1NU2VEOVFOMUh6T3oyOVR1RlFHdzdtZXpiLXRaRTRLbTFlSHhzckZuU0tlQ0UtbjJUdHpUVXppOFQ4alhoR2dOVTc1aGZrM2lsVnhqOTZXWHgxYjVWTmpCS1JuUW9JcGZiLUdxNWItSzNvWDloaHNWSVFxWEhWQTEtOFozMWNqZWRJUUxsYlVnQWxvV0l4RXh1REtp?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "SPCX::elonmuskisgivingawayspacexsharesdepositsarehittingtrumpaccountsnow": {
+  "ticker": "SPCX",
+  "date": "2026-12-22",
+  "title": "Elon Musk is giving away SpaceX shares. Deposits are hitting Trump Accounts now",
+  "source": "Lansing State Journal",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWkl4dHFGTnE4N2NtN05TUXIzTXRHbkdmSWxBaUgyU3oySDAtb2FGWFlvSEFQMmFtVDVOUXdLaFVwMm5FQ3VVMVNwWjU1QWZMSFJHYmx5Q2FvOEhUM2dxb1ZjbDRsSTN0blI3X1JTYTBCbHlvT0NJemRsYmRVUXZqLXJjcm9td1JZTmFIN2lxYWlBUlprQWdZTlFYeHVGX2JHOVRSWDZ2U1JxTjBfRUFiMWpZY0tNSVdaeGJxZGhydUtkbEg5VlhRZGd6bUVWd00?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::trumpaccountshowtoclaimyourchildsshareas60milliongounclaimed": {
+  "ticker": "SPCX",
+  "date": "2026-12-21",
+  "title": "Trump Accounts: How to Claim Your Child’s Share as 60 Million Go Unclaimed",
+  "source": "Newsweek",
+  "url": "https://www.newsweek.com/trump-accounts-spacex-kids-elon-musk-money-shares-12848773",
+  "summary": "The Trump administration has established more than 70 million Trump Accounts for children across the United States.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::thebiggestrisksfornvidiaanthropicandspacexheadinginto2027": {
+  "ticker": "SPCX",
+  "date": "2026-12-22",
+  "title": "The Biggest Risks for Nvidia, Anthropic, and SpaceX Heading Into 2027",
+  "source": "The Motley Fool",
+  "url": "https://www.fool.com/investing/2026/12/21/the-biggest-risks-for-nvidia-anthropic-and-spacex-heading-into-2027/",
+  "summary": "Nvidia ( NVDA +0.16%), Anthropic ( ANT -4.24%), and SpaceX ( SPCX -1.45%) are three of the most popular stocks heading into the new year, but each holds its own specific risks. While I think all three ...",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::elonmusksspacexshareshavereached92millionchildrensaccountsbuttheycantbesoldyet": {
+  "ticker": "SPCX",
+  "date": "2026-12-21",
+  "title": "Elon Musk’s SpaceX Shares Have Reached 9.2 Million Children’s Accounts. But They Can’t Be Sold Yet",
+  "source": "Inc.com",
+  "url": "https://www.inc.com/victoria-salves/elon-musk-spacex-shares-reached-9-million-childrens-accounts/91458887",
+  "summary": "On Monday, Elon Musk and SpaceX began distributing shares to Trump accounts for children. The donation is said to have a potential value of more than $20 billion, according to The New York Times. As a ...",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::spacexsharesarelandingintrumpaccountsthisisthebestwaytousethatinvestment": {
+  "ticker": "SPCX",
+  "date": "2026-12-21",
+  "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69",
+  "summary": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed ...",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::elonmuskspacexdonatestockto92mkidstrumpaccounts": {
+  "ticker": "SPCX",
+  "date": "2026-12-21",
+  "title": "Elon Musk, SpaceX Donate Stock to 9.2M Kids’ Trump Accounts",
+  "source": "TechRepublic",
+  "url": "https://www.techrepublic.com/article/news-spacex-elon-musk-shares-trump-accounts/",
+  "summary": "SpaceX and Elon Musk gave two shares to 9.2 million Trump Accounts. Find out who qualified, where parents can check, and how the stock gift differs from cash.",
+  "via": "bing",
+  "tag": "CORROBORATED"
+ },
+ "SPCX::aftergoingbigcantechiposgowide": {
+  "ticker": "SPCX",
+  "date": "2026-12-22",
+  "title": "After going big, can tech IPOs go wide?",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/going-big-tech-ipos-wide-080500528.html",
+  "summary": "Venture leaves 2026 with two companies bending every exit chart in the industry. The window that opened for SpaceX and Anthropic was record-setting, but whether 2027 will be similarly bountiful hinges ...",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::exclusiveelonmuskwantsaidatacentersinspacebutlonestarceosaysorbitisbettersuitedtodatastorage": {
+  "ticker": "SPCX",
+  "date": "2026-12-22",
+  "title": "EXCLUSIVE: Elon Musk Wants AI Data Centers in Space, but Lonestar CEO Says Orbit Is Better Suited to Data Storage",
+  "source": "Benzinga",
+  "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-elon-musk-wants-ai-043006421.html",
+  "summary": "Quick Read Elon Musk wants to move AI data centers into orbit, but Lonestar Data Holdings CEO Stephen Eisele argues that space-based data storage is a more practical near-term opportunity because it requires far less power and cooling. Eisele envisions...",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::dowsp500futuresclimbnasdaqfuturesslipovernightasmarketshopeforsantaclausrallyspcxpltrgldskhyinfocus": {
+  "ticker": "SPCX",
+  "date": "2026-12-22",
+  "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus",
+  "source": "Stocktwits",
+  "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-futures-climb-nasdaq-futures-slip-overnight-as-markets-hope-for-santa-claus-rally-spcx-pltr-gld-skhy-in-focus/cNdhRTCRaEH",
+  "summary": "Technology stocks led Wall Street on Monday, extending gains from last week after steep losses and tax-related selloffs earlier in the month.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::astsstockfacesworstyeareverdespiteabigthreetelecomwinanalystseesshotatwooingelonmusksstarlinkpartner": {
+  "ticker": "SPCX",
+  "date": "2026-12-22",
+  "title": "ASTS Stock Faces Worst Year Ever Despite A Big Three Telecom Win — Analyst Sees Shot At Wooing Elon Musk’s Starlink Partner",
+  "source": "Stocktwits",
+  "url": "https://stocktwits.com/news-articles/markets/equity/asts-stock-worst-year-ever-big-three-telecom-win-analyst-wooing-elon-musk-starlink-partner/cNdW6HiRaEA",
+  "summary": "JV chief Paul Roth said the alliance remains open to SpaceX and Amazon, with AST’s Alaska coverage gap highlighting the need for additional partners.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "SPCX::trumpsaysevenhisworstenemiesliketrumpaccountsaselonmuskspacexdeliver20billionstockgift": {
+  "ticker": "SPCX",
+  "date": "2026-12-22",
+  "title": "Trump Says Even His ‘Worst Enemies’ Like Trump Accounts as Elon Musk, SpaceX Deliver $20 Billion Stock Gift",
+  "source": "Benzinga",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-even-worst-enemies-021155846.html",
+  "summary": "President Donald Trump hailed the arrival of two Space Exploration Technologies Corp. (NASDAQ:SPCX) shares in the Trump Accounts, claiming even his harshest critics like the program because it gives America’s children a major head start. Newsom and Schiff Praise Trump announced at Mar-a-Lago on Monday that SpaceX and CEO Elon ...",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MRVL::dontoverlookmarvellstockwhynowcouldbeanattractiveentrypoint": {
+  "ticker": "MRVL",
+  "date": "2026-12-22",
+  "title": "Don’t Overlook Marvell Stock: Why Now Could Be an Attractive Entry Point",
+  "source": "Barchart",
+  "url": "https://www.barchart.com/story/news/9384552/dont-overlook-marvell-stock-why-now-could-be-an-attractive-entry-point",
+  "summary": "Strong demand and accelerating growth are strengthening Marvell stock’s investment appeal.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::bankofamericaresetsmicronstockpricetargetafterearnings": {
+  "ticker": "MU",
+  "date": "2026-12-20",
+  "title": "Bank of America resets Micron stock price target after earnings",
+  "source": "TheStreet",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaFdHZklPeXhrT0FTVGR2UGl4VlhxWFZrSk9MWEdTZ01xbU9TTURxYkVnc3EtZ0RvTE1TTC1uX1dxcVpHUURwQW5OX2g5WUMzOXg0ZlRweVIxVlVLY2x5dmdOZUF3TnhpSWotVGtmUkR6YnZPVkRZM1dwZlNNOHZRMUlpZ0RieHZNaGNBYWRaZ3g0bnFxWExHV19PeEFqUDQwN2V3TDBiY1puUQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::wellsfargosendsstarkwarningonmicronstock": {
+  "ticker": "MU",
+  "date": "2026-12-18",
+  "title": "Wells Fargo Sends Stark Warning on Micron Stock",
+  "source": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR1JNTmh0dlZVWjdRQmlLYUpsWW5ueFp1Z1NqR1FiZUFhejlyVDktUlltRUloVV9pMVN3bFY2aG1BS0VXUWQ0LXBrbE43UjdoSzRFSzctS3dJdVZFLU1YQzJtLWN6b1VNRHplNVB3ZmszaDFVZnZRYW1uRlJyNGxUZmVHalhvVlNKTkZwVVBpWUFaVzRSOTZuMnktSlg?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::doesmicronsmassivesharerepurchaseplanmakethestockabuyhereswhatwarrenbuffettmighthavesaid": {
+  "ticker": "MU",
+  "date": "2026-12-22",
+  "title": "Does Micron’s Massive Share Repurchase Plan Make the Stock a Buy? Here’s What Warren Buffett Might Have Said.",
+  "source": "Motley Fool",
+  "url": "https://www.fool.com/investing/2026/12/22/does-micron-s-massive-share-repurchase-plan-make-the-stock-a-buy-here-s-what-warren-buffett-might-have-said/",
+  "summary": "Not every share repurchase is a smart idea.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::munvdaamdinspotlightasbethkindigwarnsnextgenaimemorycouldworsendramshortage": {
+  "ticker": "MU",
+  "date": "2026-12-22",
+  "title": "MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Shortage",
+  "source": "Stocktwits",
+  "url": "https://stocktwits.com/news-articles/markets/equity/mu-nvda-amd-beth-kindig-next-gen-ai-memory-worsen-dram-shortage/cNdhIOaRa4B",
+  "summary": "Kindig said HBM4 and HBM4E could require 33% more manufacturing capacity per bit than HBM3.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::nvdamusndkapldslideovernightchinareportedlyweighspushbackagainstuschipbilltargetinggpurentals": {
+  "ticker": "MU",
+  "date": "2026-12-22",
+  "title": "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
+  "source": "Stocktwits",
+  "url": "https://stocktwits.com/news-articles/markets/equity/nvda-mu-sndk-apld-china-pushback-us-chip-bill-gpu-rentals/cNdhEGzRa4d",
+  "summary": "Beijing reportedly summoned memory chipmakers CXMT and YMTC to assess equipment inventories and is weighing countermeasures against proposed U.S. restrictions.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::michaelburryvssteveeismanthebigshortinvestorssawtroubleinaistocksbuthadverydifferentnvdamuandaaplbetsin2026": {
+  "ticker": "MU",
+  "date": "2026-12-22",
+  "title": "Michael Burry Vs. Steve Eisman — The ‘Big Short’ Investors Saw Trouble In AI Stocks But Had Very Different NVDA, MU And AAPL Bets In 2026",
+  "source": "Stocktwits",
+  "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-steve-eisman-nvidia-micron-apple-2026-stock-bets/cNdh37lRa4R",
+  "summary": "Micron surged 180% in 2026 but fell 23% from the day Burry shorted it and gained 10% after Eisman disclosed ownership.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::micronsphoneandpcunitgrewjust3andmissedestimatesby5consumersarepushingbackonmemoryprices": {
+  "ticker": "MU",
+  "date": "2026-12-22",
+  "title": "Micron’s Phone and PC Unit Grew Just 3% and Missed Estimates by 5%. Consumers Are Pushing Back on Memory Prices",
+  "source": "TIKR",
+  "url": "https://www.tikr.com/blog/microns-phone-and-pc-unit-grew-just-3-and-missed-estimates-by-5-consumers-are-pushing-back-on-memory-prices?ref=yahoofinance&tlnk=yf-261221-wchm6wrm",
+  "summary": "Key TakeawaysMicron’s Mobile and Client unit grew 3% from the prior quarter to $13. 49 billion and missed estimates by 5%, in a record revenue quarter.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::opinionmemorystocksarestartingtolookinterestingaftertheirderatingmicroniswherethatstarts": {
+  "ticker": "MU",
+  "date": "2026-12-22",
+  "title": "Opinion: Memory Stocks Are “Starting to Look Interesting” After Their Derating. Micron Is Where That Starts",
+  "source": "TIKR",
+  "url": "https://www.tikr.com/blog/opinion-memory-stocks-are-starting-to-look-interesting-after-their-derating-micron-is-where-that-starts?ref=yahoofinance&tlnk=yf-261221-8pxp6937",
+  "summary": "Key TakeawaysMicron Technology reported record fiscal first-quarter revenue of $63. 61 billion, and its stock still fell 6.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "MU::chipsbesttwodayssince2002looklikeadotcombearmarketrallyperbtigmicronsbouncemaynothold": {
+  "ticker": "MU",
+  "date": "2026-12-22",
+  "title": "Chips’ Best Two Days Since 2002 Look Like a Dot-Com Bear Market Rally, per BTIG. Micron’s Bounce May Not Hold",
+  "source": "TIKR",
+  "url": "https://www.tikr.com/blog/chips-best-two-days-since-2002-look-like-a-dot-com-bear-market-rally-per-btig-microns-bounce-may-not-hold?ref=yahoofinance&tlnk=yf-261221-327r9gpw",
+  "summary": "Key TakeawaysThe Philadelphia Semiconductor Index gained 15% on Dec. 16 and 17, its best two days since 2002.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::uscongresspassesaichipexportrestrictionsinwakeofnvidiascandal": {
+  "ticker": "NVDA",
+  "date": "2026-12-22",
+  "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+  "source": "BBC",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "NVDA::euofficialssettoreviewnvidias13billionhuggingfacedeal": {
+  "ticker": "NVDA",
+  "date": "2026-12-21",
+  "title": "EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal",
+  "source": "WSJ",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZlpidzhSSm5NX2FEbWJRd3NCNUNPRUFWZG1QWUpqb25Zb1E4RlRIOU1mOW5KZ1BSOHJXeTBFNjlseFZEYUZOYTRnWUgtd2steUE2V3dNb2xTSFdBdXo3ZEJoQkF3UUN1Q3Nhb1dFY2tRRUxzMmdob0tySHJsM2I2N25vcG5yRURsOUpfQWlsVV84dnl1ZC1oclZ0eXdoODNHZmZB?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::nvidianvdaunveilsaichiprevenuesharingassenatepassesexportcurbs": {
+  "ticker": "NVDA",
+  "date": "2026-12-21",
+  "title": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
+  "source": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV29pd1JSUmxXUHhtUThoTWVqVnZVMXJpSEdMRDRKTFlvSnY3cGtjSkp1V3NreTMxYy1iekRlb3lxcVJYaWlMMTNIVndkb21tbWpUblRTMkI5VGp2dWUxOFV0VjJ0azN2TFg5b2RpSWtEZlR2Z3NNWEpVN0liamNsUkxaTm9MRXRJWnZiOUhPWVhFVkU4THc?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::iletyoudownnvidiaceopromisesboardandcomplianceoversight": {
+  "ticker": "NVDA",
+  "date": "2026-12-21",
+  "title": "‘I let you down’: Nvidia CEO promises board and compliance oversight",
+  "source": "CNN",
+  "url": "https://www.cnn.com/2026/12/21/tech/nvidia-jensen-huang-end-of-year-email",
+  "summary": "Nvidia CEO Jensen Huang sent a holiday note to staff on Monday in which he apologized for his “personal failings” and vowed to be a better leader, coming roughly a month after he was reinstated as the ...",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::whatdoestheshakeupatnvidiameanforthegamingindustry": {
+  "ticker": "NVDA",
+  "date": "2026-12-21",
+  "title": "What Does the Shake-Up at Nvidia Mean for the Gaming Industry?",
+  "source": "CNET",
+  "url": "https://www.cnet.com/tech/nvidia-shake-up-mean-for-gaming-industry/",
+  "summary": "Then there’s GeForce Now, Nvidia’s cloud gaming service, which allows gamers to stream PC games from remote servers on a variety of devices, including its own Shield TV Pro. The service is available ...",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::nvidiastockfell50in10weekshereshowlongitcouldtaketorecoveraccordingtohistory": {
+  "ticker": "NVDA",
+  "date": "2026-12-21",
+  "title": "Nvidia Stock Fell 50% in 10 Weeks. Here’s How Long It Could Take to Recover, According to History.",
+  "source": "The Motley Fool",
+  "url": "https://www.fool.com/investing/2026/12/21/nvidia-stock-fell-50-how-long-it-could-take-to-recover-history/",
+  "summary": "Nvidia (NVDA-0.26%) has seen its share price cut in half in just a matter of weeks. The stock hit a fresh all-time intraday high on Oct. 6, but semiconductor stocks faced pressure ...",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::a200mnvidiachipheistexposesagrowingweaklinkintheaisupplychain": {
+  "ticker": "NVDA",
+  "date": "2026-12-22",
+  "title": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
+  "source": "Associated Press News",
+  "url": "https://apnews.com/article/cargo-theft-california-nvidia-chips-trucks-0d60556fcfed530db41f08f87ab1cc41",
+  "summary": "Southern California has become a hot spot for AI supply chain thefts with thieves targeting supercomputer chips and servers.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::exclusiveintelwinsmajorchinaaichipcommitmentsasnvidiafalters": {
+  "ticker": "NVDA",
+  "date": "2026-12-22",
+  "title": "Exclusive - Intel wins major China AI chip commitments as Nvidia falters",
+  "source": "Reuters on MSN",
+  "url": "https://www.msn.com/en-gb/money/general/exclusive-intel-wins-major-china-ai-chip-commitments-as-nvidia-falters/ar-AA2k63TE",
+  "summary": "Dec 22 (Reuters) - Intel has won major purchase commitments for its new artificial intelligence chips in China, three people familiar with the matter said, seizing an opening created by rival Nvidia's ...",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::readnvidiaceojensenhuangsendofyearmemotoemployees": {
+  "ticker": "NVDA",
+  "date": "2026-12-21",
+  "title": "Read Nvidia CEO Jensen Huang's end-of-year memo to employees",
+  "source": "Insider",
+  "url": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12",
+  "summary": "Jensen Huang, Nvidia's CEO, wrote an apologetic and thankful holiday memo to employees on Monday. He still faces questions about his conduct.",
+  "via": "bing",
+  "tag": "CORROBORATED"
+ },
+ "NVDA::nvidiasaichipscouldsoonfacenewrequirement": {
+  "ticker": "NVDA",
+  "date": "2026-12-21",
+  "title": "Nvidia’s AI chips could soon face new requirement",
+  "source": "TheStreet",
+  "url": "https://www.thestreet.com/investing/nvidia-ai-chips-could-soon-face-new-requirement",
+  "summary": "Washington's latest push to tighten semiconductor exports could change how Nvidia and AMD do business with overseas customers.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::ismicrosoftstockabuyafteritsbest4dayrunsinceaugust": {
+  "ticker": "NVDA",
+  "date": "2026-12-22",
+  "title": "Is Microsoft Stock a Buy After Its Best 4-Day Run Since August?",
+  "source": "Motley Fool",
+  "url": "https://www.fool.com/investing/2026/12/22/is-microsoft-stock-a-buy-after-its-best-4-day-run-since-august/",
+  "summary": "The software giant's enormous backlog sheds some light on how fast the business could grow from here.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::asianstockstakeapauseasglobalreboundrunsoutofsteam": {
+  "ticker": "NVDA",
+  "date": "2026-12-22",
+  "title": "Asian stocks take a pause as global rebound runs out of steam",
+  "source": "AFP",
+  "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-pause-global-rebound-072122670.html",
+  "summary": "Asian stocks struggled to make headway Tuesday as a global rebound across markets appeared to peter out, with traders assessing the impact of fresh US curbs on chip exports that drew the ire of China.The US president has staunchly defended Nvidia and Huang, who has long advocated opening up chip ...",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::nvidiastockjusthaditssecondbestdayof2026istheworstover": {
+  "ticker": "NVDA",
+  "date": "2026-12-22",
+  "title": "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over?",
+  "source": "Motley Fool",
+  "url": "https://www.fool.com/investing/2026/12/22/nvidia-stock-just-had-its-second-best-day-of-2026-is-the-worst-over/",
+  "summary": "Nvidia's fortunes could be turning.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::munvdaamdinspotlightasbethkindigwarnsnextgenaimemorycouldworsendramshortage": {
+  "ticker": "NVDA",
+  "date": "2026-12-22",
+  "title": "MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Shortage",
+  "source": "Stocktwits",
+  "url": "https://stocktwits.com/news-articles/markets/equity/mu-nvda-amd-beth-kindig-next-gen-ai-memory-worsen-dram-shortage/cNdhIOaRa4B",
+  "summary": "Kindig said HBM4 and HBM4E could require 33% more manufacturing capacity per bit than HBM3.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::danivesseesamarch2027techrecoverybut3thingsneedtogorightfirstjimcramersaysnvdaorclarealreadyturningthetide": {
+  "ticker": "NVDA",
+  "date": "2026-12-22",
+  "title": "Dan Ives Sees A March 2027 Tech Recovery, But 3 Things Need To Go Right First — Jim Cramer Says NVDA, ORCL Are Already Turning The Tide",
+  "source": "Stocktwits",
+  "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-march-2027-tech-recovery-3-things-right-jim-cramer-nvda-orcl-turning-tide/cNdhIPYRa4I",
+  "summary": "Jim Cramer credited deeply oversold market conditions and encouraging developments at Nvidia and Oracle for Wall Street’s rebound.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "NVDA::nvdamusndkapldslideovernightchinareportedlyweighspushbackagainstuschipbilltargetinggpurentals": {
+  "ticker": "NVDA",
+  "date": "2026-12-22",
+  "title": "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
+  "source": "Stocktwits",
+  "url": "https://stocktwits.com/news-articles/markets/equity/nvda-mu-sndk-apld-china-pushback-us-chip-bill-gpu-rentals/cNdhEGzRa4d",
+  "summary": "Beijing reportedly summoned memory chipmakers CXMT and YMTC to assess equipment inventories and is weighing countermeasures against proposed U.S. restrictions.",
+  "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::pltrstockrisespremarketpalantirceoalexkarpsignalsshortercontractspayusalotofmoneyandreupwhenyouseeit": {
+  "ticker": "PLTR",
+  "date": "2026-12-21",
+  "title": "PLTR Stock Rises Premarket: Palantir CEO Alex Karp Signals Shorter Contracts — ‘Pay Us A Lot Of Money And Re-Up When You See It’",
+  "source": "Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSlN0clVxNTM0bG9CWDJoNXlGVmxFU1hRVmUyeVZkQVBvZXhYZXFxVUVMbEZSRllYMlIxWWt2N1haM01mSzl1a011TG9WUjBJbS1UR3JEZzNLd3g2SFd0S1hLRk5feUJpeFFOVmo4OUxqZjU1MG5ydTcwazFUTU1QT3JLV091dUI4ZUNmdE9oblJQdzd3QjJudEtFTTRCNHpZdUE?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::palantirstockisroaringhereshowhighitcangoin2027": {
+  "ticker": "PLTR",
+  "date": "2026-12-21",
+  "title": "Palantir Stock Is Roaring. Here’s How High It Can Go in 2027.",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-roaring-high-2027-194532029.html",
+  "summary": "Wall Street remains optimistic about Palantir's prospects, supported by accelerating revenue growth and an expanding customer base.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::nvidiaandpalantirfacesellingfromarkbutcathiewoodisdoublingdownonthisbeatendownairtaxistock": {
+  "ticker": "PLTR",
+  "date": "2026-12-22",
+  "title": "Nvidia and Palantir face selling from ARK – but Cathie Wood is doubling down on this beaten-down air-taxi stock",
+  "source": "Asianet Newsable on MSN",
+  "url": "https://www.msn.com/en-in/news/other/nvidia-and-palantir-face-selling-from-ark-but-cathie-wood-is-doubling-down-on-this-beaten-down-air-taxi-stock/ar-AA2k5Rbj",
+  "summary": "Through its ARK Innovation ETF, Cathie Wood’s asset management firm purchased 570,260 shares in Archer Aviation worth $1.7 million on Monday.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "PLTR::whyispalantirtechnologiespltrbeingseenasatopaistockfor2027": {
+  "ticker": "PLTR",
+  "date": "2026-12-22",
+  "title": "Why Is Palantir Technologies (PLTR) Being Seen As A Top AI Stock For 2027?",
+  "source": "Simply Wall St.",
+  "url": "https://finance.yahoo.com/technology/ai/articles/why-palantir-technologies-pltr-being-060926973.html",
+  "summary": "On 22 Dec 2026, Yorkville Ives named Palantir Technologies (NasdaqGS:PLTR) a top technology stock for 2027. The research firm cited Palantir's transition to a fully realized AI business as a key reason for the recognition. Yorkville Ives highlighted the AI Platform, or AIP, for its role in connecting AI models ...",
   "via": "yahoo",
   "tag": "SINGLE-SOURCE"
  }
