@@ -1,0 +1,253 @@
+{
+ "symbol": "PLTR",
+ "market": "US",
+ "as_of": "2026-12-22",
+ "expected_session": "2026-12-21",
+ "last_bar": "2026-12-21",
+ "bars_used": 1254,
+ "bars_excluded": [],
+ "currency": "USD",
+ "tick": 0.01,
+ "main_comparator": "^GSPC",
+ "comparators": {
+  "^GSPC": {
+   "last_date": "2026-12-21",
+   "sessions_behind_stock": 0,
+   "rs20_pts": 37.9394,
+   "chg20_pct": 6.3494,
+   "label": "leading"
+  },
+  "^IXIC": {
+   "last_date": "2026-12-21",
+   "sessions_behind_stock": 0,
+   "rs20_pts": 33.6796,
+   "chg20_pct": 10.6092,
+   "label": "leading"
+  },
+  "^DJI": {
+   "last_date": "2026-12-21",
+   "sessions_behind_stock": 0,
+   "rs20_pts": 40.8566,
+   "chg20_pct": 3.4322,
+   "label": "leading"
+  }
+ },
+ "values": {
+  "date": "2026-12-21",
+  "open": 206.419,
+  "high": 210.97,
+  "low": 204.71,
+  "close": 207.04,
+  "volume": 21091318,
+  "dividend": 0.0,
+  "chg_raw_pct": 1.361,
+  "chg_pct": 1.361,
+  "gap_pct": 1.057,
+  "clv": -0.2556,
+  "vol_delta": -5390752.2045,
+  "cvd10": 45490948.2192,
+  "vwap10": 189.5948,
+  "close_vs_vwap10_pct": 9.2013,
+  "avg_vol20_prior": 21308475.0,
+  "vol_ratio": 0.9898,
+  "up_days10": 7,
+  "down_days10": 3,
+  "up_vol10": 147817418.0,
+  "down_vol10": 53467800.0,
+  "udvr10": 2.7646,
+  "udvr10_label": "buying-dominated",
+  "vt5_20": 1.1266,
+  "vt5_20_label": "busier",
+  "chg5_raw_pct": 17.7099,
+  "chg5_pct": 17.7099,
+  "chg10_raw_pct": 16.6028,
+  "chg10_pct": 16.6028,
+  "chg20_raw_pct": 44.2888,
+  "chg20_pct": 44.2888,
+  "divergence": "None",
+  "true_range": 6.71,
+  "atr14": 8.8646,
+  "atr14_pct_of_close": 4.2816,
+  "range5_low": 187.2188,
+  "range5_high": 226.8612,
+  "macd": 6.2729,
+  "macd_signal": 2.9031,
+  "macd_hist": 3.3698,
+  "macd_note": "",
+  "sma20": 180.1385,
+  "momentum_proxy": "bullish",
+  "hh20": 210.97,
+  "ll20": 151.51,
+  "hh60": 212.94,
+  "ll60": 142.28,
+  "hh120": 212.94,
+  "ll120": 117.89,
+  "high52w": 212.94,
+  "high52w_date": "2026-10-12",
+  "low52w": 106.37,
+  "low52w_date": "2026-06-25",
+  "bars_in_52w_window": 251,
+  "from_high52w_pct": -2.7707,
+  "from_low52w_pct": 94.6413,
+  "tenkan": 192.04,
+  "kijun": 176.625,
+  "span_a": 176.4225,
+  "span_b": 182.77,
+  "kumo_top": 182.77,
+  "kumo_bottom": 176.4225,
+  "price_vs_kumo": "Above",
+  "tk_state": "Bullish",
+  "chikou": "Bullish Unobstructed",
+  "ichimoku_score": 3,
+  "ichimoku_regime": "Strong Bullish",
+  "darvas_ceiling": 212.94,
+  "darvas_ceiling_date": "2026-10-12",
+  "darvas_floor": 192.6,
+  "darvas_status": "Inside",
+  "darvas_age_bars": 49,
+  "darvas_old_box": false,
+  "darvas_crossing_date": null,
+  "darvas_crossing_bars_ago": null,
+  "darvas_crossing_vol_ratio": null,
+  "darvas_crossing_volume_label": null,
+  "rs20_GSPC": 37.9394,
+  "chg20_GSPC_pct": 6.3494,
+  "GSPC_close_date": "2026-12-21",
+  "rs20_IXIC": 33.6796,
+  "chg20_IXIC_pct": 10.6092,
+  "IXIC_close_date": "2026-12-21",
+  "rs20_DJI": 40.8566,
+  "chg20_DJI_pct": 3.4322,
+  "DJI_close_date": "2026-12-21",
+  "rs20_main": 37.9394,
+  "rs20_main_label": "leading",
+  "signal_vwap": 1,
+  "signal_ichimoku": 1,
+  "signal_macd": 1,
+  "signal_cvd": 1,
+  "confluence": "HIGH BULLISH",
+  "bull_signals": 4,
+  "bear_signals": 0,
+  "signals_available": 4,
+  "volume_confirmation": "CONFIRMS",
+  "confluence_final": "HIGH BULLISH",
+  "outlook_d1": 2.5,
+  "outlook_week1_low": 193.0251,
+  "outlook_week1_high": 221.0549,
+  "outlook_d2": 6.5,
+  "outlook_week2_low": 184.4353,
+  "outlook_week2_high": 229.6447,
+  "nearest_resistance": 210.97,
+  "nearest_support": 192.6
+ },
+ "reference_levels": {
+  "above": [
+   {
+    "name": "20-bar high",
+    "price": 210.97,
+    "dist_pct": 1.8982
+   },
+   {
+    "name": "Darvas ceiling / 60-bar high / 120-bar high / 52-week high",
+    "price": 212.94,
+    "dist_pct": 2.8497
+   }
+  ],
+  "below": [
+   {
+    "name": "Darvas floor",
+    "price": 192.6,
+    "dist_pct": -6.9745
+   },
+   {
+    "name": "Tenkan",
+    "price": 192.04,
+    "dist_pct": -7.245
+   },
+   {
+    "name": "VWAP10",
+    "price": 189.5948,
+    "dist_pct": -8.426
+   }
+  ],
+  "notes": []
+ },
+ "outlook": {
+  "start_day": "2026-12-22",
+  "week1_end": "2026-12-25",
+  "week2_end": "2027-01-01",
+  "missing_sessions": [],
+  "closures": [
+   "2026-12-25",
+   "2027-01-01"
+  ],
+  "early_closes": [
+   "2026-12-24"
+  ],
+  "d1": 2.5,
+  "d2": 6.5,
+  "sqrt_d1": 1.581,
+  "sqrt_d2": 2.55,
+  "week1_low": 193.0251,
+  "week1_high": 221.0549,
+  "week2_low": 184.4353,
+  "week2_high": 229.6447
+ },
+ "calibration_past_year": {
+  "5d_inside": "196",
+  "5d_windows": 246,
+  "5d_share_pct": 79.6748,
+  "10d_inside": "203",
+  "10d_windows": 241,
+  "10d_share_pct": 84.2324
+ },
+ "ex_dividends_last_60_days": [],
+ "overnight": {
+  "price": 205.75,
+  "time_et": "2026-12-21 19:55",
+  "session": "AFTER-HOURS",
+  "volume_since_close": 400,
+  "close_time_et": "16:00",
+  "last_close": 207.04,
+  "last_bar": "2026-12-21",
+  "move_pct": -0.6231,
+  "source": "Yahoo Finance 5-minute bars with extended hours (prepost=True), via the pipeline"
+ },
+ "scores": {
+  "note": "Statistics only: the readings behind the harness's pillars. Not advice; GitHub sets no entries, stops, targets or trade labels. The AI harness does the trade reasoning.",
+  "microstructure": {
+   "label": "BULLISH",
+   "bullish": 4,
+   "bearish": 0,
+   "readings": "close vs VWAP10 bullish, CVD10 bullish, UDVR10 bullish, divergence/volume trend bullish"
+  },
+  "momentum": {
+   "label": "BULLISH",
+   "bullish": 3,
+   "bearish": 0,
+   "readings": "Ichimoku bullish, MACD bullish, RS20 bullish (+37.94 pts vs main benchmark)"
+  },
+  "structure": {
+   "darvas_status": "Inside",
+   "darvas_old_box": false,
+   "support_dist_pct": -6.9745,
+   "support_dist_atr": 1.629,
+   "resistance_dist_pct": 1.8982,
+   "resistance_dist_atr": 0.4433
+  },
+  "ratings_14d": {
+   "upgrades": 1,
+   "downgrades": 0,
+   "items": [
+    {
+     "date": "2026-12-10",
+     "title": "Palantir Stock Rises on AI Platform Upgrade",
+     "source": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/technology/ai/articles/palantir-stock-rises-ai-platform-144848495.html",
+     "direction": 1,
+     "change": "upgrade"
+    }
+   ]
+  }
+ }
+}

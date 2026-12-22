@@ -1,10 +1,12 @@
 {
- "run_stamp": "2026-12-22 06:01 SGT",
+ "run_stamp": "2026-12-22 08:39 SGT",
  "markets": [
-  "SGX"
+  "SGX",
+  "US"
  ],
  "expected": {
-  "SGX": "2026-12-21"
+  "SGX": "2026-12-21",
+  "US": "2026-12-21"
  },
  "critical": [],
  "warnings": [
@@ -19,12 +21,19 @@
   "BS6.SI: 5-year P/E range - accounts are in CNY but the price is in SGD, so the ratio can't be built from this feed",
   "U96.SI: P/E range covers only 46 months, not 5 years",
   "Z74.SI: 5-year P/E range marked UNRELIABLE (high is 6x the low, so earnings or book value changed sharply)",
+  "SPCX: only 133 daily bars (less than a year of history)",
+  "SPCX: 5-year P/E range marked UNRELIABLE (covers only 7 months; high above 100 means earnings were near zero in part of the period)",
+  "MRVL: 5-year P/E range marked UNRELIABLE (covers only 9 months)",
+  "MU: 5-year P/E range marked UNRELIABLE (covers only 27 months; high is 26x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)",
+  "NVDA: 5-year P/E range marked UNRELIABLE (high is 18x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)",
+  "PLTR: 5-year P/E range marked UNRELIABLE (covers only 35 months; high is 6x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)",
   "No peers in peers.txt for: BS6.SI, U96.SI, Z74.SI - the harness will suggest some",
+  "No peers in peers.txt for: SPCX, MU, PLTR - the harness will suggest some",
   "US manufacturing PMI (ISM): ISM data is licensed and not on a free feed; add from the ISM release",
   "Singapore MAS core inflation: feed not yet connected; see the MAS core inflation page",
   "Singapore real GDP growth: feed not yet connected; see SingStat GDP releases",
   "Singapore manufacturing PMI (SIPMM): published as a press release, not a data feed",
-  "News: 1564 items have no summary (paywall or site blocks automated visits)"
+  "News: 1634 items have no summary (paywall or site blocks automated visits)"
  ],
  "stale": {
   "SGX": [
@@ -33,7 +42,8 @@
     "last": "2026-12-18",
     "expected": "2026-12-21"
    }
-  ]
+  ],
+  "US": []
  },
  "retries": 2,
  "retry_wait_min": 15.0
