@@ -1,0 +1,245 @@
+{
+ "symbol": "O39.SI",
+ "market": "SGX",
+ "as_of": "2026-12-23",
+ "expected_session": "2026-12-22",
+ "last_bar": "2026-12-21",
+ "bars_used": 1255,
+ "bars_excluded": [],
+ "currency": "SGD",
+ "tick": 0.01,
+ "main_comparator": "^STI",
+ "comparators": {
+  "^STI": {
+   "last_date": "2026-12-21",
+   "sessions_behind_stock": 0,
+   "rs20_pts": -3.0044,
+   "chg20_pct": -3.6219,
+   "label": "lagging"
+  },
+  "D05.SI": {
+   "last_date": "2026-12-21",
+   "sessions_behind_stock": 0,
+   "rs20_pts": 1.2052,
+   "chg20_pct": -7.8315,
+   "label": "leading"
+  },
+  "U11.SI": {
+   "last_date": "2026-12-21",
+   "sessions_behind_stock": 0,
+   "rs20_pts": -3.3821,
+   "chg20_pct": -3.2442,
+   "label": "lagging"
+  }
+ },
+ "values": {
+  "date": "2026-12-21",
+  "open": 24.4,
+  "high": 24.73,
+  "low": 24.26,
+  "close": 24.66,
+  "volume": 4176283,
+  "dividend": 0.0,
+  "chg_raw_pct": 1.3147,
+  "chg_pct": 1.3147,
+  "gap_pct": 0.2465,
+  "clv": 0.7021,
+  "vol_delta": 2932283.8085,
+  "cvd10": -14226839.9104,
+  "vwap10": 25.0357,
+  "close_vs_vwap10_pct": -1.5006,
+  "avg_vol20_prior": 6774390.3,
+  "vol_ratio": 0.6165,
+  "up_days10": 4,
+  "down_days10": 6,
+  "up_vol10": 24607973.0,
+  "down_vol10": 42496840.0,
+  "udvr10": 0.5791,
+  "udvr10_label": "selling-dominated",
+  "vt5_20": 0.9149,
+  "vt5_20_label": "normal",
+  "chg5_raw_pct": -1.36,
+  "chg5_pct": -1.36,
+  "chg10_raw_pct": -6.4846,
+  "chg10_pct": -6.4846,
+  "chg20_raw_pct": -6.6263,
+  "chg20_pct": -6.6263,
+  "divergence": "None",
+  "true_range": 0.47,
+  "atr14": 0.5759,
+  "atr14_pct_of_close": 2.3354,
+  "range5_low": 23.3723,
+  "range5_high": 25.9477,
+  "macd": -0.9187,
+  "macd_signal": -0.8158,
+  "macd_hist": -0.103,
+  "macd_note": "",
+  "sma20": 25.9225,
+  "momentum_proxy": "bearish",
+  "hh20": 27.5,
+  "ll20": 24.11,
+  "hh60": 32.35,
+  "ll60": 24.11,
+  "hh120": 32.57,
+  "ll120": 24.11,
+  "high52w": 32.57,
+  "high52w_date": "2026-09-04",
+  "low52w": 19.66,
+  "low52w_date": "2025-12-22",
+  "bars_in_52w_window": 251,
+  "from_high52w_pct": -24.2862,
+  "from_low52w_pct": 25.4323,
+  "tenkan": 25.195,
+  "kijun": 26.4,
+  "span_a": 28.48,
+  "span_b": 29.895,
+  "kumo_top": 29.895,
+  "kumo_bottom": 28.48,
+  "price_vs_kumo": "Below",
+  "tk_state": "Bearish",
+  "chikou": "Bearish Unobstructed",
+  "ichimoku_score": -3,
+  "ichimoku_regime": "Strong Bearish",
+  "darvas_ceiling": 32.57,
+  "darvas_ceiling_date": "2026-09-04",
+  "darvas_floor": 31.2,
+  "darvas_status": "Breakdown Below",
+  "darvas_age_bars": 75,
+  "darvas_old_box": true,
+  "darvas_crossing_date": "2026-09-15",
+  "darvas_crossing_bars_ago": 68,
+  "darvas_crossing_vol_ratio": 1.4946,
+  "darvas_crossing_volume_label": "inconclusive",
+  "rs20_STI": -3.0044,
+  "chg20_STI_pct": -3.6219,
+  "STI_close_date": "2026-12-21",
+  "rs20_D05_SI": 1.2052,
+  "chg20_D05_SI_pct": -7.8315,
+  "D05_SI_close_date": "2026-12-21",
+  "rs20_U11_SI": -3.3821,
+  "chg20_U11_SI_pct": -3.2442,
+  "U11_SI_close_date": "2026-12-21",
+  "rs20_main": -3.0044,
+  "rs20_main_label": "lagging",
+  "signal_vwap": -1,
+  "signal_ichimoku": -1,
+  "signal_macd": -1,
+  "signal_cvd": -1,
+  "confluence": "HIGH BEARISH",
+  "bull_signals": 0,
+  "bear_signals": 4,
+  "signals_available": 4,
+  "volume_confirmation": "CONFIRMS",
+  "confluence_final": "HIGH BEARISH",
+  "outlook_d1": 2.5,
+  "outlook_week1_low": 23.7495,
+  "outlook_week1_high": 25.5705,
+  "outlook_d2": 6.0,
+  "outlook_week2_low": 23.2496,
+  "outlook_week2_high": 26.0704,
+  "nearest_resistance": 25.0357,
+  "nearest_support": 24.11
+ },
+ "reference_levels": {
+  "above": [
+   {
+    "name": "VWAP10",
+    "price": 25.0357,
+    "dist_pct": 1.5235
+   },
+   {
+    "name": "Tenkan",
+    "price": 25.195,
+    "dist_pct": 2.1695
+   },
+   {
+    "name": "Kijun",
+    "price": 26.4,
+    "dist_pct": 7.056
+   }
+  ],
+  "below": [
+   {
+    "name": "20-bar low / 60-bar low / 120-bar low",
+    "price": 24.11,
+    "dist_pct": -2.2303
+   },
+   {
+    "name": "52-week low",
+    "price": 19.66,
+    "dist_pct": -20.2758
+   }
+  ],
+  "notes": []
+ },
+ "outlook": {
+  "start_day": "2026-12-23",
+  "week1_end": "2026-12-25",
+  "week2_end": "2027-01-01",
+  "missing_sessions": [
+   "2026-12-22"
+  ],
+  "closures": [
+   "2026-12-25",
+   "2027-01-01"
+  ],
+  "early_closes": [
+   "2026-12-24",
+   "2026-12-31"
+  ],
+  "d1": 2.5,
+  "d2": 6.0,
+  "sqrt_d1": 1.581,
+  "sqrt_d2": 2.449,
+  "week1_low": 23.7495,
+  "week1_high": 25.5705,
+  "week2_low": 23.2496,
+  "week2_high": 26.0704
+ },
+ "calibration_past_year": {
+  "5d_inside": "189",
+  "5d_windows": 246,
+  "5d_share_pct": 76.8293,
+  "10d_inside": "171",
+  "10d_windows": 241,
+  "10d_share_pct": 70.9544
+ },
+ "ex_dividends_last_60_days": [],
+ "scores": {
+  "note": "Statistics only: the readings behind the harness's pillars. Not advice; GitHub sets no entries, stops, targets or trade labels. The AI harness does the trade reasoning.",
+  "microstructure": {
+   "label": "BEARISH",
+   "bullish": 0,
+   "bearish": 3,
+   "readings": "close vs VWAP10 bearish, CVD10 bearish, UDVR10 bearish, divergence/volume trend neutral"
+  },
+  "momentum": {
+   "label": "BEARISH",
+   "bullish": 0,
+   "bearish": 3,
+   "readings": "Ichimoku bearish, MACD bearish, RS20 bearish (-3.00 pts vs main benchmark)"
+  },
+  "structure": {
+   "darvas_status": "Breakdown Below",
+   "darvas_old_box": true,
+   "support_dist_pct": -2.2303,
+   "support_dist_atr": 0.955,
+   "resistance_dist_pct": 1.5235,
+   "resistance_dist_atr": 0.6524
+  },
+  "ratings_14d": {
+   "upgrades": 0,
+   "downgrades": 1,
+   "items": [
+    {
+     "date": "2026-12-09",
+     "title": "AEM Plunges 13% on Downgrade; DBS & OCBC Slide Ahead of Fed Decision",
+     "source": "Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWmdCNTBHUFpRT2gzc2g2WnV0aFdrQWhxRC10QnRBQzY0bnlISzNLV1QtS1JmOTNSaVhMalFpN3h2WXRqcFotOHVpTWJTNmI1T1ZVS041NXdEQnpESVZtTVZFczlkci1TWXdGOXpKQ01FU2tqMGRnR3Y4QzNuUlNPd0hGeXpwU0hXc0tLRUc3RW9nZHZSalJ4SF91MmE5cm9nUFdHWG9NekY?oc=5",
+     "direction": -1,
+     "change": "downgrade"
+    }
+   ]
+  }
+ }
+}

@@ -1,6 +1,6 @@
 INDICATOR LEDGER - U11.SI (SGX, SGD) - official figures computed by the pipeline
-as of 2026-12-22 | last bar 2026-12-21 | expected session 2026-12-21 | bars used 1256 | excluded none
-comparator ^STI ends 2026-12-18 -> 1 session(s) before the stock
+as of 2026-12-23 | last bar 2026-12-21 | expected session 2026-12-22 | bars used 1255 | excluded none
+comparator ^STI ends 2026-12-21 (same as stock)
 comparator D05.SI ends 2026-12-21 (same as stock)
 comparator O39.SI ends 2026-12-21 (same as stock)
 ex-dates in last 60 days: none
@@ -31,7 +31,7 @@ Momentum proxy (substitute only): SMA20 35.0230 -> bearish
 Tenkan=34.3500 Kijun=35.4700 SpanA=39.1325 SpanB=40.1250 | Kumo Below | TK Bearish | Chikou Bearish Unobstructed | score -3 -> Strong Bearish
 Darvas: ceiling 45.1500 on 2026-07-15, floor 41.8400, status Breakdown Below, age 111 bars OLD BOX (context only); crossing day 2026-08-13 (91 bars ago) vol ratio 1.1063 inconclusive
 RS20: stock 20-bar change raw -3.2442% adj -3.2442%
-  ^STI: -5.0139% ; RS20 = 1.7698 pts leading  [^STI to 2026-12-18]
+  ^STI: -3.6219% ; RS20 = 0.3777 pts in line  [^STI to 2026-12-21]
   D05.SI: -7.8315% ; RS20 = 4.5873 pts leading  [D05.SI to 2026-12-21]
   O39.SI: -6.6263% ; RS20 = 3.3821 pts leading  [O39.SI to 2026-12-21]
 52w: high 45.1500 (2026-07-15) low 33.0500 (2026-12-17); from high -24.6955% from low 2.8744% (bars in window 251)
@@ -40,13 +40,13 @@ Levels above: VWAP10 34.2538 (+0.75%) | Tenkan 34.3500 (+1.03%) | Kijun 35.4700 
 Levels below: 20-bar low / 60-bar low / 120-bar low / 52-week low 33.0500 (-2.79%)
 Signals: VWAP -1 Ichimoku -1 MACD -1 CVD -1 -> HIGH BEARISH (0 bull / 4 bear of 4); Volume Confirmation CONFIRMS; final HIGH BEARISH
 Calibration (past year): 5d 195/246 = 79.2683% ; 10d 176/241 = 73.029%
-Outlook: start day 2026-12-22; missing sessions after last bar none; closures ['2026-12-25', '2027-01-01']; early closes ['2026-12-24', '2026-12-31']
+Outlook: start day 2026-12-23; missing sessions after last bar ['2026-12-22']; closures ['2026-12-25', '2027-01-01']; early closes ['2026-12-24', '2026-12-31']
   Week 1 (to 2026-12-25) d=2.5: 34.0000 +/- 0.7358*1.581 -> 32.8367 - 35.1633
   Week 2 cumulative (to 2027-01-01) d=6.0: 34.0000 +/- 0.7358*2.449 -> 32.1980 - 35.8020
 
 --- SCORES (statistics only, not advice: the readings behind the harness's pillars) ---
 Microstructure: BEARISH (0 bullish / 3 bearish of 4) - close vs VWAP10 bearish, CVD10 bearish, UDVR10 bearish, divergence/volume trend neutral
-Momentum: BEARISH (1 bullish / 2 bearish of 3) - Ichimoku bearish, MACD bearish, RS20 bullish (+1.77 pts vs main benchmark)
+Momentum: BEARISH (0 bullish / 2 bearish of 3) - Ichimoku bearish, MACD bearish, RS20 neutral (+0.38 pts vs main benchmark)
 Structure: Darvas Breakdown Below (OLD BOX: context only); nearest support -2.79% (1.29 ATRs); nearest resistance +0.75% (0.34 ATRs)
 Broker rating changes, last 14 days: 0 upgrade(s), 0 downgrade(s)
 
