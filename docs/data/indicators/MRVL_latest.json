@@ -1,10 +1,10 @@
 {
  "symbol": "MRVL",
  "market": "US",
- "as_of": "2026-12-22",
- "expected_session": "2026-12-21",
+ "as_of": "2026-12-23",
+ "expected_session": "2026-12-22",
  "last_bar": "2026-12-21",
- "bars_used": 1254,
+ "bars_used": 1253,
  "bars_excluded": [],
  "currency": "USD",
  "tick": 0.01,
@@ -52,25 +52,25 @@
   "high": 175.68,
   "low": 170.31,
   "close": 174.9,
-  "volume": 16113600,
+  "volume": 16246200,
   "dividend": 0.0,
   "chg_raw_pct": -0.1712,
   "chg_pct": -0.1712,
   "gap_pct": -0.3196,
   "clv": 0.7095,
-  "vol_delta": 11432554.1899,
-  "cvd10": 42841548.3541,
-  "vwap10": 159.3694,
-  "close_vs_vwap10_pct": 9.745,
+  "vol_delta": 11526633.5196,
+  "cvd10": 42935627.6837,
+  "vwap10": 159.3778,
+  "close_vs_vwap10_pct": 9.7392,
   "avg_vol20_prior": 29452130.0,
-  "vol_ratio": 0.5471,
+  "vol_ratio": 0.5516,
   "up_days10": 6,
   "down_days10": 4,
   "up_vol10": 130780800.0,
-  "down_vol10": 95096400.0,
-  "udvr10": 1.3752,
+  "down_vol10": 95229000.0,
+  "udvr10": 1.3733,
   "udvr10_label": "buying-dominated",
-  "vt5_20": 0.8916,
+  "vt5_20": 0.8925,
   "vt5_20_label": "quieter than usual",
   "chg5_raw_pct": 18.5682,
   "chg5_pct": 18.5682,
@@ -186,8 +186,8 @@
    },
    {
     "name": "VWAP10",
-    "price": 159.3694,
-    "dist_pct": -8.8797
+    "price": 159.3778,
+    "dist_pct": -8.8749
    },
    {
     "name": "Kijun",
@@ -198,10 +198,12 @@
   "notes": []
  },
  "outlook": {
-  "start_day": "2026-12-22",
+  "start_day": "2026-12-23",
   "week1_end": "2026-12-25",
   "week2_end": "2027-01-01",
-  "missing_sessions": [],
+  "missing_sessions": [
+   "2026-12-22"
+  ],
   "closures": [
    "2026-12-25",
    "2027-01-01"
@@ -228,14 +230,14 @@
  },
  "ex_dividends_last_60_days": [],
  "overnight": {
-  "price": 172.666,
-  "time_et": "2026-12-21 19:55",
-  "session": "AFTER-HOURS",
-  "volume_since_close": null,
+  "price": 159.55,
+  "time_et": "2026-12-23 04:05",
+  "session": "PRE-MARKET",
+  "volume_since_close": 19157998,
   "close_time_et": "16:00",
   "last_close": 174.9,
   "last_bar": "2026-12-21",
-  "move_pct": -1.2773,
+  "move_pct": -8.7764,
   "source": "Yahoo Finance 5-minute bars with extended hours (prepost=True), via the pipeline"
  },
  "scores": {

@@ -1,10 +1,10 @@
 {
  "symbol": "PLTR",
  "market": "US",
- "as_of": "2026-12-22",
- "expected_session": "2026-12-21",
+ "as_of": "2026-12-23",
+ "expected_session": "2026-12-22",
  "last_bar": "2026-12-21",
- "bars_used": 1254,
+ "bars_used": 1253,
  "bars_excluded": [],
  "currency": "USD",
  "tick": 0.01,
@@ -38,25 +38,25 @@
   "high": 210.97,
   "low": 204.71,
   "close": 207.04,
-  "volume": 21190900,
+  "volume": 21479900,
   "dividend": 0.0,
   "chg_raw_pct": 1.361,
   "chg_pct": 1.361,
   "gap_pct": 0.9816,
   "clv": -0.2556,
-  "vol_delta": -5416204.4728,
-  "cvd10": 45510276.9697,
-  "vwap10": 189.6077,
-  "close_vs_vwap10_pct": 9.1939,
+  "vol_delta": -5490070.2875,
+  "cvd10": 45436411.155,
+  "vwap10": 189.6335,
+  "close_vs_vwap10_pct": 9.179,
   "avg_vol20_prior": 21311860.0,
-  "vol_ratio": 0.9943,
+  "vol_ratio": 1.0079,
   "up_days10": 7,
   "down_days10": 3,
-  "up_vol10": 147984700.0,
+  "up_vol10": 148273700.0,
   "down_vol10": 53467800.0,
-  "udvr10": 2.7677,
+  "udvr10": 2.7731,
   "udvr10_label": "buying-dominated",
-  "vt5_20": 1.1283,
+  "vt5_20": 1.1312,
   "vt5_20_label": "busier",
   "chg5_raw_pct": 17.7099,
   "chg5_pct": 17.7099,
@@ -166,17 +166,19 @@
    },
    {
     "name": "VWAP10",
-    "price": 189.6077,
-    "dist_pct": -8.4198
+    "price": 189.6335,
+    "dist_pct": -8.4073
    }
   ],
   "notes": []
  },
  "outlook": {
-  "start_day": "2026-12-22",
+  "start_day": "2026-12-23",
   "week1_end": "2026-12-25",
   "week2_end": "2027-01-01",
-  "missing_sessions": [],
+  "missing_sessions": [
+   "2026-12-22"
+  ],
   "closures": [
    "2026-12-25",
    "2027-01-01"
@@ -203,14 +205,14 @@
  },
  "ex_dividends_last_60_days": [],
  "overnight": {
-  "price": 205.75,
-  "time_et": "2026-12-21 19:55",
+  "price": 205.9,
+  "time_et": "2026-12-22 19:55",
   "session": "AFTER-HOURS",
-  "volume_since_close": null,
+  "volume_since_close": 13325108,
   "close_time_et": "16:00",
   "last_close": 207.04,
   "last_bar": "2026-12-21",
-  "move_pct": -0.6231,
+  "move_pct": -0.5506,
   "source": "Yahoo Finance 5-minute bars with extended hours (prepost=True), via the pipeline"
  },
  "scores": {

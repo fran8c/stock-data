@@ -1,10 +1,10 @@
 {
  "symbol": "NVDA",
  "market": "US",
- "as_of": "2026-12-22",
- "expected_session": "2026-12-21",
+ "as_of": "2026-12-23",
+ "expected_session": "2026-12-22",
  "last_bar": "2026-12-21",
- "bars_used": 1254,
+ "bars_used": 1253,
  "bars_excluded": [],
  "currency": "USD",
  "tick": 0.01,
@@ -52,25 +52,25 @@
   "high": 145.93,
   "low": 140.19,
   "close": 141.44,
-  "volume": 235451500,
+  "volume": 239648200,
   "dividend": 0.0,
   "chg_raw_pct": 0.1558,
   "chg_pct": 0.1558,
   "gap_pct": 2.6908,
   "clv": -0.5645,
-  "vol_delta": -132902937.2822,
-  "cvd10": 117745989.2669,
-  "vwap10": 130.5247,
-  "close_vs_vwap10_pct": 8.3627,
+  "vol_delta": -135271806.2718,
+  "cvd10": 115377120.2773,
+  "vwap10": 130.5421,
+  "close_vs_vwap10_pct": 8.3482,
   "avg_vol20_prior": 333466315.0,
-  "vol_ratio": 0.7061,
+  "vol_ratio": 0.7187,
   "up_days10": 6,
   "down_days10": 4,
-  "up_vol10": 1867748800.0,
+  "up_vol10": 1871945500.0,
   "down_vol10": 1018396100.0,
-  "udvr10": 1.834,
+  "udvr10": 1.8381,
   "udvr10_label": "buying-dominated",
-  "vt5_20": 0.9703,
+  "vt5_20": 0.9728,
   "vt5_20_label": "normal",
   "chg5_raw_pct": 14.4151,
   "chg5_pct": 14.4151,
@@ -186,8 +186,8 @@
    },
    {
     "name": "VWAP10",
-    "price": 130.5247,
-    "dist_pct": -7.7173
+    "price": 130.5421,
+    "dist_pct": -7.705
    },
    {
     "name": "20-bar low / 60-bar low / 120-bar low / 52-week low",
@@ -198,10 +198,12 @@
   "notes": []
  },
  "outlook": {
-  "start_day": "2026-12-22",
+  "start_day": "2026-12-23",
   "week1_end": "2026-12-25",
   "week2_end": "2027-01-01",
-  "missing_sessions": [],
+  "missing_sessions": [
+   "2026-12-22"
+  ],
   "closures": [
    "2026-12-25",
    "2027-01-01"
@@ -233,14 +235,14 @@
   }
  ],
  "overnight": {
-  "price": 141.033,
-  "time_et": "2026-12-21 19:55",
-  "session": "AFTER-HOURS",
-  "volume_since_close": null,
+  "price": 135.0962,
+  "time_et": "2026-12-23 04:05",
+  "session": "PRE-MARKET",
+  "volume_since_close": 174668830,
   "close_time_et": "16:00",
   "last_close": 141.44,
   "last_bar": "2026-12-21",
-  "move_pct": -0.2878,
+  "move_pct": -4.4852,
   "source": "Yahoo Finance 5-minute bars with extended hours (prepost=True), via the pipeline"
  },
  "scores": {

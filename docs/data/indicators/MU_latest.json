@@ -1,10 +1,10 @@
 {
  "symbol": "MU",
  "market": "US",
- "as_of": "2026-12-22",
- "expected_session": "2026-12-21",
+ "as_of": "2026-12-23",
+ "expected_session": "2026-12-22",
  "last_bar": "2026-12-21",
- "bars_used": 1254,
+ "bars_used": 1253,
  "bars_excluded": [],
  "currency": "USD",
  "tick": 0.01,
@@ -38,25 +38,25 @@
   "high": 807.77,
   "low": 781.66,
   "close": 800.0,
-  "volume": 28538800,
+  "volume": 29984200,
   "dividend": 0.0,
   "chg_raw_pct": -0.79,
   "chg_pct": -0.79,
   "gap_pct": -0.3572,
   "clv": 0.4048,
-  "vol_delta": 11553240.7507,
-  "cvd10": 51092523.9905,
-  "vwap10": 766.848,
-  "close_vs_vwap10_pct": 4.3231,
+  "vol_delta": 12138375.8713,
+  "cvd10": 51677659.1111,
+  "vwap10": 766.944,
+  "close_vs_vwap10_pct": 4.3101,
   "avg_vol20_prior": 42947335.0,
-  "vol_ratio": 0.6645,
+  "vol_ratio": 0.6982,
   "up_days10": 5,
   "down_days10": 5,
   "up_vol10": 232054700.0,
-  "down_vol10": 212892100.0,
-  "udvr10": 1.09,
+  "down_vol10": 214337500.0,
+  "udvr10": 1.0827,
   "udvr10_label": "balanced",
-  "vt5_20": 1.2244,
+  "vt5_20": 1.2319,
   "vt5_20_label": "busier",
   "chg5_raw_pct": 8.1593,
   "chg5_pct": 8.1593,
@@ -166,8 +166,8 @@
    },
    {
     "name": "VWAP10",
-    "price": 766.848,
-    "dist_pct": -4.144
+    "price": 766.944,
+    "dist_pct": -4.132
    },
    {
     "name": "Kijun",
@@ -178,10 +178,12 @@
   "notes": []
  },
  "outlook": {
-  "start_day": "2026-12-22",
+  "start_day": "2026-12-23",
   "week1_end": "2026-12-25",
   "week2_end": "2027-01-01",
-  "missing_sessions": [],
+  "missing_sessions": [
+   "2026-12-22"
+  ],
   "closures": [
    "2026-12-25",
    "2027-01-01"
@@ -208,14 +210,14 @@
  },
  "ex_dividends_last_60_days": [],
  "overnight": {
-  "price": 794.9477,
-  "time_et": "2026-12-21 19:55",
-  "session": "AFTER-HOURS",
-  "volume_since_close": null,
+  "price": 772.0332,
+  "time_et": "2026-12-23 04:05",
+  "session": "PRE-MARKET",
+  "volume_since_close": 25086528,
   "close_time_et": "16:00",
   "last_close": 800.0,
   "last_bar": "2026-12-21",
-  "move_pct": -0.6315,
+  "move_pct": -3.4959,
   "source": "Yahoo Finance 5-minute bars with extended hours (prepost=True), via the pipeline"
  },
  "scores": {

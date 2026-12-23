@@ -1,8 +1,8 @@
 {
  "symbol": "SPCX",
  "market": "US",
- "as_of": "2026-12-22",
- "expected_session": "2026-12-21",
+ "as_of": "2026-12-23",
+ "expected_session": "2026-12-22",
  "last_bar": "2026-12-21",
  "bars_used": 133,
  "bars_excluded": [],
@@ -38,25 +38,25 @@
   "high": 156.76,
   "low": 150.83,
   "close": 151.77,
-  "volume": 96906700,
+  "volume": 97413500,
   "dividend": 0.0,
   "chg_raw_pct": -1.4481,
   "chg_pct": -1.4481,
   "gap_pct": 0.5974,
   "clv": -0.683,
-  "vol_delta": -66184171.1636,
-  "cvd10": 462552163.0885,
-  "vwap10": 146.6204,
-  "close_vs_vwap10_pct": 3.5122,
+  "vol_delta": -66530299.3255,
+  "cvd10": 462206034.9267,
+  "vwap10": 146.6227,
+  "close_vs_vwap10_pct": 3.5106,
   "avg_vol20_prior": 116950295.0,
-  "vol_ratio": 0.8286,
+  "vol_ratio": 0.8329,
   "up_days10": 8,
   "down_days10": 2,
   "up_vol10": 1228369700.0,
-  "down_vol10": 219384400.0,
-  "udvr10": 5.5992,
+  "down_vol10": 219891200.0,
+  "udvr10": 5.5863,
   "udvr10_label": "buying-dominated",
-  "vt5_20": 1.6383,
+  "vt5_20": 1.6394,
   "vt5_20_label": "busier",
   "chg5_raw_pct": 3.28,
   "chg5_pct": 3.28,
@@ -166,8 +166,8 @@
    },
    {
     "name": "VWAP10",
-    "price": 146.6204,
-    "dist_pct": -3.393
+    "price": 146.6227,
+    "dist_pct": -3.3915
    },
    {
     "name": "Tenkan",
@@ -178,10 +178,12 @@
   "notes": []
  },
  "outlook": {
-  "start_day": "2026-12-22",
+  "start_day": "2026-12-23",
   "week1_end": "2026-12-25",
   "week2_end": "2027-01-01",
-  "missing_sessions": [],
+  "missing_sessions": [
+   "2026-12-22"
+  ],
   "closures": [
    "2026-12-25",
    "2027-01-01"
@@ -208,14 +210,14 @@
  },
  "ex_dividends_last_60_days": [],
  "overnight": {
-  "price": 153.3901,
-  "time_et": "2026-12-21 19:55",
-  "session": "AFTER-HOURS",
-  "volume_since_close": null,
+  "price": 152.33,
+  "time_et": "2026-12-23 04:05",
+  "session": "PRE-MARKET",
+  "volume_since_close": 70653814,
   "close_time_et": "16:00",
   "last_close": 151.77,
   "last_bar": "2026-12-21",
-  "move_pct": 1.0675,
+  "move_pct": 0.369,
   "source": "Yahoo Finance 5-minute bars with extended hours (prepost=True), via the pipeline"
  },
  "scores": {
