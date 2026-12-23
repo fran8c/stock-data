@@ -1,87 +1,85 @@
 {
- "run_stamp": "2026-12-23 16:37 SGT",
+ "run_stamp": "2026-12-24 03:54 SGT",
  "markets": [
-  "US"
+  "SGX"
  ],
  "expected": {
-  "US": "2026-12-22"
+  "SGX": "2026-12-23"
  },
  "critical": [],
  "warnings": [
-  "AMD: peer price file ends 2026-12-21, misses the US session of 2026-12-22 after 2 re-pull(s) - the harness will mark that session as not in the data",
-  "AVGO: peer price file ends 2026-12-21, misses the US session of 2026-12-22 after 2 re-pull(s) - the harness will mark that session as not in the data",
-  "MRVL: price file ends 2026-12-21, misses the US session of 2026-12-22 after 2 re-pull(s) - the harness will mark that session as not in the data",
-  "MU: price file ends 2026-12-21, misses the US session of 2026-12-22 after 2 re-pull(s) - the harness will mark that session as not in the data",
-  "NVDA: price file ends 2026-12-21, misses the US session of 2026-12-22 after 2 re-pull(s) - the harness will mark that session as not in the data",
-  "PLTR: price file ends 2026-12-21, misses the US session of 2026-12-22 after 2 re-pull(s) - the harness will mark that session as not in the data",
-  "SPCX: price file ends 2026-12-21, misses the US session of 2026-12-22 after 2 re-pull(s) - the harness will mark that session as not in the data",
-  "^DJI: benchmark ends 2026-12-21, misses the US session of 2026-12-22 after 2 re-pull(s) - the harness will mark that session as not in the data",
-  "^GSPC: benchmark ends 2026-12-21, misses the US session of 2026-12-22 after 2 re-pull(s) - the harness will mark that session as not in the data",
-  "^IXIC: benchmark ends 2026-12-21, misses the US session of 2026-12-22 after 2 re-pull(s) - the harness will mark that session as not in the data",
-  "SPCX: only 133 daily bars (less than a year of history)",
-  "SPCX: 5-year P/E range marked UNRELIABLE (covers only 7 months; high above 100 means earnings were near zero in part of the period)",
-  "MRVL: 5-year P/E range marked UNRELIABLE (covers only 9 months)",
-  "MU: 5-year P/E range marked UNRELIABLE (covers only 27 months; high is 26x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)",
-  "NVDA: 5-year P/E range marked UNRELIABLE (high is 18x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)",
-  "PLTR: 5-year P/E range marked UNRELIABLE (covers only 35 months; high is 6x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)",
-  "No peers in peers.txt for: SPCX, MU, PLTR - the harness will suggest some",
+  "BN4.SI: price file ends 2026-12-22, misses the SGX session of 2026-12-23 after 2 re-pull(s) - the harness will mark that session as not in the data",
+  "BS6.SI: price file ends 2026-12-22, misses the SGX session of 2026-12-23 after 2 re-pull(s) - the harness will mark that session as not in the data",
+  "C07.SI: peer price file ends 2026-12-22, misses the SGX session of 2026-12-23 after 2 re-pull(s) - the harness will mark that session as not in the data",
+  "D05.SI: price file ends 2026-12-22, misses the SGX session of 2026-12-23 after 2 re-pull(s) - the harness will mark that session as not in the data",
+  "O39.SI: price file ends 2026-12-22, misses the SGX session of 2026-12-23 after 2 re-pull(s) - the harness will mark that session as not in the data",
+  "U11.SI: price file ends 2026-12-22, misses the SGX session of 2026-12-23 after 2 re-pull(s) - the harness will mark that session as not in the data",
+  "U96.SI: price file ends 2026-12-22, misses the SGX session of 2026-12-23 after 2 re-pull(s) - the harness will mark that session as not in the data",
+  "Z74.SI: price file ends 2026-12-22, misses the SGX session of 2026-12-23 after 2 re-pull(s) - the harness will mark that session as not in the data",
+  "^STI: benchmark ends 2026-12-21, misses the SGX session of 2026-12-23 after 2 re-pull(s) - the harness will mark that session as not in the data",
+  "D05.SI: P/B range covers only 46 months, not 5 years",
+  "D05.SI: CET1 and its minimum need the bank's own disclosure",
+  "O39.SI: P/B range covers only 46 months, not 5 years",
+  "O39.SI: CET1 and its minimum need the bank's own disclosure",
+  "U11.SI: P/B range covers only 46 months, not 5 years",
+  "U11.SI: CET1 and its minimum need the bank's own disclosure",
+  "BN4.SI: 5-year P/E range marked UNRELIABLE (high is 10x the low, so earnings or book value changed sharply)",
+  "BS6.SI: 5-year P/E range - accounts are in CNY but the price is in SGD, so the ratio can't be built from this feed",
+  "U96.SI: P/E range covers only 46 months, not 5 years",
+  "Z74.SI: 5-year P/E range marked UNRELIABLE (high is 6x the low, so earnings or book value changed sharply)",
+  "No peers in peers.txt for: BS6.SI, U96.SI, Z74.SI - the harness will suggest some",
   "US manufacturing PMI (ISM): ISM data is licensed and not on a free feed; add from the ISM release",
   "Singapore MAS core inflation: feed not yet connected; see the MAS core inflation page",
   "Singapore real GDP growth: feed not yet connected; see SingStat GDP releases",
   "Singapore manufacturing PMI (SIPMM): published as a press release, not a data feed",
-  "News: 1694 items have no summary (paywall or site blocks automated visits)"
+  "News: 1666 items have no summary (paywall or site blocks automated visits)"
  ],
  "stale": {
-  "US": [
+  "SGX": [
    {
-    "symbol": "AMD",
-    "last": "2026-12-21",
-    "expected": "2026-12-22"
+    "symbol": "BN4.SI",
+    "last": "2026-12-22",
+    "expected": "2026-12-23"
    },
    {
-    "symbol": "AVGO",
-    "last": "2026-12-21",
-    "expected": "2026-12-22"
+    "symbol": "BS6.SI",
+    "last": "2026-12-22",
+    "expected": "2026-12-23"
    },
    {
-    "symbol": "MRVL",
-    "last": "2026-12-21",
-    "expected": "2026-12-22"
+    "symbol": "C07.SI",
+    "last": "2026-12-22",
+    "expected": "2026-12-23"
    },
    {
-    "symbol": "MU",
-    "last": "2026-12-21",
-    "expected": "2026-12-22"
+    "symbol": "D05.SI",
+    "last": "2026-12-22",
+    "expected": "2026-12-23"
    },
    {
-    "symbol": "NVDA",
-    "last": "2026-12-21",
-    "expected": "2026-12-22"
+    "symbol": "O39.SI",
+    "last": "2026-12-22",
+    "expected": "2026-12-23"
    },
    {
-    "symbol": "PLTR",
-    "last": "2026-12-21",
-    "expected": "2026-12-22"
+    "symbol": "U11.SI",
+    "last": "2026-12-22",
+    "expected": "2026-12-23"
    },
    {
-    "symbol": "SPCX",
-    "last": "2026-12-21",
-    "expected": "2026-12-22"
+    "symbol": "U96.SI",
+    "last": "2026-12-22",
+    "expected": "2026-12-23"
    },
    {
-    "symbol": "^DJI",
-    "last": "2026-12-21",
-    "expected": "2026-12-22"
+    "symbol": "Z74.SI",
+    "last": "2026-12-22",
+    "expected": "2026-12-23"
    },
    {
-    "symbol": "^GSPC",
+    "symbol": "^STI",
     "last": "2026-12-21",
-    "expected": "2026-12-22"
-   },
-   {
-    "symbol": "^IXIC",
-    "last": "2026-12-21",
-    "expected": "2026-12-22"
+    "expected": "2026-12-23"
    }
   ]
  },
