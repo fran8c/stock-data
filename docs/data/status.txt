@@ -1,8 +1,8 @@
 RUN STATUS: FAILED - see CRITICAL below
-Run time: 2026-12-24 11:52 SGT
+Run time: 2026-12-24 12:33 SGT
 Market data from (each market runs about 5 hours after its close):
   - SGX: 2026-12-24 11:52 SGT, latest SGX session expected 2026-12-23
-  - US: 2026-12-24 11:52 SGT, latest US session expected 2026-12-23
+  - US: 2026-12-24 12:33 SGT, latest US session expected 2026-12-23
 
 CRITICAL (2): these gaps break the harnesses
   - [US] PLTR: price file is missing 2026-12-23 (the ^GSPC file has these days) - figures spanning these days are computed without them

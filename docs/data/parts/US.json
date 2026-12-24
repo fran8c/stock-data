@@ -1,6 +1,6 @@
 {
  "market": "US",
- "run_stamp": "2026-12-24 11:52 SGT",
+ "run_stamp": "2026-12-24 12:33 SGT",
  "expected": "2026-12-23",
  "critical": [
   "PLTR: price file is missing 2026-12-23 (the ^GSPC file has these days) - figures spanning these days are computed without them",
@@ -1773,10 +1773,10 @@
   "^DJI": {
    "symbol": "^DJI",
    "name": "Dow Jones Industrial Average",
-   "last_close": 50106.4609,
+   "last_close": 50106.5,
    "last_date": "2026-12-23",
-   "chg_1d": 0.6533193268495108,
-   "chg_1y": 2.8222203090498166,
+   "chg_1d": 0.653397870508643,
+   "chg_1y": 2.822300545185863,
    "first_date": "2025-12-24",
    "closes": [
     48731.16,
@@ -2029,7 +2029,7 @@
     49574.63,
     49799.83,
     49781.23,
-    50106.46
+    50106.5
    ]
   }
  }

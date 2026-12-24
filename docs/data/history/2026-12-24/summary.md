@@ -7,7 +7,7 @@
 | Straits Times Index | 4,806.12 | 2026-12-23 | +0.5% | +3.7% |
 | S&P 500 | 7,378.44 | 2026-12-23 | +0.8% | +6.4% |
 | Nasdaq Composite | 25,028.96 | 2026-12-23 | +1.1% | +6.0% |
-| Dow Jones Industrial Average | 50,106.46 | 2026-12-23 | +0.7% | +2.8% |
+| Dow Jones Industrial Average | 50,106.50 | 2026-12-23 | +0.7% | +2.8% |
 
 **Watchlist**
 
