@@ -1,7 +1,8 @@
-# Two runs a day, each about 5 hours after its market closes:
-#   SGX run: 22:07 Singapore time, Monday to Friday (SGX closes 17:00)
-#   US run:  10:07 Singapore time, Tuesday to Saturday (about 9pm New York;
-#            10pm in US summer time)
+# Two runs a day, started by the owner's Claude scheduled tasks (not by GitHub's timer):
+#   SGX run: 20:10 Singapore time, Monday to Friday (SGX closes 17:00)
+#   US run:  08:40 Singapore time, Tuesday to Saturday (after the US close)
+# GitHub's own schedule was removed on 24 Dec 2026: it started runs 1 to 21 hours
+# late, and Yahoo often leaves out the newest SGX bar overnight.
 # Each run collects only its own market's stocks, benchmarks and peers, re-pulls
 # any price file that misses the latest session, then rebuilds the packs and the
 # dashboard (the other market's figures are kept from its last run).
@@ -12,12 +13,6 @@
 name: Daily stock data
 
 on:
-  schedule:
-    # GitHub's clock is UTC (Singapore = UTC + 8). Minute 7, not 0, because runs
-    # set for the top of the hour queue longest. GitHub may start a run up to an
-    # hour late. If you change a line here, change it in "Pick the market" too.
-    - cron: "7 14 * * 1-5"   # SGX run: 14:07 UTC = 22:07 SGT, Mon-Fri
-    - cron: "7 2 * * 2-6"    # US run:  02:07 UTC = 10:07 SGT, Tue-Sat
   # Also run straight away whenever watchlist.txt, peers.txt or report_list.txt is saved (edited) on GitHub.
   push:
     branches: [main]
@@ -63,14 +58,9 @@ jobs:
       - name: Pick the market
         id: which
         env:
-          SCHEDULE: ${{ github.event.schedule }}
           CHOSEN: ${{ github.event.inputs.market }}
         run: |
-          case "$SCHEDULE" in
-            "7 14 * * 1-5") m=SGX ;;
-            "7 2 * * 2-6")  m=US ;;
-            *) m="${CHOSEN:-both}" ;;   # started by hand or by a watchlist edit
-          esac
+          m="${CHOSEN:-both}"   # the market picked by the Claude task or by hand; both after a list edit
           echo "market=$m" >> "$GITHUB_OUTPUT"
           echo "Market for this run: $m"
 
@@ -178,8 +168,8 @@ jobs:
               verdict += ". Dashboard NOT updated (publishing step failed)"
 
           when = datetime.now(timezone(timedelta(hours=8))).strftime("%a %d %b %Y, %H:%M SGT")
-          trigger = {"schedule": "daily schedule", "push": "watchlist or report list edit",
-                     "workflow_dispatch": "started by hand"}.get(env.get("TRIGGER"), env.get("TRIGGER"))
+          trigger = {"push": "watchlist or report list edit",
+                     "workflow_dispatch": "started by the Claude task or by hand"}.get(env.get("TRIGGER"), env.get("TRIGGER"))
           lines = [
               f"@{env['OWNER']} **{verdict}**",
               f"Run finished {when} ({trigger}).",

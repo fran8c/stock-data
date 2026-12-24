@@ -2,7 +2,7 @@
 
 A daily job that collects prices, dividends, fundamentals, rates and news for my watchlist and publishes them for my AI harnesses.
 
-- **Runs:** two a day on GitHub's machines, each about 5 hours after its market closes: **SGX run** 22:07 Singapore time, Monday to Friday; **US run** 10:07 Singapore time, Tuesday to Saturday. Each run collects only its own market and keeps the other market's figures from its last run. Also runs (both markets) straight away whenever `watchlist.txt` or `peers.txt` is edited. To run by hand: Actions tab -> Daily stock data -> Run workflow -> pick `both`, `SGX` or `US`.
+- **Runs:** two a day on GitHub's machines, started by my Claude scheduled tasks about 3 hours after each market closes: **SGX run** 20:10 Singapore time, Monday to Friday; **US run** 08:40 Singapore time, Tuesday to Saturday. GitHub's own timer is not used, because it started runs hours late. If a Claude task doesn't run, start the run by hand. Each run collects only its own market and keeps the other market's figures from its last run. Also runs (both markets) straight away whenever `watchlist.txt` or `peers.txt` is edited. To run by hand: Actions tab -> Daily stock data -> Run workflow -> pick `both`, `SGX` or `US`.
 - **Dashboard:** `https://<your-username>.github.io/stock-data/`
 - **Files for the AI:** `https://<your-username>.github.io/stock-data/data/ai_bundle.txt` (everything in one file)
 
@@ -101,7 +101,7 @@ If publishing the website fails (GitHub sometimes can't find the website package
 
 Yahoo sometimes publishes a day's bar late. Each run checks every price file against its market's latest session (weekends and the closures in `holidays.txt` are skipped; early-close days still count as sessions). Any file that is behind is re-pulled up to 2 more times, 15 minutes apart. If it is still behind, the job opens an issue titled like **STALE: MRVL, NVDA behind (US run)**, which emails you. The next run of that market closes the issue once the files catch up. No issue means everything is up to date.
 
-Every run rewrites each price file in full, so Yahoo's later corrections to recent bars (e.g. volume) are picked up too.
+Every run rewrites each price file in full, so Yahoo's later corrections to recent bars (e.g. volume) are picked up too. A saved bar is never erased just because Yahoo stops sending it: it is kept, and the status file says so.
 
 ## US 23x5 trading (from 6 Dec 2026)
 
@@ -150,7 +150,7 @@ Everything else that can't be fetched is marked `NOT RETRIEVED` and listed in th
 | `harness/` | The Individual Stock Harness text used in the copy files |
 | `newscontext.py` | Runs the sector, country and global news searches for the copy files |
 | `copyfiles.py` | Writes the harness copy files (called by `pipeline.py`) |
-| `.github/workflows/daily.yml` | The schedule |
+| `.github/workflows/daily.yml` | The job's steps (the start times are in the Claude scheduled tasks) |
 | `docs/index.html` | The dashboard page |
 | `docs/data/` | The daily output (written by the job, don't edit) |
 | `docs/data/parts/` | Each market's latest results, combined into the packs |
