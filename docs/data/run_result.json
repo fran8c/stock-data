@@ -1,44 +1,34 @@
 {
- "run_stamp": "2026-12-24 12:33 SGT",
+ "run_stamp": "2026-12-24 20:11 SGT",
  "markets": [
-  "US"
+  "SGX"
  ],
  "expected": {
-  "US": "2026-12-23"
+  "SGX": "2026-12-24"
  },
- "critical": [
-  "PLTR: price file is missing 2026-12-23 (the ^GSPC file has these days) - figures spanning these days are computed without them",
-  "SPCX: price file is missing 2026-12-23 (the ^GSPC file has these days) - figures spanning these days are computed without them"
- ],
+ "critical": [],
  "warnings": [
-  "PLTR: price file ends 2026-12-22, misses the US session of 2026-12-23 after 2 re-pull(s) - the harness will mark that session as not in the data",
-  "SPCX: price file ends 2026-12-22, misses the US session of 2026-12-23 after 2 re-pull(s) - the harness will mark that session as not in the data",
-  "SPCX: only 134 daily bars (less than a year of history)",
-  "SPCX: 5-year P/E range marked UNRELIABLE (covers only 7 months; high above 100 means earnings were near zero in part of the period)",
-  "MRVL: 5-year P/E range marked UNRELIABLE (covers only 9 months)",
-  "MU: 5-year P/E range marked UNRELIABLE (covers only 27 months; high is 26x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)",
-  "NVDA: 5-year P/E range marked UNRELIABLE (high is 18x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)",
-  "PLTR: 5-year P/E range marked UNRELIABLE (covers only 35 months; high is 6x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)",
-  "No peers in peers.txt for: SPCX, MU, PLTR - the harness will suggest some",
+  "^STI: latest bar 2026-12-24 has zero volume - Yahoo may not have finished it",
+  "D05.SI: P/B range covers only 46 months, not 5 years",
+  "D05.SI: CET1 and its minimum need the bank's own disclosure",
+  "O39.SI: P/B range covers only 46 months, not 5 years",
+  "O39.SI: CET1 and its minimum need the bank's own disclosure",
+  "U11.SI: P/B range covers only 46 months, not 5 years",
+  "U11.SI: CET1 and its minimum need the bank's own disclosure",
+  "BN4.SI: 5-year P/E range marked UNRELIABLE (high is 10x the low, so earnings or book value changed sharply)",
+  "BN4.SI: Google News feed failed (HTTPError)",
+  "BS6.SI: 5-year P/E range - accounts are in CNY but the price is in SGD, so the ratio can't be built from this feed",
+  "U96.SI: P/E range covers only 46 months, not 5 years",
+  "Z74.SI: 5-year P/E range marked UNRELIABLE (high is 6x the low, so earnings or book value changed sharply)",
+  "No peers in peers.txt for: BS6.SI, U96.SI, Z74.SI - the harness will suggest some",
   "US manufacturing PMI (ISM): ISM data is licensed and not on a free feed; add from the ISM release",
   "Singapore MAS core inflation: feed not yet connected; see the MAS core inflation page",
   "Singapore real GDP growth: feed not yet connected; see SingStat GDP releases",
   "Singapore manufacturing PMI (SIPMM): published as a press release, not a data feed",
-  "News: 1703 items have no summary (paywall or site blocks automated visits)"
+  "News: 1709 items have no summary (paywall or site blocks automated visits)"
  ],
  "stale": {
-  "US": [
-   {
-    "symbol": "PLTR",
-    "last": "2026-12-22",
-    "expected": "2026-12-23"
-   },
-   {
-    "symbol": "SPCX",
-    "last": "2026-12-22",
-    "expected": "2026-12-23"
-   }
-  ]
+  "SGX": []
  },
  "retries": 2,
  "retry_wait_min": 15.0
