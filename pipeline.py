@@ -76,7 +76,7 @@ SUMMARY_WORDS = 50        # cap on stored preview text (public repo)
 SUMMARY_FETCH_LIMIT = 150  # max article pages opened per run (keeps run short)
 STALE_DAYS = 5            # warn if a ticker's latest bar is older than this
 
-# Each market has its own run (see .github/workflows/daily.yml), about 5 hours
+# Each market has its own run (see .github/workflows/daily.yml), about 3 hours
 # after its close. A run collects only its own market's stocks, benchmarks and
 # peers; the other market's figures are kept from its last run.
 MARKETS = {
@@ -157,7 +157,7 @@ def status_text(parts, general):
     gaps += general["warnings"]
     state = "FAILED - see CRITICAL below" if crit else ("OK with gaps" if gaps else "OK")
     lines = [f"RUN STATUS: {state}", f"Run time: {RUN_STAMP}",
-             "Market data from (each market runs about 5 hours after its close):", *runs, ""]
+             "Market data from (each market runs about 3 hours after its close):", *runs, ""]
     lines.append(f"CRITICAL ({len(crit)}): these gaps break the harnesses")
     lines += [f"  - {x}" for x in crit] or ["  - none"]
     lines.append("")
@@ -469,12 +469,16 @@ def write_prices(symbol, hist):
     return df
 
 
-def keep_dropped_bars(symbol, hist):
+def keep_dropped_bars(symbol, hist, holidays=None, now=None):
     """
     Yahoo sometimes leaves a day out of a later download (on 24 Nov 2026 every
     SGX stock lost its 23 Nov bar). Put back any bar saved on an earlier run
     that Yahoo no longer sends. Yahoo's figures still win for every date it
     does send, so later corrections (e.g. volume) are still picked up.
+
+    This includes the newest bar: on 17 Dec 2026 an overnight run erased the STI's
+    16 Dec bar, saved the evening before. A saved bar newer than Yahoo's last one is
+    kept only if it is a trading day whose session has closed.
     """
     path = PRICES / f"{safe_name(symbol)}.csv"
     if hist is None or hist.empty or not path.exists():
@@ -482,7 +486,15 @@ def keep_dropped_bars(symbol, hist):
     saved = pd.read_csv(path, dtype={"Date": str})
     have = set(hist.index.strftime("%Y-%m-%d"))
     newest = hist.index[-1].strftime("%Y-%m-%d")
-    lost = saved[~saved["Date"].isin(have) & (saved["Date"] < newest)]
+    market = market_of(symbol)
+    still_open, local_today = session_open_today(market, now)
+
+    def closed_session(d):
+        return ((d < local_today or (d == local_today and not still_open))
+                and is_session(market, datetime.fromisoformat(d).date(), holidays or {}))
+
+    keep = [d not in have and (d < newest or closed_session(d)) for d in saved["Date"]]
+    lost = saved[keep]
     if lost.empty:
         return hist
     idx = pd.DatetimeIndex(pd.to_datetime(lost["Date"]))
@@ -1480,7 +1492,7 @@ def main():
         if fresh or sym not in tks:
             tks[sym] = yf_ticker(sym)
         try:
-            h = keep_dropped_bars(sym, fetch_history(tks[sym], sym))
+            h = keep_dropped_bars(sym, fetch_history(tks[sym], sym), holidays)
             p = write_prices(sym, h)
             if p.empty:
                 raise RuntimeError("no bars in the last year")
@@ -1711,7 +1723,7 @@ def main():
     header = (f"DATA PACK - generated {RUN_STAMP}\n"
               "Format: <figure> | <value> | <definition> | <source> | <URL> | <date>\n"
               f"Anything marked {NR} could not be fetched on this run; do not fill it in by guessing.\n"
-              "SGX and US names are collected by separate runs about 5 hours after each market's close; "
+              "SGX and US names are collected by separate runs about 3 hours after each market's close; "
               "the status above shows when each market was last collected.")
     data_pack = "\n\n".join([header, "# MARKET-WIDE", "\n".join(macro), *stock_blocks])
     # Full 30-day list (for reference) and the short, price-relevant pack (for the harness)
