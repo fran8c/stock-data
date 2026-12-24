@@ -549,6 +549,10 @@ def sgx_backfill(symbol, hist, want):
             continue
         add.append((d, o, h, l, c, round(v * 1000)))
     if not add:
+        days = sorted(str(r.get("trading_time") or "")[:8] for r in rows)
+        newest = f"{days[-1][:4]}-{days[-1][4:6]}-{days[-1][6:]}" if days and len(days[-1]) == 8 else "no dated rows"
+        R.warn(f"{symbol}: SGX website backup had no usable bar to add (rows sent: {len(rows)}, newest: {newest}, "
+               f"needed: {want})")
         return hist, []
     idx = pd.DatetimeIndex(pd.to_datetime([a[0] for a in add]))
     if hist.index.tz is not None:
