@@ -1,14 +1,13 @@
-RUN STATUS: FAILED - see CRITICAL below
-Run time: 2026-12-24 20:11 SGT
+RUN STATUS: OK with gaps
+Run time: 2026-12-25 08:41 SGT
 Market data from (each market runs about 3 hours after its close):
   - SGX: 2026-12-24 20:11 SGT, latest SGX session expected 2026-12-24
-  - US: 2026-12-24 12:33 SGT, latest US session expected 2026-12-23
+  - US: 2026-12-25 08:41 SGT, latest US session expected 2026-12-24
 
-CRITICAL (2): these gaps break the harnesses
-  - [US] PLTR: price file is missing 2026-12-23 (the ^GSPC file has these days) - figures spanning these days are computed without them
-  - [US] SPCX: price file is missing 2026-12-23 (the ^GSPC file has these days) - figures spanning these days are computed without them
+CRITICAL (0): these gaps break the harnesses
+  - none
 
-GAPS (27): expected, marked NOT RETRIEVED in the files
+GAPS (25): expected, marked NOT RETRIEVED in the files
   - [SGX] ^STI: latest bar 2026-12-24 has zero volume - Yahoo may not have finished it
   - [SGX] D05.SI: P/B range covers only 46 months, not 5 years
   - [SGX] D05.SI: CET1 and its minimum need the bank's own disclosure
@@ -22,9 +21,7 @@ GAPS (27): expected, marked NOT RETRIEVED in the files
   - [SGX] U96.SI: P/E range covers only 46 months, not 5 years
   - [SGX] Z74.SI: 5-year P/E range marked UNRELIABLE (high is 6x the low, so earnings or book value changed sharply)
   - [SGX] No peers in peers.txt for: BS6.SI, U96.SI, Z74.SI - the harness will suggest some
-  - [US] PLTR: price file ends 2026-12-22, misses the US session of 2026-12-23 after 2 re-pull(s) - the harness will mark that session as not in the data
-  - [US] SPCX: price file ends 2026-12-22, misses the US session of 2026-12-23 after 2 re-pull(s) - the harness will mark that session as not in the data
-  - [US] SPCX: only 134 daily bars (less than a year of history)
+  - [US] SPCX: only 136 daily bars (less than a year of history)
   - [US] SPCX: 5-year P/E range marked UNRELIABLE (covers only 7 months; high above 100 means earnings were near zero in part of the period)
   - [US] MRVL: 5-year P/E range marked UNRELIABLE (covers only 9 months)
   - [US] MU: 5-year P/E range marked UNRELIABLE (covers only 27 months; high is 26x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)
@@ -35,4 +32,4 @@ GAPS (27): expected, marked NOT RETRIEVED in the files
   - Singapore MAS core inflation: feed not yet connected; see the MAS core inflation page
   - Singapore real GDP growth: feed not yet connected; see SingStat GDP releases
   - Singapore manufacturing PMI (SIPMM): published as a press release, not a data feed
-  - News: 1709 items have no summary (paywall or site blocks automated visits)
+  - News: 1628 items have no summary (paywall or site blocks automated visits)

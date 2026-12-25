@@ -1,16 +1,15 @@
 Run the Individual Stock Harness v3.4 (saved in this chat or project) on the inputs below. If the harness is not saved here, paste the harness first, then these inputs.
 
-=== RUN INPUTS for the Individual Stock Harness v3.4 - from the user's own GitHub pipeline (fran8c/stock-data), run 2026-12-24 12:33 SGT ===
-as of: 2026-12-23
+=== RUN INPUTS for the Individual Stock Harness v3.4 - from the user's own GitHub pipeline (fran8c/stock-data), run 2026-12-25 08:41 SGT ===
+as of: 2026-12-24
 ticker: NVDA on NASDAQ
 mode: A
 depth: STANDARD
 output: STANDARD
-last_results_date: 2026-11-17 (source: Yahoo Finance via yfinance, https://finance.yahoo.com/quote/NVDA/, retrieved 2026-12-24)
+last_results_date: 2026-11-17 (source: Yahoo Finance via yfinance, https://finance.yahoo.com/quote/NVDA/, retrieved 2026-12-25)
 
 raw_market_data (NVDA, 251 daily bars from Yahoo Finance via the pipeline; Close is the real close, not adjusted):
 Date,Open,High,Low,Close,Volume
-2025-12-24,187.94,188.91,186.59,188.61,65528500
 2025-12-26,189.92,192.69,188.0,190.53,139740300
 2025-12-29,187.71,188.76,185.91,188.22,120006100
 2025-12-30,188.24,188.99,186.93,187.54,97687300
@@ -260,11 +259,11 @@ Date,Open,High,Low,Close,Volume
 2026-12-18,137.69,141.72,134.57,141.22,380771500
 2026-12-21,145.02,145.93,140.19,141.44,239648200
 2026-12-22,134.9,136.45,133.89,134.93,206874000
-2026-12-23,133.91,141.33,133.61,140.81,198289500
+2026-12-23,133.91,141.33,133.61,140.81,200314100
+2026-12-24,140.03,143.5684,139.885,141.83,116821516
 
 benchmark_data (S&P 500, ^GSPC, last 90 daily closes, Yahoo Finance via the pipeline):
 Date,Close
-2026-08-18,7691.7598
 2026-08-19,7707.98
 2026-08-20,7641.1602
 2026-08-21,7674.3701
@@ -354,10 +353,10 @@ Date,Close
 2026-12-21,7349.1602
 2026-12-22,7318.0698
 2026-12-23,7378.4399
+2026-12-24,7430.9302
 
 benchmark_data (Nasdaq Composite, ^IXIC, last 90 daily closes, Yahoo Finance via the pipeline):
 Date,Close
-2026-08-18,26289.7109
 2026-08-19,26331.0898
 2026-08-20,26067.1699
 2026-08-21,26180.4609
@@ -446,11 +445,11 @@ Date,Close
 2026-12-18,24888.1797
 2026-12-21,25017.2793
 2026-12-22,24745.9805
-2026-12-23,25028.9629
+2026-12-23,25028.9609
+2026-12-24,25187.1504
 
 benchmark_data (Dow Jones Industrial Average, ^DJI, last 90 daily closes, Yahoo Finance via the pipeline):
 Date,Close
-2026-08-18,53343.3984
 2026-08-19,53463.0508
 2026-08-20,52759.2109
 2026-08-21,53277.0117
@@ -539,11 +538,11 @@ Date,Close
 2026-12-18,49574.6289
 2026-12-21,49799.8281
 2026-12-22,49781.2305
-2026-12-23,50106.5
+2026-12-23,50106.4609
+2026-12-24,50539.1484
 
 peer_data (AMD, AMD, last 90 daily closes, Yahoo Finance via the pipeline):
 Date,Close
-2026-08-18,484.39
 2026-08-19,466.42
 2026-08-20,469.46
 2026-08-21,473.25
@@ -633,10 +632,10 @@ Date,Close
 2026-12-21,504.94
 2026-12-22,475.64
 2026-12-23,487.62
+2026-12-24,481.1
 
 peer_data (AVGO, AVGO, last 90 daily closes, Yahoo Finance via the pipeline):
 Date,Close
-2026-08-18,380.0
 2026-08-19,362.48
 2026-08-20,364.03
 2026-08-21,368.45
@@ -726,6 +725,7 @@ Date,Close
 2026-12-21,399.79
 2026-12-22,388.94
 2026-12-23,399.65
+2026-12-24,398.38
 
 corporate_actions (dividends and splits, last 12 months, Yahoo Finance via the pipeline):
 Date,Type,Amount
@@ -736,26 +736,24 @@ Date,Type,Amount
 
 holidays (US closures and early closes from the last bar to 3 weeks later, from the pipeline's holidays.txt; source: NYSE holiday calendar):
 Date,Type,Name
-2026-12-24,EARLY CLOSE,Christmas Eve
 2026-12-25,CLOSED,Christmas Day
 2027-01-01,CLOSED,New Year's Day
 
 overnight_snapshot (latest extended-hours trade after the regular-session close; context only, never a daily bar):
-Price: 139.545 | Time: 2026-12-23 19:55 ET | Session: AFTER-HOURS | Regular close: 16:00 ET | Volume since close: not available | Source: Yahoo Finance 5-minute bars with extended hours (prepost=True), via the pipeline
+Price: 140.86 | Time: 2026-12-24 16:55 ET | Session: AFTER-HOURS | Regular close: 13:00 ET (half day) | Volume since close: 5,347,373 | Source: Yahoo Finance 5-minute bars with extended hours (prepost=True), via the pipeline
 
 github_ledger:
 INDICATOR LEDGER - NVDA (US, USD) - official figures computed by the pipeline
-as of 2026-12-24 | last bar 2026-12-23 | expected session 2026-12-23 | bars used 1254 | excluded none
-comparator ^GSPC ends 2026-12-23 (same as stock)
-comparator ^IXIC ends 2026-12-23 (same as stock)
-comparator ^DJI ends 2026-12-23 (same as stock)
-comparator AMD ends 2026-12-23 (same as stock)
-comparator AVGO ends 2026-12-23 (same as stock)
+as of 2026-12-25 | last bar 2026-12-24 | expected session 2026-12-24 | bars used 1255 | excluded none
+comparator ^GSPC ends 2026-12-24 (same as stock)
+comparator ^IXIC ends 2026-12-24 (same as stock)
+comparator ^DJI ends 2026-12-24 (same as stock)
+comparator AMD ends 2026-12-24 (same as stock)
+comparator AVGO ends 2026-12-24 (same as stock)
 ex-dates in last 60 days: 2026-12-02 0.25
 
 --- LAST 10 BARS ---
       date     open     high      low    close         volume  avg_vol20_prior     clv       vol_delta  chg_raw_pct  chg_pct  gap_pct  vol_ratio
-2026-12-10 130.7400 132.8900 125.0800 125.5700 269026700.0000   369560315.0000 -0.8745 -235269188.3483      -5.4585  -5.4585  -1.5660     0.7280
 2026-12-11 125.3500 128.9200 123.8800 127.5300 273610100.0000   366050910.0000  0.4484  122690243.2540       1.5609   1.5609  -0.1752     0.7475
 2026-12-14 127.3100 129.6700 123.5400 123.6200 213261600.0000   342346035.0000 -0.9739 -207695228.7113      -3.0659  -3.0659  -0.1725     0.6229
 2026-12-15 123.1400 123.5700 119.1100 119.2200 303972000.0000   334719285.0000 -0.9507 -288977865.4709      -3.5593  -3.5593  -0.3883     0.9081
@@ -764,40 +762,41 @@ ex-dates in last 60 days: 2026-12-02 0.25
 2026-12-18 137.6900 141.7200 134.5700 141.2200 380771500.0000   330574745.0000  0.8601  327516744.7552       2.5042   2.5042  -0.0581     1.1518
 2026-12-21 145.0200 145.9300 140.1900 141.4400 239648200.0000   333466315.0000 -0.5645 -135271806.2718       0.1558   0.1558   2.6908     0.7187
 2026-12-22 134.9000 136.4500 133.8900 134.9300 206874000.0000   313777805.0000 -0.1875  -38788875.0000      -4.6027  -4.6027  -4.6239     0.6593
-2026-12-23 133.9100 141.3300 133.6100 140.8100 198289500.0000   284991840.0000  0.8653  171576924.8705       4.3578   4.3578  -0.7559     0.6958
-CVD10=235,751,022
-VWAP10 = 131.3111; Close vs VWAP 7.23%
-Volume ratio = 198,289,500 / 284,991,840.0 = 0.6958
-UDVR10 (adjusted classification): up 6 vol 1,796,055,100 | down 4 vol 993,134,300 | ratio 1.8085 buying-dominated
-VT5/20 = 0.8623 quieter than usual; 5-bar chg raw 14.2197% adj 14.2197%
-ATR14 (Wilder) = 8.9718; last 14 TR: 14.06, 12.27, 4.18, 5.63, 7.81, 5.04, 6.13, 4.51, 6.19, 15.18, 7.15, 5.74, 7.55, 7.72
-ATR14 one-step check: previous ATR14 9.0681; latest TR = max(H-L, |H-prevC|, |L-prevC|) = 7.7200; (13 x 9.0681 + 7.7200) / 14 = 8.9718
-Expected 5-day range = 140.8100 +/- 8.9718*2.236 = 120.7489 - 160.8711
-MACD=-8.7407 Signal=-12.0066 Hist=3.2659; prev hist 2.9240 
-Momentum proxy (substitute only): SMA20 137.9525 -> bullish
-10-bar change raw 6.0157% adj 6.0157%; Divergence: None
-Tenkan=132.0900 Kijun=144.8750 SpanA=183.3125 SpanB=196.0850 | Kumo Below | TK Bearish | Chikou Bearish Unobstructed | score -3 -> Strong Bearish
-Darvas: ceiling 243.3700 on 2026-10-06, floor 229.1100, status Breakdown Below, age 55 bars; crossing day 2026-10-12 (51 bars ago) vol ratio 0.6494 fakeout / liquidity-trap risk
-RS20: stock 20-bar change raw -9.3770% adj -9.2161%
-  ^GSPC: 2.4628% ; RS20 = -11.6789 pts lagging  [^GSPC to 2026-12-23]
-  ^IXIC: 5.4582% ; RS20 = -14.6743 pts lagging  [^IXIC to 2026-12-23]
-  ^DJI: 0.1755% ; RS20 = -9.3917 pts lagging  [^DJI to 2026-12-23]
-  AMD: 17.9907% ; RS20 = -27.2068 pts lagging  [AMD to 2026-12-23]
-  AVGO: 32.7388% ; RS20 = -41.9549 pts lagging  [AVGO to 2026-12-23]
-52w: high 243.3700 (2026-10-06) low 118.2500 (2026-12-16); from high -42.1416% from low 19.0782% (bars in window 251)
+2026-12-23 133.9100 141.3300 133.6100 140.8100 200314100.0000   284991840.0000  0.8653  173328780.8290       4.3578   4.3578  -0.7559     0.7029
+2026-12-24 140.0300 143.5684 139.8850 141.8300 116821516.0000   275696365.0000  0.0561    6552458.3824       0.7244   0.7244  -0.5539     0.4237
+CVD10=479,324,525
+VWAP10 = 132.1325; Close vs VWAP 7.34%
+Volume ratio = 116,821,516 / 275,696,365.0 = 0.4237
+UDVR10 (adjusted classification): up 7 vol 1,914,901,216 | down 3 vol 724,107,600 | ratio 2.6445 buying-dominated
+VT5/20 = 0.6924 quieter than usual; 5-bar chg raw 2.9469% adj 2.9469%
+ATR14 (Wilder) = 8.5941; last 14 TR: 12.27, 4.18, 5.63, 7.81, 5.04, 6.13, 4.51, 6.19, 15.18, 7.15, 5.74, 7.55, 7.72, 3.68
+ATR14 one-step check: previous ATR14 8.9718; latest TR = max(H-L, |H-prevC|, |L-prevC|) = 3.6834; (13 x 8.9718 + 3.6834) / 14 = 8.5941
+Expected 5-day range = 141.8300 +/- 8.5941*2.236 = 122.6136 - 161.0464
+MACD=-7.6523 Signal=-11.1357 Hist=3.4835; prev hist 3.2659 
+Momentum proxy (substitute only): SMA20 137.5790 -> bullish
+10-bar change raw 12.9490% adj 12.9490%; Divergence: None
+Tenkan=132.0900 Kijun=144.8750 SpanA=180.6225 SpanB=196.0850 | Kumo Below | TK Bearish | Chikou Bearish Unobstructed | score -3 -> Strong Bearish
+Darvas: ceiling 243.3700 on 2026-10-06, floor 229.1100, status Breakdown Below, age 56 bars; crossing day 2026-10-12 (52 bars ago) vol ratio 0.6494 fakeout / liquidity-trap risk
+RS20: stock 20-bar change raw -5.0033% adj -4.8359%
+  ^GSPC: 3.4548% ; RS20 = -8.2907 pts lagging  [^GSPC to 2026-12-24]
+  ^IXIC: 6.7895% ; RS20 = -11.6254 pts lagging  [^IXIC to 2026-12-24]
+  ^DJI: 0.7098% ; RS20 = -5.5457 pts lagging  [^DJI to 2026-12-24]
+  AMD: 18.4888% ; RS20 = -23.3247 pts lagging  [AMD to 2026-12-24]
+  AVGO: 32.4137% ; RS20 = -37.2496 pts lagging  [AVGO to 2026-12-24]
+52w: high 243.3700 (2026-10-06) low 118.2500 (2026-12-16); from high -41.7225% from low 19.9408% (bars in window 251)
 20-bar HH 159.9800 LL 118.2500; 60-bar HH 243.3700 LL 118.2500; 120-bar HH 243.3700 LL 118.2500
-Levels above: Kijun 144.8750 (+2.89%) | 20-bar high 159.9800 (+13.61%) | Kumo bottom 183.3125 (+30.18%)
-Levels below: Tenkan 132.0900 (-6.19%) | VWAP10 131.3111 (-6.75%) | 20-bar low / 60-bar low / 120-bar low / 52-week low 118.2500 (-16.02%)
+Levels above: Kijun 144.8750 (+2.15%) | 20-bar high 159.9800 (+12.80%) | Kumo bottom 180.6225 (+27.35%)
+Levels below: VWAP10 132.1325 (-6.84%) | Tenkan 132.0900 (-6.87%) | 20-bar low / 60-bar low / 120-bar low / 52-week low 118.2500 (-16.63%)
 Signals: VWAP 1 Ichimoku -1 MACD 1 CVD 1 -> LEAN BULLISH (3 bull / 1 bear of 4); Volume Confirmation NEUTRAL; final LEAN BULLISH
 Calibration (past year): 5d 200/246 = 81.3008% ; 10d 205/241 = 85.0622%
-Outlook: start day 2026-12-24; missing sessions after last bar none; closures ['2026-12-25', '2027-01-01']; early closes ['2026-12-24']
-  Week 1 (to 2026-12-25) d=0.5: 140.8100 +/- 8.9718*0.707 -> 134.4669 - 147.1531
-  Week 2 cumulative (to 2027-01-01) d=4.5: 140.8100 +/- 8.9718*2.121 -> 121.7807 - 159.8393
+Outlook: start day 2026-12-28; missing sessions after last bar none; closures ['2027-01-01']; early closes none
+  Week 1 (to 2027-01-01) d=4.0: 141.8300 +/- 8.5941*2.0 -> 124.6418 - 159.0182
+  Week 2 cumulative (to 2027-01-08) d=9.0: 141.8300 +/- 8.5941*3.0 -> 116.0477 - 167.6123
 
 --- SCORES (statistics only, not advice: the readings behind the harness's pillars) ---
 Microstructure: BULLISH (3 bullish / 0 bearish of 4) - close vs VWAP10 bullish, CVD10 bullish, UDVR10 bullish, divergence/volume trend neutral
-Momentum: MIXED (1 bullish / 2 bearish of 3) - Ichimoku bearish, MACD bullish, RS20 bearish (-11.68 pts vs main benchmark)
-Structure: Darvas Breakdown Below; nearest support -6.19% (0.97 ATRs); nearest resistance +2.89% (0.45 ATRs)
+Momentum: MIXED (1 bullish / 2 bearish of 3) - Ichimoku bearish, MACD bullish, RS20 bearish (-8.29 pts vs main benchmark)
+Structure: Darvas Breakdown Below; nearest support -6.84% (1.13 ATRs); nearest resistance +2.15% (0.35 ATRs)
 Broker rating changes, last 14 days: 0 upgrade(s), 1 downgrade(s)
   2026-12-23 downgrade: S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny
 
@@ -805,31 +804,29 @@ Broker rating changes, last 14 days: 0 upgrade(s), 1 downgrade(s)
 Week 2026-11-30 bars 5: O 147.32 C 138.81 H 159.98 L 136.51 prevC 150.49 chg raw -7.7613% adj -7.5952% up 2 dn 3 volx 0.7484 CVD 236,152,738 UD 0.6308 pos 0.0980 standout 2026-12-04 V 345,830,900 chg -7.8103% CLV -0.0150
 Week 2026-12-07 bars 5: O 129.68 C 127.53 H 134.39 L 123.88 prevC 138.81 chg raw -8.1262% adj -8.1262% up 2 dn 3 volx 0.7234 CVD 52,764,878 UD 0.6587 pos 0.3473 standout 2026-12-07 V 330,417,400 chg -5.7200% CLV 0.4628
 Week 2026-12-14 bars 5: O 127.31 C 141.22 H 141.72 L 118.25 prevC 127.53 chg raw 10.7347% adj 10.7347% up 3 dn 2 volx 0.9357 CVD 350,813,724 UD 2.0967 pos 0.9787 standout 2026-12-17 V 390,900,900 chg 11.7537% CLV 0.8298
-Week 2026-12-21 bars 3 (incomplete): O 145.02 C 140.81 H 145.93 L 133.61 prevC 141.22 chg raw -0.2903% adj -0.2903% up 2 dn 1 volx 0.6446 CVD -2,483,756 UD 2.1169 pos 0.5844 standout 2026-12-21 V 239,648,200 chg 0.1558% CLV -0.5645
+Week 2026-12-21 bars 4 (incomplete): O 145.02 C 141.83 H 145.93 L 133.61 prevC 141.22 chg raw 0.4320% adj 0.4320% up 3 dn 1 volx 0.5725 CVD 5,820,558 UD 2.6914 pos 0.6672 standout 2026-12-21 V 239,648,200 chg 0.1558% CLV -0.5645
 
 news_payload:
-NEWS PACK - from the user's own GitHub pipeline (fran8c/stock-data), run 2026-12-24 12:33 SGT. Collected by keyword rules from news feeds (Google News, Bing News, Yahoo Finance): every item is a candidate to check under news_rules D to I.
+NEWS PACK - from the user's own GitHub pipeline (fran8c/stock-data), run 2026-12-25 08:41 SGT. Collected by keyword rules from news feeds (Google News, Bing News, Yahoo Finance): every item is a candidate to check under news_rules D to I.
 Company: Nvidia (NVDA on NASDAQ; US) | sector words searched: semiconductor stocks | peers: AMD, Broadcom | home index: S&P 500 | region: US/global
-Window: 2026-12-07 to 2026-12-23
+Window: 2026-12-07 to 2026-12-24
 SEARCH LOG
-COMPANY | Google News: "Nvidia" (daily, last 30 days kept) | 415 | 219
-COMPANY | Bing News, 3 queries: "Nvidia"; "Nvidia" shares OR stock; "Nvidia" results OR earnings OR dividend OR guidance (daily, counts combined) | 234 | 118
-COMPANY | Yahoo Finance news feed for NVDA (daily) | 242 | 132
-COMPANY | C5: "Nvidia" results date OR ex-dividend date 2026 | 25 | 22
+COMPANY | Google News: "Nvidia" (daily, last 30 days kept) | 382 | 234
+COMPANY | Bing News, 3 queries: "Nvidia"; "Nvidia" shares OR stock; "Nvidia" results OR earnings OR dividend OR guidance (daily, counts combined) | 225 | 129
+COMPANY | Yahoo Finance news feed for NVDA (daily) | 242 | 145
+COMPANY | C5: "Nvidia" results date OR ex-dividend date 2026 | 25 | 24
 SECTOR | S1: semiconductor stocks news December 2026 | 25 | 24
-SECTOR | S2: AMD Broadcom Nvidia shares December 2026 | 25 | 21
-COUNTRY/MACRO | K1: US stock market S&P 500 23 December 2026 | 25 | 13
-COUNTRY/MACRO | K2: US Federal Reserve OR economy OR inflation December 2026 | 25 | 19
+SECTOR | S2: AMD Broadcom Nvidia shares December 2026 | 25 | 25
+COUNTRY/MACRO | K1: US stock market S&P 500 24 December 2026 | 25 | 12
+COUNTRY/MACRO | K2: US Federal Reserve OR economy OR inflation December 2026 | 25 | 24
 COUNTRY/MACRO | K3: Federal Reserve next policy meeting date 2026 | 25 | 25
-COUNTRY/MACRO | K3: US GDP release date 2026 | 25 | 17
-GLOBAL/REGIONAL | G1: global markets central banks oil December 2026 | 25 | 22
-GLOBAL/REGIONAL | G2: Wall Street markets 23 December 2026 | 25 | 3
+COUNTRY/MACRO | K3: US GDP release date 2026 | 25 | 25
+GLOBAL/REGIONAL | G1: global markets central banks oil December 2026 | 25 | 25
+GLOBAL/REGIONAL | G2: Wall Street markets 24 December 2026 | 25 | 10
 DATE-SPECIFIC | D 2026-12-17: "Nvidia" OR "S&P 500" 17 December 2026 | 25 | 25
 DATE-SPECIFIC | D 2026-12-07: "Nvidia" OR "S&P 500" 7 December 2026 | 25 | 25
 DATE-SPECIFIC | D 2026-12-10: "Nvidia" OR "S&P 500" 10 December 2026 | 25 | 25
 ITEMS
-COMPANY | 2026-12-09 | Nvidia faces class-action lawsuit from shareholders | Yahoo | https://www.yahoo.com/news/videos/nvidia-faces-class-action-lawsuit-062144890.html | SINGLE-SOURCE | NEW/RECYCLED not checked | REGULATORY / LEGAL; reaction day 2026-12-09: chg +2.28%, gap +0.08%, vol 0.73x BIG MOVE; The legal fallout continues over Nvidia's decision to reinstate CEO Jensen Huang following his affair with an alleged Chinese spy. Stock in the tech company has fallen more than 45% since October. | none stated
-COMPANY | 2026-12-09 | Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia | Yahoo Finance | https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html | SINGLE-SOURCE | NEW/RECYCLED not checked | REGULATORY / LEGAL; reaction day 2026-12-09: chg +2.28%, gap +0.08%, vol 0.73x BIG MOVE; Three bills seeking to regulate AI chip exports were included in the final text of Washington's annual defense bill. | none stated
 COMPANY | 2026-12-10 | Nvidia 10-Q gives heads-up that Huang investigations are just getting started | Barron's on MSN | https://www.msn.com/en-us/news/other/nvidia-10-q-gives-heads-up-that-huang-investigations-are-just-getting-started/ar-AA2jdG55 | SINGLE-SOURCE | NEW/RECYCLED not checked | REGULATORY / LEGAL; reaction day 2026-12-10: chg -5.46%, gap -1.57%, vol 0.73x BIG MOVE; The chip maker also said in its delayed 10-Q that Huang took a pay cut when he returned. | none stated
 COMPANY | 2026-12-10 | Nvidia CEO Jensen Huang is returning to Capitol Hill as probes into AI chip sales deepen | Associated Press News | https://apnews.com/article/nvidia-jensen-huang-congress-china-80e060ae08258803638e588ab1c1a921 | SINGLE-SOURCE | NEW/RECYCLED not checked | REGULATORY / LEGAL; reaction day 2026-12-10: chg -5.46%, gap -1.57%, vol 0.73x BIG MOVE; Nvidia’s embattled CEO Jensen Huang is expected back on Capitol Hill for a classified interview as lawmakers probe the national security risks of his company’s chips making their way to China. | none stated
 COMPANY | 2026-12-15 | EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say | Reuters | https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5 | CORROBORATED | NEW/RECYCLED not checked | REGULATORY / LEGAL; reaction day 2026-12-15: chg -3.56%, gap -0.39%, vol 0.91x BIG MOVE; headline only (no summary in the feed; open the link before relying on it) | none stated
@@ -838,39 +835,41 @@ COMPANY | 2026-12-17 | New York Attorney General Letitia James investigating Nvi
 COMPANY | 2026-12-17 | Live coverage: Commerce Secretary Lutnick defends Nvidia's Jensen Huang in Senate hearing, then says he should be investigated | The Washington Post on MSN | https://www.msn.com/en-us/news/other/live-coverage-defiant-commerce-secretary-lutnick-defends-nvidias-jensen-huang-in-combative-senate-hearing/ar-AA2jMRM9 | SINGLE-SOURCE | NEW/RECYCLED not checked | REGULATORY / LEGAL; reaction day 2026-12-17: chg +11.75%, gap +5.78%, vol 1.19x BIG MOVE; Trump's Commerce Secretary Howard Lutnick faces the Senate Banking Committee in a hearing over Nvidia chip exports, following Jensen Huang's testimony in early December. | none stated
 COMPANY | 2026-12-18 | Sen. Banks calls for Department of Justice to investigate Nvidia CEO Jensen Huang | Yahoo Finance | https://finance.yahoo.com/technology/article/sen-banks-calls-for-department-of-justice-to-investigate-nvidia-ceo-jensen-huang-181551756.html | SINGLE-SOURCE | NEW/RECYCLED not checked | REGULATORY / LEGAL; reaction day 2026-12-18: chg +2.50%, gap -0.06%, vol 1.15x BIG MOVE; Sen. Jim Banks called for the Justice Department to investigate Nvidia CEO Jensen Huang on Thursday. | none stated
 COMPANY | 2026-12-19 | New details emerge about Trump administration’s role in Nvidia CEO’s reinstatement | ms | https://www.ms.now/news/nvidia-letter-new-details-trump-administrations-role-jensen-huang-reinstatement | SINGLE-SOURCE | NEW/RECYCLED not checked | MANAGEMENT; reaction day 2026-12-21: chg +0.16%, gap +2.69%, vol 0.72x BIG MOVE; A letter obtained by MS NOW reveals that Vice President JD Vance’s national security adviser told Nvidia’s board representatives that Jensen Huang’s return posed no national security risk. | none stated
+COMPANY | 2026-12-19 | Jensen Huang Isn’t the Only Problem For Nvidia Right Now. Here’s the Bigger Risk to Its 2027 Financial Results. | The Motley Fool | https://www.fool.com/investing/2026/12/19/jensen-huang-isnt-the-only-problem-for-nvidia-right-now-here-s-the-bigger-risk-to-its-2027-financial-results/ | SINGLE-SOURCE | NEW/RECYCLED not checked | RESULTS; reaction day 2026-12-21: chg +0.16%, gap +2.69%, vol 0.72x BIG MOVE; Nvidia stock currently trades at around 13 times forward earnings estimates and less than 8 times analysts' fiscal 2028 earnings estimates. That suggests the market is already pricing in a massive ... | none stated
+COMPANY | 2026-12-19 | Nvidia board says it spoke to Clayton and Bessent after Huang resigned | ABC News on MSN | https://www.msn.com/en-us/news/other/nvidia-board-says-it-spoke-to-clayton-and-bessent-after-huang-resigned/ar-AA2jUuRn | SINGLE-SOURCE | NEW/RECYCLED not checked | MANAGEMENT; reaction day 2026-12-21: chg +0.16%, gap +2.69%, vol 0.72x BIG MOVE; The board doesn't mention Trump, who said he "made the deal" to reinstate Huang. | none stated
 COMPANY | 2026-12-21 | Singapore launches new probe into Megaspeed, company at center of Nvidia scandal | NBC News | https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaHFwMFdoRS1rR2xSX280bkk5Unp2THE0NmRnRGJmR2ktbkhPOERoeHFWZjJQbmNBWU5jU1JaYmF1NFZNQUlMeHlVLUoxNkdrZm9KQnUySzBUYWZab1Nsdjd1NmEzQ1FDSjhaLW4ta0E4OXFiaFZQVjNxN0NkeUNfZGt5R3NIVzEwTzB4TUE0M0t2YWN3QU91LUNJLTdtNEhiNllsR1M0M1A4NlJ3eEE3dU1FbEphSHE4a3YxR0o0M0Z5bTg?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | REGULATORY / LEGAL; reaction day 2026-12-21: chg +0.16%, gap +2.69%, vol 0.72x BIG MOVE; headline only (no summary in the feed; open the link before relying on it) | none stated
 COMPANY | 2026-12-22 | US Congress passes AI chip export restrictions in wake of Nvidia scandal | BBC | https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5 | CORROBORATED | NEW/RECYCLED not checked | REGULATORY / LEGAL; reaction day 2026-12-22: chg -4.60%, gap -4.62%, vol 0.66x BIG MOVE; headline only (no summary in the feed; open the link before relying on it) | none stated
 COMPANY | 2026-12-22 | Nvidia Stock Faces Another Test as Senate Passes Chip Export Curbs | Barron's | https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | REGULATORY / LEGAL; reaction day 2026-12-22: chg -4.60%, gap -4.62%, vol 0.66x BIG MOVE; headline only (no summary in the feed; open the link before relying on it) | none stated
 COMPANY | 2026-12-23 | S&P's credit downgrade of Nvidia should not be ignored | Yahoo Finance Video | https://finance.yahoo.com/video/sps-credit-downgrade-of-nvidia-should-not-be-ignored-145316753.html | SINGLE-SOURCE | NEW/RECYCLED not checked | RATING CHANGE; reaction day 2026-12-23: chg +4.36%, gap -0.76%, vol 0.70x BIG MOVE; Yahoo Finance Executive Editor Brian Sozzi discusses S&amp;P Global (SPGI) cutting Nvidia's (NVDA) credit rating from AA to AA- with a negative outlook, citing management oversight, internal controls, and unresolved investigations. | none stated
 COMPANY | 2026-12-23 | S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny | Reuters | https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | RATING CHANGE; reaction day 2026-12-23: chg +4.36%, gap -0.76%, vol 0.70x BIG MOVE; headline only (no summary in the feed; open the link before relying on it) | none stated
 COMPANY | 2026-12-23 | Apple Has Left Nvidia Behind in 2026. Is the AI King Losing Its Crown? | 24/7 Wall St. | https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzU5TjZMU1AtamtBa0N5QjQ5SnRISjZrd1Z2bTRuY0phSTVncGJYVi00WlVHLW5TUzdCWl9YTnpLdDJPRXdsNFBrN0oyblRxSlpqMVUtblZqX1FvNnVoa3ZEMzgyc1BXcnctTXZTYm5jY080Qy1rbENhdHJkVlNCb3hhWENRRWhaaEdkUjlDaEJYRzU4S1c4V3kybG5aenNSOHc5enRoajJubk1fMUNBdXZB?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COMPANY | 2026-12-23 | SLB Announces Date for Fourth-Quarter and Full-Year 2026 Results Conference Call | Yahoo Finance | https://news.google.com/rss/articles/CBMilAFBVV95cUxNX0tCckRRYVhYMFdWY2llaG81QjA0RExfLVB0aWRsWlJyckREc0J4Q3lmWWdSTndNWXllZERod3RLYk10WUFObWFtMkl3MHFLZUM5STJuR095LWlKWF84TkFMam9sRl9kVU5XdGtRbFNVNFJMWE04SWFPcXhVV2t0V21XN1haR2FNcDl2cXdvazV3ZGVH?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
 COMPANY | 2026-12-23 | AMD Could Win Big Even if It Never Becomes the Next Nvidia | 24/7 Wall St. | https://news.google.com/rss/articles/CBMipAFBVV95cUxOVnhmS0NwSjhCZmo5MF9vU3FtYnE5VE1IVmFCUVBtc0psTnkwOGo4dzVQdVZ5NnBWeFdDaldFZkRGMDZPdndwWUtuSm5IQXpZdldaT0tFYTA0QzY5eUtrc0VvUkY2TUlFQk5mSmtEZ1VTcE9kNWRjTGtoYlR6VkM1TWEwanpzWmhaSXU0T09weFZBZkxNYjF6cDM5Z1d4blVod3RoSg?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
 COMPANY | 2026-12-23 | Magnificent Seven in 2026: Only Three of Seven Stocks Rose | Admirals | https://news.google.com/rss/articles/CBMilwFBVV95cUxQX2EyTjFSdTRld0p3ajZPMVNiRU5jbFJmdDZieHJtZExSbHl4aFZiTXBPek1KUmo5X1F5Zkd3VnhhalAySkRzSHYwcWNyT2xvMUJsOVNJbGF2V3ZzTmhNTk5ucXltUmE2b3RNeVVYX2dqOU9oZ1R5NzZrMldyaDNRU2VNVVQ0a24weWo3Tm5lUzNCTE9IOEZB?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COMPANY | 2026-12-23 | Will Trump Sign the Chip Export Bill by 1 January 2027? | Admirals | https://news.google.com/rss/articles/CBMiigFBVV95cUxNSFlhRHlSMzJSc1BYX0J3N1piSmxJbVFrdVoyUGhkcGJHLWVNem9NQVVXX3p2RWRJZWZTU3RzOGI3NUFVaUNvaF92akl0UlVrZXNCc3dKbG9zR2hNX1N5MkFvb29VM2FJcWROX1FhaVJhSFlpM3QtOGpCN1JJT2VaS1VxbW1RNkpQcFE?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
 COMPANY | 2026-12-23 | SpaceX May Buy $250 Billion in Nvidia Chips as Customer Concentration Risk Rises | TradingKey | https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZFVELVVIMEw2Z2ZhTFJnZFktbHNHc05OaUgzQmlmS1d4SW9aRF9SLUI3V05FU2loTGhvSFFNNGdSN3oxZUd5YmdHQ3I1ekh4ckZWNklZUDVhbFg5eEhrdzc1cndERk1rLXR4NDJyWXJnd3FqVlNiUWNRVkRqVEhNTVlOUjVIVVR1SFdqOTdwT1FQNTFkRnFLT2ZiU2ZyQzl2dXVwUEJBSzI1YkstR01pR2xZampnUU1OU1EwcE50R3FsZE8yUDVKZk81WDRLeGJyNlpV?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-SECTOR | 2026-12-23 | Stock Market News for Dec 23, 2026 | Nasdaq | https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZdnY1Y1Y5cWdJYTlvR3JzeWRyamZYX3lnenpWbDdSb3g4blVVcmh6SG9yMDJXMFBUWjFWMExEa0tPb1Jod2JJVlBFNjMyWkl6MEZENklLRlhFWHBpYTk3V3d2N0pVVTFtWU5XdG9R?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-SECTOR | 2026-12-23 | Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street | The Motley Fool | https://news.google.com/rss/articles/CBMi_wFBVV95cUxQc29UNWkwUGw1d2NLWGYtRUJ6X0w1MVkyeHEtbzRmOXA3MmcxUGl0MklDVFB2T18wdUNrZ1RqR3l1dER4RWkwbkJNdGlrbzJVR205cHF4dG9oeUp0QkVBcFY1X3EwYWhHMnhGU05rNW1XNjZpM0tFaXJuYVBJbXI0bmpxOHFrV3BlYUlEeVBnZ0RXNEU1RWNabUdKWVVMMXc0REswWVVLYk9ETWRBWTM1d2lHOFVJQXlIMVZMa3BPcWZvMzhfTlhZbV9QOTlLQ0F1UlZTcXFBSXlwVFJocW80Uy1qWkxDS3U2OUdUbUpWM0hHWVZEa1V0d1ZmaEozb3c?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-SECTOR | 2026-12-23 | Axcelis Technologies declines 8% amid broad pressure on semiconductor stocks (ACLS) | Seeking Alpha | https://news.google.com/rss/articles/CBMivgFBVV95cUxNRXZhcUluekN4TXQ4QmV0QlNzMDJJVUt3OW5uamw1NEtwQmxpUjREMzk3LVpJRDJ3SE5qVHVGQ01SbXd3b1oxendtdmJoRG9USHpnZmZPSW55LWRSUXVLTjI5a1haRFlCb3NZWDk4aC1LXzNDT21kUzExLXE4amUzOVBHREtuaFhNODZWYjZhbUpHRnJ6UFMyazQ3WFdGX2V0ejlqUDh0NVIwN0JCa2s3TEk0VEZ1ZGl1NlpZcVNB?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-SECTOR | 2026-12-23 | Wall Street Falls as Tech Stocks and Nvidia Slide | Eurasia Business News | https://news.google.com/rss/articles/CBMi5AFBVV95cUxOY29JWnEyMUd0d0FmSk1qcWdoLWlXcFBvNmwtYlJJQUpZb2RGdWdiczByRi1LR3FOX3FlMUdoN1FkTzNIc0pOTEV3d3dxSW8ySWpZMElVUzlzcUZGX1JJS2IzWVlIaDIteUkzSDFUTXdHMHRGY1c2WmFWU0ZlT1hKc1BocjE0TTc5Z2RLRGlfV1MwOWxZVmxIeVJIVGhreDMzeDRVMnNfT25KMWdfNWg3UzlTTmtTZTZTXzlBYUVVQlhiM1dsOENCcmlNeGpyU29IVmxadFlrR1NpejJ1Y1dEU3h0Tmc?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-SECTOR | 2026-12-23 | Evening digest: Chip curbs hit semiconductor stocks, Oil rises | Invezz | https://news.google.com/rss/articles/CBMioAFBVV95cUxPY1JkamtkdmZLaGZfT2p1eGZ5M2dXbklkVktNTm5rb05RbHZrQzB6V0xEU0swXzFWb0I3U0JfbXpGVkF4Z1h3dFpHbWlkX1JvN0FOTGNMV09wWnNma1BoSnYtTllWbmlWSndnWmF4MDNoNkRjWW52WnRvSmhhZ19XUkYwZFZveGpqZDd0TVpXU3NFSG5rZlR6d0o1S3loVVFV?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-SECTOR | 2026-12-23 | Nasdaq closes lower as US chip export controls hit Nvidia and AI stocks | Invezz | https://news.google.com/rss/articles/CBMirwFBVV95cUxOeTN6SFZZZWZpaWc3TVJfd3ZzX1d3b2dSMFFMMzd0b1VWa3U4S0tvY3ZHSVNyamtNODFVRXJpVE53N2hDYXdST2MyRzdIODNiSXhvZWlTR1lGMGV5djRqRUI5S0duVEZDMV9QaWFVcndUV1FLYm5TYzEweFNIVkh1X2VHVzdpOXNDeFA3d3IxT0pRbUlsS1ExMUlreWk4alZtVlRicFo0OVJiUm85Uk9N?oc=5 | CORROBORATED | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COUNTRY/MACRO | 2026-12-23 | Stocks: S&P 500 clings to Santa Rally despite tech stocks like Nvidia ruining the party | Fortune | https://news.google.com/rss/articles/CBMickFVX3lxTFBrVGpUMWQyVzhoWWk1WjJ1ZUZxZEl1eUc1b1A4Z1J3SFdCeGxjZHFEMnl1eUN1amlJTHVkR3F2ZnBCdmZSSGVTa2p5ckFSaXlpa3g3cFZhWFljUUFTQUpnRDA2Q0otU0ppVzJYbThocjJ6QQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COUNTRY/MACRO | 2026-12-23 | The S&P 500 Is Having a Rare Down December. History Says This Is What Happens in 2027. | The Motley Fool | https://news.google.com/rss/articles/CBMiowFBVV95cUxQNEFzX0N1SktmNXRFX1hIaWVUUHNiX1NXS0pmS2U0dW0teEhjZWRfTGp5Y3BLUkhZWF9vOGxseE9QQVNmOE50Q1BPVkY5UkNVTGJCMEtoV0xteEduNDIyZURsYWdNYTlQTU9zWmlEMTJQLVpMZ2dSTzlPOWJrQ3BSOVdhc0FQWWZlcVBxQTJfeGE1YkF5LVFibUNmckxnMy14ZG5R?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COUNTRY/MACRO | 2026-12-23 | This S&P 500 Stock Is Up 745% in 2026, and It Doesn't Make Chips | BeInCrypto | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tU18wR244Y2p4RTRGT3RVQ01Ya19HVGxrMTkzckdmSUhBUWNoWWtoZ2U5Qmg0MkJmVFpNUFBzWWdyUXFrWENsbUJnck5GdjMta2lkbVZ6eUtjYnhXSFNVWm8waw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COUNTRY/MACRO | 2026-12-23 | S&P 500 futures price on December 23, 2026 | Robinhood | https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRjdINS1UQnAwSUVxN3piRm56c1ZJRWlibzZKREMzRHE2S0oteE54NkpKaU44SER0Mkp0ckdFY2NLY2lpb1E1MVdJaWpCN2ttQkxpRlY4bm5oVVNRa0VFVTF4Y0hnZDVjQ0Z0aXpzTWhXakY2U1N2RGpuTl9tTVlEa01HbU9VQS1KSzVRaUx0LW5sc29ZeTVaVnQtcHFNc2NZOXNIZWJSWDRtZzcwYmJiNTN4THRvaWk3?oc=5 | CORROBORATED | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COUNTRY/MACRO | 2026-12-23 | Santa Claus rally: When does it happen, and should investors trade on it? | Yahoo Finance | https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV25KVnllR1B1UXBjbFF2OWJkYnpENDVrLWw1QVhCVXU1amd4cm5pb1h5N0JDX19YZ0FSdk9BeGRONVRtM3hvYW1seUdnMzRMNXVCeF9YcWxFYjBuODktc0V3ZGNVeW5KMmwzZzd0VkloNmtBRVJZS09QY2plbDhJVmhWTWFMZVlsYjZGdGVTUXUtNmhRRkF2WVgwMVRuLU5fUS1tM3VzR2p5OThwYjRfSnZZelpnOVdmQWxIV3lsM2pMWVZLTWNuTzdVanBNX1BBN1Q0UGJMeGl3WmEtSE5z?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-COUNTRY/MACRO | 2026-12-23 | US Stock Market Holiday for Christmas 2026; Nasdaq and NYSE to Observe Shortened Trading Session on December 24, No Trading on December 25 – Check Timings in India | Kotak Neo | https://news.google.com/rss/articles/CBMirgJBVV95cUxPdTZsWE5uV0NYRHEwVWVUNUhISnl6OS0xaFB4VzMtcVNFOVJvMTluWjg0VHdpUnNjM2UyNG5naldKQlBfNHEybGQtUTBRbFNYZDhYVkQ2eXNYcDFldVpLUTViRjlPOHl6WWIzMFJGMkstSHhSNXdaX0dXdnJjYzM3T1ZxR0hnbjhoNTF2RTBkT1dUbzZtZzVpN25JMHM4SVVxWHBoN051Wk1hVW9IbjdQajBLS1FPLUJpZjlLLW9PelNFZGc2TEt2LTFpdDVBOVVpWlBxWTQ2WmRJRm9MOEM1OFZTQVFiOHFxeENQQ1dJMlZfSE5YR3lLT0pWdUlVMGlVU0YtLXBfYjdKOExoenhxcWJEUjNmSlMwV0hNNW5tS25yb3ZZbUNXMGswXzNHZw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-GLOBAL/REGIONAL | 2026-12-21 | GLOBAL MARKETS CALL: Central Banks Split | Yardeni QuickTakes | https://news.google.com/rss/articles/CBMif0FVX3lxTFBpSExEV0F4Ti1GRktqUlNwYkFQRDU4ZzlBT1JaMU1wYlk2NHdOX292RHlwVzRWeEJkd3ZNNXRWSHRTdG1VaUtEeVNkc0otTzQxNlJ6a3FZamxRdHlEeTVJRjcxUmtObTNZSzUxNXpOcVpxaHRhNVpfVzNGZVFEQTA?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-GLOBAL/REGIONAL | 2026-12-22 | Oil holds above $90 as Iran tanker attacks spread, keeping global markets on edge | Daily Voice Of Asia | https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWRqMDZ0eFNWX05PcElvUEJ0M296WngtcU9jQVIya002T1dLQlppYUUyNjh6eVV5Q1FIRnozVk9Oc0lxOUo5ZUN3bDIweUt3VTNpTEljNnVZbEdJODkxYk1JSm13Wi1QQlVIZHpEVXNKMlgwMGhjNEF4ZHVOV0ZKWVE3dkZYbVdSR3BOUE9qY3RsV1ZOX0FzdjNvLU5sbllXZWxhRUJmUDFJUQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-GLOBAL/REGIONAL | 2026-12-22 | Share Market Today: Nifty 50, Bank Nifty / Dec 22, 2026 | Liquide Blog | https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWDltQ09DRi16eC1CSy1XVjdFTnZuejNXcWVid0ZCRVNxeUk3bFd1MkZsQzZBOEVIZ1QyR29lZ3NBXzJtTHJLZDY0VmF3NWo5T1VPdk5fUzN6Nk9kUndBUDRCWDhXY3lUN0dWRHVCR3FtbXZRQl9XbHRFSVltLWIxUnJYTVpwaWg2ZGtMQzlzcjNKcG9OODZQa3JON0dwVl9jeWhVbWY5UEJqalhYZjJtdEVtaHZXVHczM2dLZHhjSWVmU1R5eXNpMjJYZmIzT25WN2UzN2RGeUhqSXJRT0l2dlRmSQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-GLOBAL/REGIONAL | 2026-12-23 | Gold hits more than three-week low as energy-driven inflation fears lift yields | Reuters | https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-GLOBAL/REGIONAL | 2026-12-23 | How 2026 changed the markets: a year in review by Elev8 broker | FinanceFeeds | https://news.google.com/rss/articles/CBMidkFVX3lxTE92WHJWNlRmS1I1d1YtU3ZHdmVzUmU2Z3VGdkZMSG5SRkdXVXNzalJTVE9DZ3hzOW5fU0RxbkJ1LXBZbWVUZUF3VjRucmpGWXVwa3NrUGtTaTlwSWlFS1VzeE55eDR4SVNvVXVvTVJWaC1adnc2dXc?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
-GLOBAL/REGIONAL | 2026-12-23 | CAC 40 Forecast 2027: Can Paris Keep Up With Europe? | Admirals | https://news.google.com/rss/articles/CBMikgFBVV95cUxPR3ZGYnYtY3pWV3ZNNVlBdGo2d0FNYU5sRW1nMERkeWdzcHA5a0s2ZjhxY2FkWnM5eWdiX1pZRVR1QkdhOHVka0dsU1FfaVplb2RSRlJnUHd5cllNMEd5a3gwTFdJaTk0OGxPMEdQVFYzRU5zRmFaNjh1T193QVMxOXJYdzlVMjlsOXpDOU4tVk9FQQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COMPANY | 2026-12-24 | NVIDIA Corporation (NVDA) stock price, news, quote and history | Yahoo Finance UK | https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5 | CORROBORATED | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COMPANY | 2026-12-24 | Nvidia Earnings Date 2027: No Date Found Yet; What We Know | FourWeekMBA | https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kdFZ3QkJUblFtZzYzYnE0a3NOTVpRcGlmanZ5TC1ISDFpd1NYZDNrWVJaeW5kbHVXTnVOd3dpSjFlWW0yLThWTjgtTlBSNC1zVVhXeVRJNWc?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+SECTOR | 2026-12-24 | US AI Stocks Recover as Trade Tensions Ease and Santa Rally Hopes Lift Anthropic, Nvidia, and Other Tech Shares | Kotak Neo | https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWh0LVJrcGx4OWgzeThNRDJ1T0VtcWQwWGZ1ZndTX3RXMHQ4R0luVEZLZGRxVUp6enRYejJoNjVPR0g3WjdiMW5fQ0pOLVlaOGx0QUtZWmFpWE95N2JQLVVQZU5BMThoSVVCRzNtaFhhaml4aE1lbWNDQjhpaHppandTaWVkV1F5RS1vSGdEM1JibkZpblBrVDZIWFMyajJVNEFueXdxMkp4dTkzS0JUM0lUOUlia1FBQXdPTTljWWhjUVZ3WEktQXQtVTZTS0FLZXVEc25JSEk4VjVwOGNjMWxTNmFyX1VTMXc4?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+SECTOR | 2026-12-24 | Semiconductors need to rally for markets to sustain 2026 gains – Evercore’s Julian Emanuel (SP500) | Seeking Alpha | https://news.google.com/rss/articles/CBMixAFBVV95cUxQT0lueWNZcG1UZGhqN2EwR3FuTi1ocFRmV0dVWlY4NVROejNRUThyODk3ZVAxOGlpb3U1UTNWY2R4QjNJRDBIbS0tT2I3em1XNE5HRmdZQ1p1c25pT0dJS2dKMG93XzZmX3prUGxLcTg5MGx1bjFHTkVnZEhqVGwxc2NhMXNWaUNhd3Q3SmY1Q2lUR2lQVkpRbmtWSFNZYXdfdlpIMExfWVJwZl9TdkVYN01xWmh4WDhjUGkxN3YweWpKRlUy?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+SECTOR | 2026-12-24 | S&P 500 rises 0.40% to 7,378.44 while semiconductor index drops 2.91% | CEO Economy | https://news.google.com/rss/articles/CBMia0FVX3lxTE1IOV9ndFJQMVlCZDUtV1R5Vlh4UF9SLTFKaVVOWlNWX1NwOHh0WExhUkJkLWJtczhDTVdaQmgzZDhwLTVoRXpwb1ZyTDZPSDk5OUF1amk0NjljNEUtME82TkItMmo4Zk9ad2p3?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+SECTOR | 2026-12-24 | 24 December 2026: Semiconductors And Tech Are Ready To Regain Control (SPX) | Seeking Alpha | https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTTN5a09jV0NadWpVZVRLOXNtY2xYanJ3Ri1nTVhJWUNlTHZqaG1QN3prV04zTmRXLWJOMkxQWUxXdnA2b0F0eVUtNV9LMWRPRWg0c19KaVZOV2VqM0pGU21aX21CT3VDU3VpVDQyUWRtT3RGYTdNRmlxajd2REktOTFvYTJ0WVl0VHdYeUh2VVBHdlE1cUVWSlBXdDg0am1ldkpPQTV2aURzZDBFNjZ4VFlDcUl4NFJuLXdscTB5bHdMNDNuMl9fMVl5cHVXaGxZbHFVSENKaHZOMkJU?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+SECTOR | 2026-12-24 | Semco Technologies shares break through €42.15 resistance and gain 2% | Idéal Investisseur | https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMG0xc2xYcC16Y2p4RElST1R2cnR0RG95OV9FT0YzeVVhOUdNLWMwVGNuVGNSWVU0QVJtU0g5YTBQckRvbzQ2cU45RmVwRl9NRHJnd1c1b2o1d2dXSFpwazZCbnFGbl9qbHFUVnhDcXFuTjBLeUZOSXJmRUF0WWdXMnVqRzdJNjd6Z1JMX1dadl9sMGliWWk4VTE1R3lCc0M1ZktSVFUwbnFuaTJuUldkNUx0SUk4V1FqZmFqQ0h5eElGcmpkUkxFSw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+SECTOR | 2026-12-24 | Stock Market Today Update – December 23, 2026, 10:38 PM ET | www.stl.news | https://news.google.com/rss/articles/CBMigAFBVV95cUxNOW9ISXZDOExDckczR3hoV01ULUJLMFZNQllvSlliWDFCWGFSbnpDNE0zM05Xbmg3Njd5dDIyVF95ZU9HdmlqeENTLUltZ19nMzdBVHBHS1kyb3lIMm1fQ1V0SWppOTRoWlhKX05XX3paZFpnRGFlN3YxV2U2RGZxRw?oc=5 | CORROBORATED | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COUNTRY/MACRO | 2026-12-24 | US Stock Market Today: S&P 500 Futures Edge Up On Steady Core PCE And Fed Path | Yahoo Finance | https://news.google.com/rss/articles/CBMikgFBVV95cUxNaDhWcVBFLXd2bWhIN3ItYzdBTWxaS0V2eHJnVFZWdzdTUW42ZXFXc3lHeFBiSDVIUkNiZGNHZEJIZ2hIZ3p3WFhrc2tzUGw4enBxZWNPQnQ0emE1MkE3Tms2MVdUX2JsMVVoNkZvdFdWSUxxTExuQ2VKc3pPY3dwbWZ5b2QyMVJuakpOT19id2Y5dw?oc=5 | CORROBORATED | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COUNTRY/MACRO | 2026-12-24 | S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap | Bloomberg.com | https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COUNTRY/MACRO | 2026-12-24 | The S&P 500 Just Had Its Worst December Start Since 2018. History Says Here's What Tends to Happen in January. | The Motley Fool | https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQVBoUF9mdS1ZYzhXcHBOS1BHY283SlpSa19BUHVjTVRyaHhkVVpxUkhacjFWcC1LRlVBME85aDU1enVBR2tsQWpNQVZ3eTFjb2VUSlNsUHh1S3ZrLWhtLXY5T3ZQWkwybi1DaVRzODlieWRWNnZTRm5EOUpuNGhxQlRWUkcyeFJxSG8zaDR5MXBENFhzMlk1UmVzeHdyYndkYlY0aTA0ZnpOS25ROFE1RjdiNHdSX0lRRjcwbVJOV2hRSW5aTjNzNXVBQ1l2aUVBbXUwVDhDSUFRcDNSb1dtVm1uY3gtcVc2UEFR?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COUNTRY/MACRO | 2026-12-24 | Prediction: The S&P 500 Will End 2027 at This Level (Hint: AI Stocks Will Decide It) | The Motley Fool | https://news.google.com/rss/articles/CBMivwFBVV95cUxObXN6d05HQnNBT1dlSFB5eW9ISWxhcnVyQkxEQ2dsa1VXZzFVdG1VczM4SUNKbTBXbUFVbHRWazB0eEN3NXVZaS1hX3RvSEl0VXNta3dSUXNVeWltMWVoMGI0d1paTXpMbVgtaWdyS1ZqX0lMdTYtbUNWWWtiT3lGMEF1eEI2RUI5cU1SLU9VOWhXOUx2QW83Z3RPTG9Fb2k0YTd0YndmUHYyaFJDWnFjdEJ1UklUOVZOS3ZGTHE3VQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COUNTRY/MACRO | 2026-12-24 | The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors. | The Motley Fool | https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNzRMcWpIcTRVU1kyWEVTNjRQUnBLY2dQS2c2SHBaMTJZeEJBUFl6ZkgzTGctWnpGU2hVS1RqWkxpc1UyYW1rUkRMa19naml2WWhTU0M1STFVNlc1bFpvWlVpZVRNY01WLWpfT2JXdUtDTFUyenZwWlRnQVpfYTU2S0hwMFEwYklxdXNSODhhdDZzQ2M3eXZseUNFcWVnbDRsX1g5NEk4ZFJIOVlLeVY1SWZQQWNNLWVPaUpLNVU4ZjA?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+COUNTRY/MACRO | 2026-12-24 | Are U.S. markets open on Christmas Eve and Christmas? (SPY) | Seeking Alpha | https://news.google.com/rss/articles/CBMikgFBVV95cUxOcFRpdk1mMTdhTkdPSzV3dFYyYXNDM2R2cW02SUpWWkNwbGRSdnN6R1NxVWk2eHM4ZFd0Z1N6SFdGTUE3OXFvZmVzajR3ZVVoUkRzR0hMN3RmS2ZRWXFZeFB6R3dsU0h5bC1lMkdnbmVjMnhxSHJydnBncUVscGxHRzV2Z1A0QVpyOHpBNXVRZjEzZw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+GLOBAL/REGIONAL | 2026-12-23 | How 2026 changed the markets: a year in review by Elev8 broker | TradingView | https://news.google.com/rss/articles/CBMivgFBVV95cUxOLXhNalZ2RjE2YU9ZSHMwU0pXYVQtS3ZtOTlSRktSSE41anM3cHNTejFQM3VzNkdDV0hJSy13RFpxUXE1SmNkLTJWZFlEOV9Pb1d6b2laNklpOFh4MHBlbHVka0xKYy11dDRmeGc5ZXQ5MFB3ODB2YTIyZGtsenp4dGxabTFEcTJPbDBWNmQ4eHVNT09Na0tPTmFIM1dIQkhVYzNxY3dIQ0Y1US13R2RtSE9Ca1d2ampLZXFCOG93?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+GLOBAL/REGIONAL | 2026-12-23 | European stocks rise as banking, defence shares lead gains; oil prices ease | The Economic Times | https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSGpjUXBUS1NIaHNZTHhKYXRHZkpveGlnaDVZTmdmdXNtOTNfZmNOaWQ4U0laYlZsNThBVkxWUDJhRk05cnR3Vjl1UnM3aXpwemwyYktlUEw5YjA5UEpEVERwd0FxVlROX2JwLS0xOUsyWEtscXV6czZJM1JLOG5sZF9HbHJPN0dOWTBlZ3FUcDBNcnVoQ2NEeVJmNjdkZ2pwcXJnVHNyQVhEZWlpNjhpZXhzN1RYbXFraTBnRzlIVm80Y2J6ZXdzSHk4amtFdFUyVlJiTUM4cGFkcmFjNUwtUWxtVlbSAeoBQVVfeXFMUFBfY3FldmtFMWlmX2lUTkN2MkZ3RzdrcGFYNFlFdC1ROGN6UTVDb0hmb2oxbnlhbjJ4SFpSSWN0c2o0eTdVVUVVVG80S0J4SG1WUV9FLVRiaE4zekhLN3dNdFE5NUtvbmZIMGJ1RC03cG9YT3JEam1yallMLVMxOV9QZjR4M3I0LWVWTVB6MWN2ZXJ6VTZSWl83RndFTjEtWVliTjIwQkZ4MkZuRHczd1I3SXZqM2M1UFdqWG5WY2g5bTBVbm9GWFgydkZid0E2SldFaFNyVWUwZXhTTHRnNF9WZ0taMWlKcGhR?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+GLOBAL/REGIONAL | 2026-12-24 | Gold near one-month low as US rate-hike bets persist despite soft inflation data | Reuters | https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+GLOBAL/REGIONAL | 2026-12-24 | Global FX Summary: 3.8% PCE Keeps Fed Hawkish, WTI at $81 | FinanceFeeds | https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNWd6Zm4yWWVTS2pjUXQtYzdJSmlUcDJlYS1xYnNoMmNIa185TWtUTkdlcWJPZWYzNVoxbDZDbVVGcmU5cUFLazZVWWZ2aTF1djFOTm9VTDZGTUNpMGRzMUJQekI2RUpKTkxDSkIxaUNpaDVoeERXa3RhOHo1eDNYMzhSOXR4LTBTYm1xNklJdHNqbWFoV00teTE1ZWpzYUN2d1NJQU9UQ2xBTEw5QjMwRjlUdlppZDNRN2JXV2tBbEctOHdKMU9XeU5GekR3aVV3YlByd3FuWWpuZw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+GLOBAL/REGIONAL | 2026-12-24 | Market Movers blog: US markets begin fresh rally despite rise in inflation | Investment Week | https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
+GLOBAL/REGIONAL | 2026-12-24 | Reuters: Is China Considering a Rare Earth Export Ban? / 23 Dec 2026 | www.tmgm.com | https://news.google.com/rss/articles/CBMigAFBVV95cUxNR0x2bjR6Y2loM3dPSG1kSElvS3gyM2tlYjNZU1NsQ2VPLWFIcmZKQ1lCcnNiZTZEek5uQ09GQ2JHOTZFUFFfUXVzTlhZTEhfWTNPUkZqSENUY1Z2Q1lPNUc4U1Z5QkVnMWcxMmVieVNtT1RUa2tFTXZyVEpyWmw3cQ?oc=5 | SINGLE-SOURCE | NEW/RECYCLED not checked | headline only (no summary in the feed; open the link before relying on it) | none stated
 BACKGROUND (up to 2: dated up to 30 days before the window and still in force)
 none collected (the pipeline does not search for background items)
 CATALYSTS (future-dated events)
-2027-02-24 | results release (Yahoo date; estimated if the company has not confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/ | retrieved 2026-12-24
+2027-02-24 | results release (Yahoo date; estimated if the company has not confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/NVDA/ | retrieved 2026-12-25
 NOT FOUND
 none
 
