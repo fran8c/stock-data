@@ -1,22 +1,22 @@
 RUN STATUS: OK with gaps
-Run time: 2026-12-25 08:41 SGT
+Run time: 2026-12-28 20:11 SGT
 Market data from (each market runs about 3 hours after its close):
-  - SGX: 2026-12-24 20:11 SGT, latest SGX session expected 2026-12-24
+  - SGX: 2026-12-28 20:11 SGT, latest SGX session expected 2026-12-28
   - US: 2026-12-25 08:41 SGT, latest US session expected 2026-12-24
 
 CRITICAL (0): these gaps break the harnesses
   - none
 
 GAPS (25): expected, marked NOT RETRIEVED in the files
-  - [SGX] ^STI: latest bar 2026-12-24 has zero volume - Yahoo may not have finished it
+  - [SGX] ^STI: latest bar 2026-12-28 has zero volume - Yahoo may not have finished it
   - [SGX] D05.SI: P/B range covers only 46 months, not 5 years
   - [SGX] D05.SI: CET1 and its minimum need the bank's own disclosure
   - [SGX] O39.SI: P/B range covers only 46 months, not 5 years
   - [SGX] O39.SI: CET1 and its minimum need the bank's own disclosure
   - [SGX] U11.SI: P/B range covers only 46 months, not 5 years
   - [SGX] U11.SI: CET1 and its minimum need the bank's own disclosure
+  - [SGX] U11.SI: Google News feed failed (HTTPError)
   - [SGX] BN4.SI: 5-year P/E range marked UNRELIABLE (high is 10x the low, so earnings or book value changed sharply)
-  - [SGX] BN4.SI: Google News feed failed (HTTPError)
   - [SGX] BS6.SI: 5-year P/E range - accounts are in CNY but the price is in SGD, so the ratio can't be built from this feed
   - [SGX] U96.SI: P/E range covers only 46 months, not 5 years
   - [SGX] Z74.SI: 5-year P/E range marked UNRELIABLE (high is 6x the low, so earnings or book value changed sharply)
@@ -32,7 +32,7 @@ GAPS (25): expected, marked NOT RETRIEVED in the files
   - Singapore MAS core inflation: feed not yet connected; see the MAS core inflation page
   - Singapore real GDP growth: feed not yet connected; see SingStat GDP releases
   - Singapore manufacturing PMI (SIPMM): published as a press release, not a data feed
-  - News: 1628 items have no summary (paywall or site blocks automated visits)
+  - News: 1417 items have no summary (paywall or site blocks automated visits)
 
 PRICE FILES (one year of daily bars, columns Date, Open, High, Low, Close, Volume):
   D05.SI: https://fran8c.github.io/stock-data/data/prices/D05.SI.csv
@@ -98,7 +98,7 @@ PEERS (from peers.txt; use as peer_data in the Individual Stock Harness):
   NVDA: AMD, AVGO
   PLTR: none listed - the harness will suggest peers
 
-DATA PACK - generated 2026-12-25 08:41 SGT
+DATA PACK - generated 2026-12-28 20:11 SGT
 Format: <figure> | <value> | <definition> | <source> | <URL> | <date>
 Anything marked NOT RETRIEVED could not be fetched on this run; do not fill it in by guessing.
 SGX and US names are collected by separate runs about 3 hours after each market's close; the status above shows when each market was last collected.
@@ -115,135 +115,135 @@ US headline CPI (latest) | 3.7% | CPI-U all items, year-on-year, Nov 2026 | U.S.
 US headline CPI (prior) | 3.9% | CPI-U all items, year-on-year, Oct 2026 | U.S. Bureau of Labor Statistics | https://data.bls.gov/timeseries/CUUR0000SA0 | 2026-10-01
 US core CPI (latest) | 2.9% | CPI-U all items less food and energy, year-on-year, Nov 2026 | U.S. Bureau of Labor Statistics | https://data.bls.gov/timeseries/CUUR0000SA0L1E | 2026-11-01
 US core CPI (prior) | 2.8% | CPI-U all items less food and energy, year-on-year, Oct 2026 | U.S. Bureau of Labor Statistics | https://data.bls.gov/timeseries/CUUR0000SA0L1E | 2026-10-01
-US manufacturing PMI (ISM) | NOT RETRIEVED | ISM data is licensed and not on a free feed; add from the ISM release | ISM | https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/ | 2026-12-25
+US manufacturing PMI (ISM) | NOT RETRIEVED | ISM data is licensed and not on a free feed; add from the ISM release | ISM | https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/ | 2026-12-28
 Singapore headline CPI (latest) | 2.3% | Year-on-year change, Nov 2026 | SingStat | https://tablebuilder.singstat.gov.sg/table/TS/M213751 | 2026-11-01
 Singapore headline CPI (prior) | 1.9% | Year-on-year change, Oct 2026 | SingStat | https://tablebuilder.singstat.gov.sg/table/TS/M213751 | 2026-10-01
-Singapore MAS core inflation | NOT RETRIEVED | feed not yet connected; see the MAS core inflation page | MAS | https://www.mas.gov.sg/statistics/mas-core-inflation | 2026-12-25
-Singapore real GDP growth | NOT RETRIEVED | feed not yet connected; see SingStat GDP releases | SingStat / MTI | https://www.singstat.gov.sg/find-data/search-by-theme/economy/national-accounts/latest-data | 2026-12-25
-Singapore manufacturing PMI (SIPMM) | NOT RETRIEVED | published as a press release, not a data feed | SIPMM | https://www.sipmm.org.sg/ | 2026-12-25
+Singapore MAS core inflation | NOT RETRIEVED | feed not yet connected; see the MAS core inflation page | MAS | https://www.mas.gov.sg/statistics/mas-core-inflation | 2026-12-28
+Singapore real GDP growth | NOT RETRIEVED | feed not yet connected; see SingStat GDP releases | SingStat / MTI | https://www.singstat.gov.sg/find-data/search-by-theme/economy/national-accounts/latest-data | 2026-12-28
+Singapore manufacturing PMI (SIPMM) | NOT RETRIEVED | published as a press release, not a data feed | SIPMM | https://www.sipmm.org.sg/ | 2026-12-28
 
 ## D05.SI - DBS Group (bank)
-D05.SI latest close | 61.1300 SGD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/history/ | 2026-12-24
-D05.SI 3-month average daily volume | 5,980,936 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/history/ | 2026-12-24
-D05.SI sector | Financial Services | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/profile/ | retrieved 2026-12-24
-D05.SI trailing EPS | 3.8900 SGD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/key-statistics/ | retrieved 2026-12-24
-D05.SI forward EPS | 4.3578 SGD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/key-statistics/ | retrieved 2026-12-24
-D05.SI book value per share | 24.6720 SGD | Shareholders' equity per share, latest reported | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/key-statistics/ | retrieved 2026-12-24
-D05.SI P/B | 2.48 | Price / book value per share | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/key-statistics/ | retrieved 2026-12-24
-D05.SI 5-year P/B high | 3.19 | Approximate: month-end close / latest annual book value (NAV) per share; covers 46 month-ends, 2023-03-31 to 2026-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/financials/ | retrieved 2026-12-24
-D05.SI 5-year P/B median | 1.89 | Approximate: month-end close / latest annual book value (NAV) per share; covers 46 month-ends, 2023-03-31 to 2026-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/financials/ | retrieved 2026-12-24
-D05.SI 5-year P/B low | 1.37 | Approximate: month-end close / latest annual book value (NAV) per share; covers 46 month-ends, 2023-03-31 to 2026-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/financials/ | retrieved 2026-12-24
-D05.SI dividend per share, trailing 12 months | 3.2400 SGD | Sum of cash dividends with ex-dates since 2025-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/history/?filter=div | 2026-12-24
-D05.SI CET1 ratio | NOT RETRIEVED | Not carried by Yahoo; see the bank's quarterly Pillar 3 disclosure | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/profile/ | retrieved 2026-12-24
-D05.SI CET1 regulatory minimum | NOT RETRIEVED | Set by the bank's regulator; add from the Pillar 3 disclosure | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/profile/ | retrieved 2026-12-24
-D05.SI next results date | 2027-02-15 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/ | retrieved 2026-12-24
-D05.SI most recent results date | 2026-11-04 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/ | retrieved 2026-12-24
-D05.SI ex-dividend date | 2026-11-13 | Ex-dividend date per Yahoo - most recent (no future date announced yet) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/ | retrieved 2026-12-24
+D05.SI latest close | 61.3100 SGD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/history/ | 2026-12-28
+D05.SI 3-month average daily volume | 5,959,041 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/history/ | 2026-12-28
+D05.SI sector | Financial Services | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/profile/ | retrieved 2026-12-28
+D05.SI trailing EPS | 3.8900 SGD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/key-statistics/ | retrieved 2026-12-28
+D05.SI forward EPS | 4.3578 SGD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/key-statistics/ | retrieved 2026-12-28
+D05.SI book value per share | 24.6720 SGD | Shareholders' equity per share, latest reported | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/key-statistics/ | retrieved 2026-12-28
+D05.SI P/B | 2.49 | Price / book value per share | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/key-statistics/ | retrieved 2026-12-28
+D05.SI 5-year P/B high | 3.19 | Approximate: month-end close / latest annual book value (NAV) per share; covers 46 month-ends, 2023-03-31 to 2026-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/financials/ | retrieved 2026-12-28
+D05.SI 5-year P/B median | 1.89 | Approximate: month-end close / latest annual book value (NAV) per share; covers 46 month-ends, 2023-03-31 to 2026-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/financials/ | retrieved 2026-12-28
+D05.SI 5-year P/B low | 1.37 | Approximate: month-end close / latest annual book value (NAV) per share; covers 46 month-ends, 2023-03-31 to 2026-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/financials/ | retrieved 2026-12-28
+D05.SI dividend per share, trailing 12 months | 3.2400 SGD | Sum of cash dividends with ex-dates since 2025-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/history/?filter=div | 2026-12-28
+D05.SI CET1 ratio | NOT RETRIEVED | Not carried by Yahoo; see the bank's quarterly Pillar 3 disclosure | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/profile/ | retrieved 2026-12-28
+D05.SI CET1 regulatory minimum | NOT RETRIEVED | Set by the bank's regulator; add from the Pillar 3 disclosure | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/profile/ | retrieved 2026-12-28
+D05.SI next results date | 2027-02-15 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/ | retrieved 2026-12-28
+D05.SI most recent results date | 2026-11-04 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/ | retrieved 2026-12-28
+D05.SI ex-dividend date | 2026-11-13 | Ex-dividend date per Yahoo - most recent (no future date announced yet) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/D05.SI/ | retrieved 2026-12-28
 
 ## O39.SI - OCBC (bank)
-O39.SI latest close | 24.8600 SGD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/history/ | 2026-12-24
-O39.SI 3-month average daily volume | 7,336,984 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/history/ | 2026-12-24
-O39.SI sector | Financial Services | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/profile/ | retrieved 2026-12-24
-O39.SI trailing EPS | 1.7500 SGD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/key-statistics/ | retrieved 2026-12-24
-O39.SI forward EPS | 1.9183 SGD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/key-statistics/ | retrieved 2026-12-24
-O39.SI book value per share | 13.7300 SGD | Shareholders' equity per share, latest reported | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/key-statistics/ | retrieved 2026-12-24
-O39.SI P/B | 1.81 | Price / book value per share | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/key-statistics/ | retrieved 2026-12-24
-O39.SI 5-year P/B high | 2.81 | Approximate: month-end close / latest annual book value (NAV) per share; covers 46 month-ends, 2023-03-31 to 2026-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/financials/ | retrieved 2026-12-24
-O39.SI 5-year P/B median | 1.43 | Approximate: month-end close / latest annual book value (NAV) per share; covers 46 month-ends, 2023-03-31 to 2026-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/financials/ | retrieved 2026-12-24
-O39.SI 5-year P/B low | 1.08 | Approximate: month-end close / latest annual book value (NAV) per share; covers 46 month-ends, 2023-03-31 to 2026-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/financials/ | retrieved 2026-12-24
-O39.SI dividend per share, trailing 12 months | 1.0500 SGD | Sum of cash dividends with ex-dates since 2025-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/history/?filter=div | 2026-12-24
-O39.SI CET1 ratio | NOT RETRIEVED | Not carried by Yahoo; see the bank's quarterly Pillar 3 disclosure | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/profile/ | retrieved 2026-12-24
-O39.SI CET1 regulatory minimum | NOT RETRIEVED | Set by the bank's regulator; add from the Pillar 3 disclosure | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/profile/ | retrieved 2026-12-24
-O39.SI next results date | 2027-02-26 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/ | retrieved 2026-12-24
-O39.SI most recent results date | 2026-11-05 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/ | retrieved 2026-12-24
-O39.SI ex-dividend date | 2026-08-17 | Ex-dividend date per Yahoo - most recent (no future date announced yet) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/ | retrieved 2026-12-24
+O39.SI latest close | 24.8500 SGD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/history/ | 2026-12-28
+O39.SI 3-month average daily volume | 7,311,996 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/history/ | 2026-12-28
+O39.SI sector | Financial Services | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/profile/ | retrieved 2026-12-28
+O39.SI trailing EPS | 1.7500 SGD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/key-statistics/ | retrieved 2026-12-28
+O39.SI forward EPS | 1.9183 SGD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/key-statistics/ | retrieved 2026-12-28
+O39.SI book value per share | 13.7300 SGD | Shareholders' equity per share, latest reported | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/key-statistics/ | retrieved 2026-12-28
+O39.SI P/B | 1.81 | Price / book value per share | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/key-statistics/ | retrieved 2026-12-28
+O39.SI 5-year P/B high | 2.81 | Approximate: month-end close / latest annual book value (NAV) per share; covers 46 month-ends, 2023-03-31 to 2026-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/financials/ | retrieved 2026-12-28
+O39.SI 5-year P/B median | 1.43 | Approximate: month-end close / latest annual book value (NAV) per share; covers 46 month-ends, 2023-03-31 to 2026-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/financials/ | retrieved 2026-12-28
+O39.SI 5-year P/B low | 1.08 | Approximate: month-end close / latest annual book value (NAV) per share; covers 46 month-ends, 2023-03-31 to 2026-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/financials/ | retrieved 2026-12-28
+O39.SI dividend per share, trailing 12 months | 1.0500 SGD | Sum of cash dividends with ex-dates since 2025-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/history/?filter=div | 2026-12-28
+O39.SI CET1 ratio | NOT RETRIEVED | Not carried by Yahoo; see the bank's quarterly Pillar 3 disclosure | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/profile/ | retrieved 2026-12-28
+O39.SI CET1 regulatory minimum | NOT RETRIEVED | Set by the bank's regulator; add from the Pillar 3 disclosure | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/profile/ | retrieved 2026-12-28
+O39.SI next results date | 2027-02-26 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/ | retrieved 2026-12-28
+O39.SI most recent results date | 2026-11-05 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/ | retrieved 2026-12-28
+O39.SI ex-dividend date | 2026-08-17 | Ex-dividend date per Yahoo - most recent (no future date announced yet) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/O39.SI/ | retrieved 2026-12-28
 
 ## U11.SI - UOB (bank)
-U11.SI latest close | 34.1400 SGD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/history/ | 2026-12-24
-U11.SI 3-month average daily volume | 3,760,958 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/history/ | 2026-12-24
-U11.SI sector | Financial Services | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/profile/ | retrieved 2026-12-24
-U11.SI trailing EPS | 2.8700 SGD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/key-statistics/ | retrieved 2026-12-24
-U11.SI forward EPS | 3.4771 SGD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/key-statistics/ | retrieved 2026-12-24
-U11.SI book value per share | 29.9860 SGD | Shareholders' equity per share, latest reported | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/key-statistics/ | retrieved 2026-12-24
-U11.SI P/B | 1.14 | Price / book value per share | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/key-statistics/ | retrieved 2026-12-24
-U11.SI 5-year P/B high | 1.40 | Approximate: month-end close / latest annual book value (NAV) per share; covers 46 month-ends, 2023-03-31 to 2026-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/financials/ | retrieved 2026-12-24
-U11.SI 5-year P/B median | 1.16 | Approximate: month-end close / latest annual book value (NAV) per share; covers 46 month-ends, 2023-03-31 to 2026-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/financials/ | retrieved 2026-12-24
-U11.SI 5-year P/B low | 1.01 | Approximate: month-end close / latest annual book value (NAV) per share; covers 46 month-ends, 2023-03-31 to 2026-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/financials/ | retrieved 2026-12-24
-U11.SI dividend per share, trailing 12 months | 1.5900 SGD | Sum of cash dividends with ex-dates since 2025-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/history/?filter=div | 2026-12-24
-U11.SI CET1 ratio | NOT RETRIEVED | Not carried by Yahoo; see the bank's quarterly Pillar 3 disclosure | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/profile/ | retrieved 2026-12-24
-U11.SI CET1 regulatory minimum | NOT RETRIEVED | Set by the bank's regulator; add from the Pillar 3 disclosure | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/profile/ | retrieved 2026-12-24
-U11.SI next results date | 2027-02-24 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/ | retrieved 2026-12-24
-U11.SI most recent results date | 2026-11-03 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/ | retrieved 2026-12-24
-U11.SI ex-dividend date | 2026-08-17 | Ex-dividend date per Yahoo - most recent (no future date announced yet) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/ | retrieved 2026-12-24
+U11.SI latest close | 34.1600 SGD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/history/ | 2026-12-28
+U11.SI 3-month average daily volume | 3,687,791 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/history/ | 2026-12-28
+U11.SI sector | Financial Services | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/profile/ | retrieved 2026-12-28
+U11.SI trailing EPS | 2.8700 SGD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/key-statistics/ | retrieved 2026-12-28
+U11.SI forward EPS | 3.4771 SGD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/key-statistics/ | retrieved 2026-12-28
+U11.SI book value per share | 29.9860 SGD | Shareholders' equity per share, latest reported | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/key-statistics/ | retrieved 2026-12-28
+U11.SI P/B | 1.14 | Price / book value per share | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/key-statistics/ | retrieved 2026-12-28
+U11.SI 5-year P/B high | 1.40 | Approximate: month-end close / latest annual book value (NAV) per share; covers 46 month-ends, 2023-03-31 to 2026-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/financials/ | retrieved 2026-12-28
+U11.SI 5-year P/B median | 1.16 | Approximate: month-end close / latest annual book value (NAV) per share; covers 46 month-ends, 2023-03-31 to 2026-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/financials/ | retrieved 2026-12-28
+U11.SI 5-year P/B low | 1.01 | Approximate: month-end close / latest annual book value (NAV) per share; covers 46 month-ends, 2023-03-31 to 2026-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/financials/ | retrieved 2026-12-28
+U11.SI dividend per share, trailing 12 months | 1.5900 SGD | Sum of cash dividends with ex-dates since 2025-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/history/?filter=div | 2026-12-28
+U11.SI CET1 ratio | NOT RETRIEVED | Not carried by Yahoo; see the bank's quarterly Pillar 3 disclosure | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/profile/ | retrieved 2026-12-28
+U11.SI CET1 regulatory minimum | NOT RETRIEVED | Set by the bank's regulator; add from the Pillar 3 disclosure | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/profile/ | retrieved 2026-12-28
+U11.SI next results date | 2027-02-24 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/ | retrieved 2026-12-28
+U11.SI most recent results date | 2026-11-03 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/ | retrieved 2026-12-28
+U11.SI ex-dividend date | 2026-08-17 | Ex-dividend date per Yahoo - most recent (no future date announced yet) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U11.SI/ | retrieved 2026-12-28
 
 ## BN4.SI - Keppel Ltd (company)
-BN4.SI latest close | 8.7600 SGD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/history/ | 2026-12-24
-BN4.SI 3-month average daily volume | 4,252,381 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/history/ | 2026-12-24
-BN4.SI sector | Industrials | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/profile/ | retrieved 2026-12-24
-BN4.SI trailing EPS | 0.4400 SGD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/key-statistics/ | retrieved 2026-12-24
-BN4.SI forward EPS | 0.5870 SGD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/key-statistics/ | retrieved 2026-12-24
-BN4.SI trailing P/E | 19.91 | Price / trailing 12-month EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/key-statistics/ | retrieved 2026-12-24
-BN4.SI forward P/E | 14.92 | Price / forward EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/key-statistics/ | retrieved 2026-12-24
-BN4.SI 5-year P/E high | 27.31 | UNRELIABLE (high is 10x the low, so earnings or book value changed sharply). Approximate: month-end close / latest annual diluted EPS; covers 46 month-ends, 2023-03-31 to 2026-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/financials/ | retrieved 2026-12-24
-BN4.SI 5-year P/E median | 13.24 | UNRELIABLE (high is 10x the low, so earnings or book value changed sharply). Approximate: month-end close / latest annual diluted EPS; covers 46 month-ends, 2023-03-31 to 2026-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/financials/ | retrieved 2026-12-24
-BN4.SI 5-year P/E low | 2.73 | UNRELIABLE (high is 10x the low, so earnings or book value changed sharply). Approximate: month-end close / latest annual diluted EPS; covers 46 month-ends, 2023-03-31 to 2026-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/financials/ | retrieved 2026-12-24
-BN4.SI dividend per share, trailing 12 months | 0.3600 SGD | Sum of cash dividends with ex-dates since 2025-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/history/?filter=div | 2026-12-24
-BN4.SI net debt/EBITDA | 9.60x | (Total debt - cash) / EBITDA, last 12 months; negative = net cash | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/key-statistics/ | retrieved 2026-12-24
-BN4.SI next results date | 2027-02-04 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/ | retrieved 2026-12-24
-BN4.SI most recent results date | 2022-07-27 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/ | retrieved 2026-12-24
-BN4.SI ex-dividend date | 2026-08-11 | Ex-dividend date per Yahoo - most recent (no future date announced yet) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/ | retrieved 2026-12-24
+BN4.SI latest close | 8.7400 SGD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/history/ | 2026-12-28
+BN4.SI 3-month average daily volume | 4,229,659 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/history/ | 2026-12-28
+BN4.SI sector | Industrials | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/profile/ | retrieved 2026-12-28
+BN4.SI trailing EPS | 0.4400 SGD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/key-statistics/ | retrieved 2026-12-28
+BN4.SI forward EPS | 0.5870 SGD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/key-statistics/ | retrieved 2026-12-28
+BN4.SI trailing P/E | 19.86 | Price / trailing 12-month EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/key-statistics/ | retrieved 2026-12-28
+BN4.SI forward P/E | 14.89 | Price / forward EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/key-statistics/ | retrieved 2026-12-28
+BN4.SI 5-year P/E high | 27.31 | UNRELIABLE (high is 10x the low, so earnings or book value changed sharply). Approximate: month-end close / latest annual diluted EPS; covers 46 month-ends, 2023-03-31 to 2026-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/financials/ | retrieved 2026-12-28
+BN4.SI 5-year P/E median | 13.24 | UNRELIABLE (high is 10x the low, so earnings or book value changed sharply). Approximate: month-end close / latest annual diluted EPS; covers 46 month-ends, 2023-03-31 to 2026-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/financials/ | retrieved 2026-12-28
+BN4.SI 5-year P/E low | 2.73 | UNRELIABLE (high is 10x the low, so earnings or book value changed sharply). Approximate: month-end close / latest annual diluted EPS; covers 46 month-ends, 2023-03-31 to 2026-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/financials/ | retrieved 2026-12-28
+BN4.SI dividend per share, trailing 12 months | 0.3600 SGD | Sum of cash dividends with ex-dates since 2025-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/history/?filter=div | 2026-12-28
+BN4.SI net debt/EBITDA | 9.60x | (Total debt - cash) / EBITDA, last 12 months; negative = net cash | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/key-statistics/ | retrieved 2026-12-28
+BN4.SI next results date | 2027-02-04 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/ | retrieved 2026-12-28
+BN4.SI most recent results date | 2022-07-27 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/ | retrieved 2026-12-28
+BN4.SI ex-dividend date | 2026-08-11 | Ex-dividend date per Yahoo - most recent (no future date announced yet) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BN4.SI/ | retrieved 2026-12-28
 
 ## BS6.SI - Yangzijiang Shipbuilding (company)
-BS6.SI latest close | 4.5200 SGD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/history/ | 2026-12-24
-BS6.SI 3-month average daily volume | 13,956,337 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/history/ | 2026-12-24
-BS6.SI sector | Industrials | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/profile/ | retrieved 2026-12-24
-BS6.SI trailing EPS | 0.4600 (currency: see note) | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/key-statistics/ | retrieved 2026-12-24
-BS6.SI forward EPS | 0.5934 (currency: see note) | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/key-statistics/ | retrieved 2026-12-24
-BS6.SI currency note | accounts in CNY, price in SGD | EPS and book value may be in the accounting currency; check before using ratios | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/financials/ | retrieved 2026-12-24
-BS6.SI trailing P/E | 9.83 | Price / trailing 12-month EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/key-statistics/ | retrieved 2026-12-24
-BS6.SI forward P/E | 7.62 | Price / forward EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/key-statistics/ | retrieved 2026-12-24
-BS6.SI 5-year P/E high | NOT RETRIEVED | accounts are in CNY but the price is in SGD, so the ratio can't be built from this feed | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/financials/ | retrieved 2026-12-24
-BS6.SI 5-year P/E median | NOT RETRIEVED | accounts are in CNY but the price is in SGD, so the ratio can't be built from this feed | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/financials/ | retrieved 2026-12-24
-BS6.SI 5-year P/E low | NOT RETRIEVED | accounts are in CNY but the price is in SGD, so the ratio can't be built from this feed | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/financials/ | retrieved 2026-12-24
-BS6.SI dividend per share, trailing 12 months | 0.2000 SGD | Sum of cash dividends with ex-dates since 2025-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/history/?filter=div | 2026-12-24
-BS6.SI net debt/EBITDA | -1.05x | (Total debt - cash) / EBITDA, last 12 months; negative = net cash | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/key-statistics/ | retrieved 2026-12-24
-BS6.SI next results date | 2027-02-25 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/ | retrieved 2026-12-24
-BS6.SI most recent results date | 2022-08-06 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/ | retrieved 2026-12-24
-BS6.SI ex-dividend date | 2026-05-06 | Ex-dividend date per Yahoo - most recent (no future date announced yet) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/ | retrieved 2026-12-24
+BS6.SI latest close | 4.5200 SGD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/history/ | 2026-12-28
+BS6.SI 3-month average daily volume | 13,872,322 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/history/ | 2026-12-28
+BS6.SI sector | Industrials | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/profile/ | retrieved 2026-12-28
+BS6.SI trailing EPS | 0.4600 (currency: see note) | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/key-statistics/ | retrieved 2026-12-28
+BS6.SI forward EPS | 0.5934 (currency: see note) | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/key-statistics/ | retrieved 2026-12-28
+BS6.SI currency note | accounts in CNY, price in SGD | EPS and book value may be in the accounting currency; check before using ratios | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/financials/ | retrieved 2026-12-28
+BS6.SI trailing P/E | 9.83 | Price / trailing 12-month EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/key-statistics/ | retrieved 2026-12-28
+BS6.SI forward P/E | 7.62 | Price / forward EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/key-statistics/ | retrieved 2026-12-28
+BS6.SI 5-year P/E high | NOT RETRIEVED | accounts are in CNY but the price is in SGD, so the ratio can't be built from this feed | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/financials/ | retrieved 2026-12-28
+BS6.SI 5-year P/E median | NOT RETRIEVED | accounts are in CNY but the price is in SGD, so the ratio can't be built from this feed | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/financials/ | retrieved 2026-12-28
+BS6.SI 5-year P/E low | NOT RETRIEVED | accounts are in CNY but the price is in SGD, so the ratio can't be built from this feed | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/financials/ | retrieved 2026-12-28
+BS6.SI dividend per share, trailing 12 months | 0.2000 SGD | Sum of cash dividends with ex-dates since 2025-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/history/?filter=div | 2026-12-28
+BS6.SI net debt/EBITDA | -1.05x | (Total debt - cash) / EBITDA, last 12 months; negative = net cash | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/key-statistics/ | retrieved 2026-12-28
+BS6.SI next results date | 2027-02-25 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/ | retrieved 2026-12-28
+BS6.SI most recent results date | 2022-08-06 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/ | retrieved 2026-12-28
+BS6.SI ex-dividend date | 2026-05-06 | Ex-dividend date per Yahoo - most recent (no future date announced yet) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/BS6.SI/ | retrieved 2026-12-28
 
 ## U96.SI - Sembcorp Industries (company)
-U96.SI latest close | 6.4500 SGD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/history/ | 2026-12-24
-U96.SI 3-month average daily volume | 4,123,310 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/history/ | 2026-12-24
-U96.SI sector | Utilities | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/profile/ | retrieved 2026-12-24
-U96.SI trailing EPS | 0.3300 SGD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/key-statistics/ | retrieved 2026-12-24
-U96.SI forward EPS | 0.6165 SGD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/key-statistics/ | retrieved 2026-12-24
-U96.SI trailing P/E | 19.55 | Price / trailing 12-month EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/key-statistics/ | retrieved 2026-12-24
-U96.SI forward P/E | 10.46 | Price / forward EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/key-statistics/ | retrieved 2026-12-24
-U96.SI 5-year P/E high | 13.83 | Approximate: month-end close / latest annual diluted EPS; covers 46 month-ends, 2023-03-31 to 2026-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/financials/ | retrieved 2026-12-24
-U96.SI 5-year P/E median | 10.81 | Approximate: month-end close / latest annual diluted EPS; covers 46 month-ends, 2023-03-31 to 2026-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/financials/ | retrieved 2026-12-24
-U96.SI 5-year P/E low | 9.17 | Approximate: month-end close / latest annual diluted EPS; covers 46 month-ends, 2023-03-31 to 2026-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/financials/ | retrieved 2026-12-24
-U96.SI dividend per share, trailing 12 months | 0.2700 SGD | Sum of cash dividends with ex-dates since 2025-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/history/?filter=div | 2026-12-24
-U96.SI net debt/EBITDA | 10.66x | (Total debt - cash) / EBITDA, last 12 months; negative = net cash | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/key-statistics/ | retrieved 2026-12-24
-U96.SI next results date | 2027-03-04 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/ | retrieved 2026-12-24
-U96.SI most recent results date | 2023-02-20 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/ | retrieved 2026-12-24
-U96.SI ex-dividend date | 2026-08-21 | Ex-dividend date per Yahoo - most recent (no future date announced yet) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/ | retrieved 2026-12-24
+U96.SI latest close | 6.4100 SGD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/history/ | 2026-12-28
+U96.SI 3-month average daily volume | 4,112,421 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/history/ | 2026-12-28
+U96.SI sector | Utilities | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/profile/ | retrieved 2026-12-28
+U96.SI trailing EPS | 0.3300 SGD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/key-statistics/ | retrieved 2026-12-28
+U96.SI forward EPS | 0.6165 SGD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/key-statistics/ | retrieved 2026-12-28
+U96.SI trailing P/E | 19.42 | Price / trailing 12-month EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/key-statistics/ | retrieved 2026-12-28
+U96.SI forward P/E | 10.40 | Price / forward EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/key-statistics/ | retrieved 2026-12-28
+U96.SI 5-year P/E high | 13.83 | Approximate: month-end close / latest annual diluted EPS; covers 46 month-ends, 2023-03-31 to 2026-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/financials/ | retrieved 2026-12-28
+U96.SI 5-year P/E median | 10.81 | Approximate: month-end close / latest annual diluted EPS; covers 46 month-ends, 2023-03-31 to 2026-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/financials/ | retrieved 2026-12-28
+U96.SI 5-year P/E low | 9.17 | Approximate: month-end close / latest annual diluted EPS; covers 46 month-ends, 2023-03-31 to 2026-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/financials/ | retrieved 2026-12-28
+U96.SI dividend per share, trailing 12 months | 0.2700 SGD | Sum of cash dividends with ex-dates since 2025-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/history/?filter=div | 2026-12-28
+U96.SI net debt/EBITDA | 10.66x | (Total debt - cash) / EBITDA, last 12 months; negative = net cash | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/key-statistics/ | retrieved 2026-12-28
+U96.SI next results date | 2027-03-04 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/ | retrieved 2026-12-28
+U96.SI most recent results date | 2023-02-20 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/ | retrieved 2026-12-28
+U96.SI ex-dividend date | 2026-08-21 | Ex-dividend date per Yahoo - most recent (no future date announced yet) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/U96.SI/ | retrieved 2026-12-28
 
 ## Z74.SI - Singtel (company)
-Z74.SI latest close | 4.2700 SGD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/history/ | 2026-12-24
-Z74.SI 3-month average daily volume | 26,750,683 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/history/ | 2026-12-24
-Z74.SI sector | Communication Services | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/profile/ | retrieved 2026-12-24
-Z74.SI trailing EPS | 0.2300 SGD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/key-statistics/ | retrieved 2026-12-24
-Z74.SI forward EPS | 0.2105 SGD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/key-statistics/ | retrieved 2026-12-24
-Z74.SI trailing P/E | 18.57 | Price / trailing 12-month EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/key-statistics/ | retrieved 2026-12-24
-Z74.SI forward P/E | 20.29 | Price / forward EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/key-statistics/ | retrieved 2026-12-24
-Z74.SI 5-year P/E high | 79.58 | UNRELIABLE (high is 6x the low, so earnings or book value changed sharply). Approximate: month-end close / latest annual diluted EPS; covers 44 month-ends, 2023-05-31 to 2026-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/financials/ | retrieved 2026-12-24
-Z74.SI 5-year P/E median | 18.51 | UNRELIABLE (high is 6x the low, so earnings or book value changed sharply). Approximate: month-end close / latest annual diluted EPS; covers 44 month-ends, 2023-05-31 to 2026-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/financials/ | retrieved 2026-12-24
-Z74.SI 5-year P/E low | 12.28 | UNRELIABLE (high is 6x the low, so earnings or book value changed sharply). Approximate: month-end close / latest annual diluted EPS; covers 44 month-ends, 2023-05-31 to 2026-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/financials/ | retrieved 2026-12-24
-Z74.SI dividend per share, trailing 12 months | 0.1930 SGD | Sum of cash dividends with ex-dates since 2025-12-24 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/history/?filter=div | 2026-12-24
-Z74.SI net debt/EBITDA | 2.34x | (Total debt - cash) / EBITDA, last 12 months; negative = net cash | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/key-statistics/ | retrieved 2026-12-24
-Z74.SI next results date | 2027-05-19 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/ | retrieved 2026-12-24
-Z74.SI most recent results date | 2024-11-12 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/ | retrieved 2026-12-24
-Z74.SI ex-dividend date | 2026-11-30 | Ex-dividend date per Yahoo - most recent (no future date announced yet) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/ | retrieved 2026-12-24
+Z74.SI latest close | 4.2500 SGD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/history/ | 2026-12-28
+Z74.SI 3-month average daily volume | 26,576,732 shares | Mean daily volume over the last 63 trading days, computed from daily bars | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/history/ | 2026-12-28
+Z74.SI sector | Communication Services | Yahoo Finance sector classification (close to, but not the same as, GICS) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/profile/ | retrieved 2026-12-28
+Z74.SI trailing EPS | 0.2300 SGD | Earnings per share, last 12 months | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/key-statistics/ | retrieved 2026-12-28
+Z74.SI forward EPS | 0.2105 SGD | Analyst consensus EPS for the next fiscal year | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/key-statistics/ | retrieved 2026-12-28
+Z74.SI trailing P/E | 18.48 | Price / trailing 12-month EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/key-statistics/ | retrieved 2026-12-28
+Z74.SI forward P/E | 20.19 | Price / forward EPS | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/key-statistics/ | retrieved 2026-12-28
+Z74.SI 5-year P/E high | 79.58 | UNRELIABLE (high is 6x the low, so earnings or book value changed sharply). Approximate: month-end close / latest annual diluted EPS; covers 44 month-ends, 2023-05-31 to 2026-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/financials/ | retrieved 2026-12-28
+Z74.SI 5-year P/E median | 18.51 | UNRELIABLE (high is 6x the low, so earnings or book value changed sharply). Approximate: month-end close / latest annual diluted EPS; covers 44 month-ends, 2023-05-31 to 2026-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/financials/ | retrieved 2026-12-28
+Z74.SI 5-year P/E low | 12.28 | UNRELIABLE (high is 6x the low, so earnings or book value changed sharply). Approximate: month-end close / latest annual diluted EPS; covers 44 month-ends, 2023-05-31 to 2026-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/financials/ | retrieved 2026-12-28
+Z74.SI dividend per share, trailing 12 months | 0.1930 SGD | Sum of cash dividends with ex-dates since 2025-12-28 | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/history/?filter=div | 2026-12-28
+Z74.SI net debt/EBITDA | 2.34x | (Total debt - cash) / EBITDA, last 12 months; negative = net cash | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/key-statistics/ | retrieved 2026-12-28
+Z74.SI next results date | 2027-05-19 | Next earnings date per Yahoo (estimated if the company hasn't confirmed) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/ | retrieved 2026-12-28
+Z74.SI most recent results date | 2024-11-12 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/ | retrieved 2026-12-28
+Z74.SI ex-dividend date | 2026-11-30 | Ex-dividend date per Yahoo - most recent (no future date announced yet) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/Z74.SI/ | retrieved 2026-12-28
 
 ## SPCX - SpaceX (company)
 SPCX latest close | 155.1500 USD | Closing price of the latest daily bar (not adjusted) | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/SPCX/history/ | 2026-12-24
@@ -330,47 +330,46 @@ PLTR next results date | 2027-02-01 | Next earnings date per Yahoo (estimated if
 PLTR most recent results date | 2026-11-02 | Last earnings release per Yahoo's earnings calendar | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/ | retrieved 2026-12-25
 PLTR ex-dividend date | NOT RETRIEVED | No ex-dividend date reported | Yahoo Finance via yfinance | https://finance.yahoo.com/quote/PLTR/ | retrieved 2026-12-25
 
-NEWS PACK - price-relevant company news, 14 days to each stock's last bar, at most 15 items per stock, generated 2026-12-25 08:41 SGT
+NEWS PACK - price-relevant company news, 14 days to each stock's last bar, at most 15 items per stock, generated 2026-12-28 20:11 SGT
 Kept: items about the company itself (name in the headline; not research it publishes about others; not an affiliate trust or REIT; not one name in a list) of these event types: RESULTS, GUIDANCE, RATING CHANGE (maintained calls and target-only changes are dropped), DEAL, CAPITAL, REGULATORY / LEGAL, MANAGEMENT, INDEX. Commentary, opinion, forecasts and CSR are dropped. Rules are keyword-based: check an item before relying on it.
 Format: <date> | <event type> | <headline> | <source> | <URL> | <PRIMARY/CORROBORATED/SINGLE-SOURCE> | day <trading day>: chg <change %> gap <gap %> vol <volume ratio> [BIG MOVE] | <facts, or the no-summary note>
 The day figures come from the indicator ledger (chg is dividend-adjusted). BIG MOVE = |change| >= 1.5%, |gap| >= 1.0% or volume >= 1.5x normal. 'BIG-MOVE DAYS WITH NO NEWS KEPT' lists days to search for news.
 Sector, country and global news: in the harness copy files (docs/data/harness/) for the stocks on report_list.txt.
-Totals: # ITEMS WITH A SUMMARY (62)  # HEADLINES ONLY (35) (headline-only items are unverified: open the link before relying on them). The full 30-day list is in news_all.txt.
+Totals: # ITEMS WITH A SUMMARY (62)  # HEADLINES ONLY (34) (headline-only items are unverified: open the link before relying on them). The full 30-day list is in news_all.txt.
 
-## D05.SI - DBS Group | window 2026-12-10 to 2026-12-25 (last bar 2026-12-24) | kept 4 of 65 items
-Dropped: 29 no price-relevant event type; 17 company not in headline; 9 commentary / opinion / other; 4 research or commentary by the company about others; 2 mentioned in passing (list of names)
+## D05.SI - DBS Group | window 2026-12-14 to 2026-12-28 (last bar 2026-12-28) | kept 5 of 63 items
+Dropped: 29 no price-relevant event type; 16 company not in headline; 8 commentary / opinion / other; 4 research or commentary by the company about others; 1 mentioned in passing (list of names)
+2026-12-24 | DEAL | DBS Group stock: DBS makes Danamon takeover offer | AD HOC NEWS | https://news.google.com/rss/articles/CBMisAFBVV95cUxQT2kyVVVreVEzSm80TVZLRzFNS1VrbVNvRk1TWUxIZXFTX09NTmE5RTdkR21GeHljTFRDVWRtcnRWOXp1RlRKY2tCUDhYcHVsT05yLUthcEpWMVpJd3lkWk9mcTlMQUtfTFFLYWJyV09kVjE1V3p6NUlaRWtadk9FNV9kNzlQN3pmbXNscXRoeG1fMi1wU3gzZ21vZXdka2RaWGUwSEcwcTR4WXpRTTlGMw?oc=5 | SINGLE-SOURCE | day 2026-12-24: chg +0.48% gap +0.59% vol 0.27x | SUMMARY NOT RETRIEVED - open the link before relying on the headline
 2026-12-22 | MANAGEMENT | [Big read] Retiring DBS Group chairman Peter Seah on breaking new ground in digital banking | 联合早报 | https://news.google.com/rss/articles/CBMiygFBVV95cUxPaU1kRlRyUXhlbThPWU9xdUlwWnpxWkJCRjBKTEgyc2tVbEFJU3pCQy1La19DWDFHQWp4bkw4UHZDdHV2eTk0QVlPa1N3Y1JDVF9lZjF0a1pPSzVBbnhPOWpreTZWY3lFbXBOaW9MTWRGQXQwelQ3cS1UWGllOXNqdnU4NmM5ekdHTUdTTjkwWE55c3dNZHFwRXJnSXdJU05FWE9xZ0pESTNZOVV1UTZiODNUNU8tWlVJUk8tM2NiVDZqdUc0dFdXbnlB?oc=5 | SINGLE-SOURCE | day 2026-12-22: chg -0.18% gap +2.00% vol 0.68x BIG MOVE | SUMMARY NOT RETRIEVED - open the link before relying on the headline
 2026-12-19 | RESULTS | DBS GROUP HOLDINGS LTD. R (DEVL.HM) H1 FY2026 earnings call transcript | Yahoo Finance | https://news.google.com/rss/articles/CBMilAFBVV95cUxPVzZyQ2NtRmJrVHNab1JLQy1PVDc5dmkwb0tmYjNQS29aYklocUxGeWd0bEw0cXZzM0xndFNYdWNrSmNRbjZBeDN4WFp3YkNWdDRsWUJWWGtkc0c0SFUyNlZSekdaS0dwbXZYeHpRSkJMMG43dEdsbUhVZmZmd01BZDBKRGp4R3NpLThKR0tCSTBOcUF3?oc=5 | SINGLE-SOURCE | day 2026-12-21: chg +2.21% gap +0.74% vol 1.14x BIG MOVE | SUMMARY NOT RETRIEVED - open the link before relying on the headline
 2026-12-17 | RATING CHANGE | DBS Group stock: Citi downgrades rating to Neutral | AD HOC NEWS | https://news.google.com/rss/articles/CBMisgFBVV95cUxQdDdpQVZYN2pwSERKNmZ2Vnd4X3ZJdmgtcm1faWtEUGRoLTEyZXFTbC1TTVNnaWg1X3BELXFrcjc3UDFYd2txZmxXeWJxaDVwRlJuVktiNlNIVHVKQWg0ZVNJSnA5aG9OZmMzdjJkLXIyUDVLcE16a19uNTRhRmhydjJVRTRwblQ2UnhQR0JNbmoyUEY0T3drX25HRTdaNXdNaW9DOXRpcEJGZl8wSjRqR3BB?oc=5 | SINGLE-SOURCE | day 2026-12-17: chg -2.04% gap -1.48% vol 1.65x BIG MOVE | SUMMARY NOT RETRIEVED - open the link before relying on the headline
 2026-12-16 | RATING CHANGE | Sea Ltd. Raised to Buy From Hold by DBS Group Research >SE | Moomoo | https://news.google.com/rss/articles/CBMikgFBVV95cUxPaXRXSWJ0RmMtRHFMaGRwTnZabEFXU3FzaXBRODRUX0pMTzY2M1d2a3pSVXNyRUdVQUJXdlZId0ZReGI5cVlTaVdDVjdtNjVweFJqZTl2aXJiVFBmMm53ZjhuYVg0MjJSRVNxVm81cm9qdGtHOVMzWVM0YnFwLTg5RzBhU0o2THJUM18zM1VENmVEUQ?oc=5 | SINGLE-SOURCE | day 2026-12-16: chg -0.38% gap -0.38% vol 1.00x | SUMMARY NOT RETRIEVED - open the link before relying on the headline
-BIG-MOVE DAYS WITH NO NEWS KEPT: 2026-12-11 (chg -4.19%, gap -1.99%, vol 1.66x); 2026-12-15 (chg -2.21%, gap -3.86%, vol 1.10x)
+BIG-MOVE DAYS WITH NO NEWS KEPT: 2026-12-15 (chg -2.21%, gap -3.86%, vol 1.10x)
 
-## O39.SI - OCBC | window 2026-12-10 to 2026-12-25 (last bar 2026-12-24) | kept 4 of 45 items
-Dropped: 18 no price-relevant event type; 7 company not in headline; 6 research or commentary by the company about others; 5 mentioned in passing (list of names); 3 commentary / opinion / other; 2 merged as repeat coverage
+## O39.SI - OCBC | window 2026-12-14 to 2026-12-28 (last bar 2026-12-28) | kept 3 of 44 items
+Dropped: 19 no price-relevant event type; 8 company not in headline; 6 research or commentary by the company about others; 3 mentioned in passing (list of names); 3 commentary / opinion / other; 2 merged as repeat coverage
 2026-12-20 | CAPITAL | DBS and OCBC lead the week’s buybacks | The Business Times | https://www.businesstimes.com.sg/companies-markets/dbs-and-ocbc-lead-weeks-buybacks | SINGLE-SOURCE | day 2026-12-21: chg +1.31% gap +0.25% vol 0.62x | DBS buys 650,000 shares at an average price of S$61.25; OCBC buys 1.2 million shares at an average price of S$24.86 Read more at The Business Times.
 2026-12-15 | MANAGEMENT | OCBC Appoints M+C Saatchi Performance To Grow Its Brand Presence In Indonesia (+1 similar report) | BusinessToday | https://www.businesstoday.com.my/2026/12/15/ocbc-appoints-mc-saatchi-performance-to-grow-its-brand-presence-in-indonesia/ | CORROBORATED | day 2026-12-15: chg -1.60% gap -0.08% vol 0.98x BIG MOVE | OCBC has appointed M+C Saatchi Performance as its digital agency in Indonesia following a competitive pitch involving major advertising networks, as the banking group seeks to strengthen customer ...
 2026-12-14 | DEAL | OCBC Extends Partnership With Singapore Institute Of Tech (+1 similar report) | WealthBriefingAsia | https://news.google.com/rss/articles/CBMipwFBVV95cUxPVHp3cXliY3RTNTBST2FfYm1NUEMxTlNadXhqV1BlNVYtRWpNMDU3X0VHUGRBbFNYcmVlbUZITF93d1dNRHJjUkVWblk5aDFPRHlxMTBSVmxLZzlrTVFOQTBINTJtLUViRkJVbU9Talh3WE0wdXJoVy0yOU5XNVFRWmtSODBZTVc5dHZqaWxUMV9Id1JuRVdNQ0hOT2xBNHRpNWFyYmdqSQ?oc=5 | SINGLE-SOURCE | day 2026-12-14: chg +0.81% gap +0.56% vol 0.89x | SUMMARY NOT RETRIEVED - open the link before relying on the headline
-2026-12-10 | CAPITAL | $OCBC Bank (O39.SG)$ OCBC continued massive share buyback yesterday. Bought back 9% of traded volume. | Moomoo | https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVFc3ZlVOUmxqWFBmV0FDWHFtRVlhSC1XZ0JZWnVKU2FQNG5UTUlOQ0tyc2FtUTZqVko4ZzN0aXJFTzBBQnphMERJSXRvUnE1czZJRWw1RlVPcldHRkczODF4d1VlVl9mY1o5QVRDRmxfTWliaVBleWF4ZmJsR2VwNDZZLTRVdjlObW0yQzRMdTY5aFZacHk1bG1XdGJkclVCV2NQUGhZWUdDcW5Vc0pwRTIxTUFUOVoz?oc=5 | SINGLE-SOURCE | day 2026-12-10: chg -0.04% gap +0.35% vol 0.62x | SUMMARY NOT RETRIEVED - open the link before relying on the headline
-BIG-MOVE DAYS WITH NO NEWS KEPT: 2026-12-11 (chg -4.80%, gap -2.11%, vol 2.06x); 2026-12-17 (chg -2.30%, gap +0.85%, vol 0.99x)
+BIG-MOVE DAYS WITH NO NEWS KEPT: 2026-12-17 (chg -2.30%, gap +0.85%, vol 0.99x)
 
-## U11.SI - UOB | window 2026-12-10 to 2026-12-25 (last bar 2026-12-24) | kept 2 of 43 items
-Dropped: 26 company not in headline; 6 no price-relevant event type; 5 commentary / opinion / other; 2 mentioned in passing (list of names); 1 research or commentary by the company about others; 1 merged as repeat coverage
+## U11.SI - UOB | window 2026-12-14 to 2026-12-28 (last bar 2026-12-28) | kept 1 of 31 items
+Dropped: 16 company not in headline; 6 no price-relevant event type; 5 commentary / opinion / other; 2 mentioned in passing (list of names); 1 research or commentary by the company about others
 2026-12-18 | GUIDANCE | UOB stock: DBS Vickers cuts target to SGD 18.80 | AD HOC NEWS | https://news.google.com/rss/articles/CBMirgFBVV95cUxNR0ZfRDdMTG5XUkpVMnF6VXNIZDlOTzhkQkQ1YTduMkwxblBCcWpla1NpS1diRnVvclVPLXZ6S3E0eFN2MnM2cE1KVmJsbmlpYWh5SEZuejlzRjJKMWlieFFONGNkUHBxOGJwdm9aZ3BSVVNDWWRndVFSMEpzcWxrM2dldG9RNDBzdmhnbWdrdGE0U2VHN3BhazZPNDJLa3BtQTlYTmlFMlhLck0wY2c?oc=5 | SINGLE-SOURCE | day 2026-12-18: chg +0.78% gap +1.41% vol 1.04x BIG MOVE | SUMMARY NOT RETRIEVED - open the link before relying on the headline
-2026-12-12 | GUIDANCE | UOB stock: Bank cuts full-year net interest margin guidance (+1 similar report) | ad-hoc-news.de | https://news.google.com/rss/articles/CBMivgFBVV95cUxQd21pU3hBbDBvV2VKVFRuenZIbGRQLUlzUV9INldmQXBVT1BybW8wNlF5bHBZZ0ltc0ZfNEhWSkhvMVNFN3JHWTZrSFBFLVlHR0Z2akU4cGZLbUNBS2w4VWJEenNPM00yUWdtRnczcWJfTTVVMkwwMG5yaUZDaVBsMGNsV0RaeFNsMXQtRm1iQWtTQlZfWl9wTm9zb0ZvZXdFbTlKQU5vSkNaY2E1Nkk1UFgycE0za2ZnSWZfVjFR?oc=5 | SINGLE-SOURCE | day 2026-12-14: chg +1.86% gap +0.59% vol 1.56x BIG MOVE | SUMMARY NOT RETRIEVED - open the link before relying on the headline
-BIG-MOVE DAYS WITH NO NEWS KEPT: 2026-12-11 (chg -3.98%, gap -1.14%, vol 1.50x); 2026-12-15 (chg -1.71%, gap -1.25%, vol 0.85x); 2026-12-17 (chg -2.21%, gap -1.65%, vol 1.10x)
+BIG-MOVE DAYS WITH NO NEWS KEPT: 2026-12-14 (chg +1.86%, gap +0.59%, vol 1.56x); 2026-12-15 (chg -1.71%, gap -1.25%, vol 0.85x); 2026-12-17 (chg -2.21%, gap -1.65%, vol 1.10x)
 
-## BN4.SI - Keppel Ltd | window 2026-12-10 to 2026-12-25 (last bar 2026-12-24) | kept 1 of 9 items
-Dropped: 6 no price-relevant event type; 2 company not in headline
+## BN4.SI - Keppel Ltd | window 2026-12-14 to 2026-12-28 (last bar 2026-12-28) | kept 1 of 8 items
+Dropped: 6 no price-relevant event type; 1 company not in headline
 2026-12-21 | DEAL | Keppel Completes US$957 Million Divestment of Six Operational Rig SPVs to Keppel Offshore Fund | imarinenews | https://www.imarinenews.com/42110.html | SINGLE-SOURCE | day 2026-12-21: chg +2.00% gap +0.94% vol 0.61x BIG MOVE | Keppel informed its shareholders that the InitiaKeppel to approximately US$16 million (approximately S$21 million) (the “Holdback Amount”) would be payable on a deferred basis following Completion, in ...
-BIG-MOVE DAYS WITH NO NEWS KEPT: 2026-12-11 (chg -1.54%, gap -1.90%, vol 0.70x); 2026-12-14 (chg +1.81%, gap +1.20%, vol 0.72x); 2026-12-18 (chg +1.67%, gap +1.32%, vol 1.53x); 2026-12-22 (chg +0.58%, gap +1.38%, vol 0.39x)
+BIG-MOVE DAYS WITH NO NEWS KEPT: 2026-12-14 (chg +1.81%, gap +1.20%, vol 0.72x); 2026-12-18 (chg +1.67%, gap +1.32%, vol 1.53x); 2026-12-22 (chg +0.58%, gap +1.38%, vol 0.39x)
 
-## BS6.SI - Yangzijiang Shipbuilding | window 2026-12-10 to 2026-12-25 (last bar 2026-12-24) | kept 0 of 28 items
-Dropped: 17 company not in headline; 10 no price-relevant event type; 1 commentary / opinion / other
+## BS6.SI - Yangzijiang Shipbuilding | window 2026-12-14 to 2026-12-28 (last bar 2026-12-28) | kept 0 of 24 items
+Dropped: 15 company not in headline; 8 no price-relevant event type; 1 commentary / opinion / other
 No price-relevant company news kept in the window.
 BIG-MOVE DAYS WITH NO NEWS KEPT: 2026-12-15 (chg +2.04%, gap +0.23%, vol 1.38x); 2026-12-16 (chg -1.56%, gap -1.33%, vol 1.22x)
 
-## U96.SI - Sembcorp Industries | window 2026-12-10 to 2026-12-25 (last bar 2026-12-24) | kept 15 of 131 items
-Dropped: 59 no price-relevant event type; 6 commentary / opinion / other; 5 company not in headline; 5 mentioned in passing (list of names); 1 research or commentary by the company about others; 38 merged as repeat coverage; 2 lower-ranked items over the 15-item cap
+## U96.SI - Sembcorp Industries | window 2026-12-14 to 2026-12-28 (last bar 2026-12-28) | kept 15 of 132 items
+Dropped: 62 no price-relevant event type; 5 mentioned in passing (list of names); 4 commentary / opinion / other; 4 company not in headline; 1 research or commentary by the company about others; 39 merged as repeat coverage; 2 lower-ranked items over the 15-item cap
 2026-12-23 | DEAL | Sembcorp unit signs $660 million gas supply deal with Aster Power (+12 similar reports) | The Straits Times | https://www.straitstimes.com/business/sembcorp-unit-signs-660-million-gas-supply-deal-with-aster-power | CORROBORATED | day 2026-12-23: chg -0.16% gap +0.47% vol 0.46x | SINGAPORE – Singapore’s Sembcorp Industries said on Dec 23 its unit had signed a $660 million agreement to supply natural gas to Aster Power, a unit of the Chandra Asri-Glencore joint venture Aster ...
 2026-12-22 | DEAL | TotalEnergies, Sembcorp establish LNG bunkering joint venture in Singapore | TradeArabia | https://news.google.com/rss/articles/CBMiswFBVV95cUxPanlnSUJJR3RvYk1JUEpUY0xuNXhTYVdTUkg5UTBqOGhDVFplbzZ1NlBxd2lKalVsbEhpeDk5aTZVRW5Na2JUVmd2aFZfVS14SXBBbWVuMVYxM2dDNE1NbXJQVjV2Ry1IeHdEUWh5dHVQdFh5U1JPM0I5TFNNQ1JEUzcwdmlWeHFPMEdrRDdULWV0NGtXdjdOX1l3enh3bWszeDgxX2xqNkhOWEw3OTJyZk52Zw?oc=5 | CORROBORATED | day 2026-12-22: chg +0.63% gap +0.00% vol 1.00x | SUMMARY NOT RETRIEVED - open the link before relying on the headline
 2026-12-19 | DEAL | TotalEnergies and Sembcorp Sign 50:50 Joint Venture Agreement to Expand Singapore’s Marine LNG Supply | EuropaWire | https://news.europawire.eu/totalenergies-and-sembcorp-sign-5050-joint-venture-agreement-to-expand-singapores-marine-lng-supply/2026/12/19/00/24/03/195730/ | CORROBORATED | day 2026-12-21: chg +0.47% gap +0.47% vol 0.68x | The agreement builds on the LNG bunkering licence awarded to the TotalEnergies-Sembcorp consortium by the Maritime and Port Authority of Singapore in July 2026. Help secure the long-term availability ...
@@ -386,11 +385,11 @@ Dropped: 59 no price-relevant event type; 6 commentary / opinion / other; 5 comp
 2026-12-15 | DEAL | InnovestX Sees BGRIM Unlocking THB26 Billion in Investment Capacity through Sembcorp Deal | kaohoon international | https://www.kaohooninternational.com/markets/596516 | SINGLE-SOURCE | day 2026-12-15: chg +1.65% gap -1.15% vol 2.03x BIG MOVE | InnovestX maintains Outperform on BGRIM, expecting Sembcorp partnership to unlock THB26 billion in investment capacity and reduce leverage.
 2026-12-14 | DEAL | Sembcorp Shares Jump 3% on $441 Million Thailand Power Deal | ChemAnalyst | https://www.chemanalyst.com/NewsAndDeals/NewsDetails/sembcorp-shares-jump-3-on-441-million-thailand-power-45917 | SINGLE-SOURCE | day 2026-12-14: chg +3.94% gap +0.17% vol 2.61x BIG MOVE | Sembcorp will invest S$441 million in two Thai energy businesses, expanding its LNG operations while advancing a major UK data centre project.
 2026-12-14 | DEAL | BGRIM to Raise THB11.56 Billion through Strategic Partnership with Singapore’s Sembcorp | kaohoon international | https://news.google.com/rss/articles/CBMiYEFVX3lxTE82UU9rLWY1dUVRQnBRanJyRmZRYWpYWFlqTDdkNzRaOWNMd0VFWVRsd2lUcGEwblhrM3djaGlzQmdMbm9DWFFzM25rZmlEQnRKOXBqNjlYWjZjWDlHeUxYNg?oc=5 | SINGLE-SOURCE | day 2026-12-14: chg +3.94% gap +0.17% vol 2.61x BIG MOVE | SUMMARY NOT RETRIEVED - open the link before relying on the headline
-BIG-MOVE DAYS WITH NO NEWS KEPT: 2026-12-10 (chg +1.06%, gap +0.00%, vol 1.96x); 2026-12-11 (chg +2.10%, gap -0.52%, vol 3.09x)
+BIG-MOVE DAYS WITH NO NEWS KEPT: none
 
-## Z74.SI - Singtel | window 2026-12-10 to 2026-12-25 (last bar 2026-12-24) | kept 7 of 56 items
-Dropped: 21 no price-relevant event type; 11 company not in headline; 6 commentary / opinion / other; 3 mentioned in passing (list of names); 8 merged as repeat coverage
-2026-12-24 | DEAL | SK Telecom And Singtel Extend 6G Partnership Through 2029 With Joint White Paper (+8 similar reports) | The Daily Scrum News | https://www.thedailyscrumnews.com/sk-telecom-and-singtel-extend-6g-partnership-through-2029-with-joint-white-paper/ | CORROBORATED | day 2026-12-24: chg -0.23% gap +0.00% vol 0.23x | SK Telecom and Singtel announced on December 23 that they have extended their partnership on next generation communications technology by three years, carrying their joint work through 2029. The two ...
+## Z74.SI - Singtel | window 2026-12-14 to 2026-12-28 (last bar 2026-12-28) | kept 7 of 56 items
+Dropped: 20 no price-relevant event type; 12 company not in headline; 5 commentary / opinion / other; 3 mentioned in passing (list of names); 9 merged as repeat coverage
+2026-12-24 | DEAL | SK Telecom And Singtel Extend 6G Partnership Through 2029 With Joint White Paper (+9 similar reports) | The Daily Scrum News | https://www.thedailyscrumnews.com/sk-telecom-and-singtel-extend-6g-partnership-through-2029-with-joint-white-paper/ | CORROBORATED | day 2026-12-24: chg -0.23% gap +0.00% vol 0.23x | SK Telecom and Singtel announced on December 23 that they have extended their partnership on next generation communications technology by three years, carrying their joint work through 2029. The two ...
 2026-12-23 | DEAL | SK Telecom, Singtel extend MOU to deepen network, security and service cooperation | 헤럴드경제 | https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qMFVtcWtHQkZpQTV0RDdsd0NwbWs2WndVbHR4YW1nb3EtQWtVdlF0V3FDZjA1eGtkT2VROGVPeUlENzc1VTdENW9fMDJyMXhXcWlSZFpOaw?oc=5 | SINGLE-SOURCE | day 2026-12-23: chg +0.71% gap +0.00% vol 0.34x | SUMMARY NOT RETRIEVED - open the link before relying on the headline
 2026-12-22 | CAPITAL | Iggy's Journal: Is Singtel's Dividend Covered by Its Cash? 3 Checks to Run Before You Count It Tue 22 Dec 2026 /… | Longbridge | https://news.google.com/rss/articles/CBMiWEFVX3lxTE4weXdwZXZQbUdWRW1ERTU1TlRPYkhEQmFXdzBIYWV3bUl5UnY0UXVyRTdnNVpaaHp1dzAzOVpZXzdLSWYwSE5FUkxjTEJwU2pjUVh4bGI3Z1A?oc=5 | SINGLE-SOURCE | day 2026-12-22: chg +0.71% gap +0.95% vol 0.39x | SUMMARY NOT RETRIEVED - open the link before relying on the headline
 2026-12-21 | CAPITAL | Singtel: The one Temasek-backed stock I would pick Extra dividends are always welcome. | Longbridge | https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GcW9iNmRSSU9yZ2ludnhObWhRaTFqa3hVMm5QUE56LUtOZWJIcHNuel82c2RsVy1OZV91MUFZYTVrVXpaUFM2QXNIU1hOc0U0Zl9sOWtjNkU?oc=5 | SINGLE-SOURCE | day 2026-12-21: chg +0.48% gap -1.19% vol 0.44x BIG MOVE | SUMMARY NOT RETRIEVED - open the link before relying on the headline
@@ -399,7 +398,7 @@ Dropped: 21 no price-relevant event type; 11 company not in headline; 6 commenta
 2026-12-14 | CAPITAL | Singtel stock: Interim dividend paid on December 11, 2026 | AD HOC NEWS | https://www.ad-hoc-news.de/boerse/news/corporate-news/singtel-stock-interim-dividend-paid-on-december-11-2026/70670364 | SINGLE-SOURCE | day 2026-12-14: chg +0.48% gap +0.00% vol 0.43x | Singtel completed its FY2027 interim dividend payment on December 11. The distribution combines a core dividend with a value-realisation component. The next final dividend is expected with the company ...
 BIG-MOVE DAYS WITH NO NEWS KEPT: 2026-12-17 (chg -1.65%, gap +0.24%, vol 0.76x)
 
-## SPCX - SpaceX | window 2026-12-10 to 2026-12-25 (last bar 2026-12-24) | kept 10 of 261 items
+## SPCX - SpaceX | window 2026-12-10 to 2026-12-28 (last bar 2026-12-24) | kept 10 of 261 items
 Dropped: 118 no price-relevant event type; 59 commentary / opinion / other; 55 company not in headline; 14 mentioned in passing (list of names); 3 research or commentary by the company about others; 2 merged as repeat coverage
 2026-12-24 | DEAL | SpaceX Stock Rises on Starship Milestone, AI Power Deals, and Ukraine Clarity | Barron's | https://news.google.com/rss/articles/CBMif0FVX3lxTE5FdjFTNjAzV1F0dV9XQ0s2TUdlRV9aMDAwSGZpX3p0Q3AxVFFpRi1YeGNJdWNNenoyTUNNdm85Ukg4WUdsbzhyRDhoNzRvWC1Gd3hZT0NxX1NzLW1tajFfSjlJcjZjYk5IcXNFZGQycDA4eTJ5VkJ5QnAtQV9UUnc?oc=5 | SINGLE-SOURCE | day 2026-12-24: chg +0.15% gap +1.03% vol 0.38x BIG MOVE | SUMMARY NOT RETRIEVED - open the link before relying on the headline
 2026-12-22 | RESULTS | First Half of SpaceX Double Catch Is Complete | Bloomberg | https://finance.yahoo.com/video/first-half-spacex-double-catch-214621852.html | SINGLE-SOURCE | day 2026-12-22: chg -0.94% gap -0.44% vol 0.75x | SpaceX's Starship blasted off from its base in Texas Monday afternoon carrying 24 Starlink satellites. A few minutes later, the ship's booster successfully came back to Earth and was captured on the launchpad. Now for the first time, SpaceX wants to catch both halves of the ship in the same ...
@@ -413,7 +412,7 @@ Dropped: 118 no price-relevant event type; 59 commentary / opinion / other; 55 c
 2026-12-11 | DEAL | SpaceX and Tesla Just Scrapped Their Merger. Why I Wouldn't Buy Either Stock Right Now. | The Motley Fool | https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTdTaVppUGNoY1ZrV0FxRXNRRWlnc0NTMUFwSW4xbE8yUE5IVlV3ZkFheHlZYkZMNGhjREthRnhDYV8xdi1Hbjh5NS05OFRtSWE0Y2hnZDhScEgyYUxOTTlNOEN0d3NSd0NrMzdqODFObFAyQXpMOXhWNTNJcm51UmMtZkFpaWc5cXhxQS1Eb0N3OWFxOC15eVNDQUF6RzVjRjV5WEszOW53NTBIOHB1TTZ2R21WY2wxWl9kVkw4SkNZdzc4b1E?oc=5 | SINGLE-SOURCE | day 2026-12-11: chg +3.98% gap -0.40% vol 2.38x BIG MOVE | SUMMARY NOT RETRIEVED - open the link before relying on the headline
 BIG-MOVE DAYS WITH NO NEWS KEPT: 2026-12-15 (chg +1.57%, gap +0.02%, vol 1.05x); 2026-12-18 (chg +1.04%, gap -0.54%, vol 3.70x); 2026-12-23 (chg +3.03%, gap +2.39%, vol 0.98x)
 
-## MRVL - Marvell Technology | window 2026-12-10 to 2026-12-25 (last bar 2026-12-24) | kept 9 of 174 items
+## MRVL - Marvell Technology | window 2026-12-10 to 2026-12-28 (last bar 2026-12-24) | kept 9 of 174 items
 Dropped: 73 company not in headline; 42 no price-relevant event type; 41 commentary / opinion / other; 4 mentioned in passing (list of names); 1 research or commentary by the company about others; 4 merged as repeat coverage
 2026-12-25 | RATING CHANGE | Marvell (MRVL) Upgraded to Strong Buy: Here's Why | Yahoo Finance Australia | https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZUM4NnZrYjgzN2dUbE41UTRMVFJxNW9NMTUwcnZibHhlVE9ibTBibVlEYjdTTmFyWU9lRUlIbFlNMGt6aVhEVUdTcC1Td3U4aXZVWENfT21DeElZQ1c2UWxFekVpWXZhNUZ3QnhnLUNxS2ZIS3ZZMi1MRUttdGtoOGVlUmd5djhN?oc=5 | SINGLE-SOURCE | day: reaction not yet observable | SUMMARY NOT RETRIEVED - open the link before relying on the headline
 2026-12-23 | REGULATORY / LEGAL | Marvell (MRVL) Stock May Trade At A Premium As Export Curbs Return | Yahoo Finance | https://news.google.com/rss/articles/CBMimAFBVV95cUxOMlg3S0NpTWM4V0NrWWVUTl9HaVg1MVdDckctTi0zdWdPeG5vU3ZKOTRxT0l2N2h4Rnh2Y3RrVGZYVlI1QTR5WVY2Tk5XM1ExcTF6VnB0NEZNbmJDZnI3NzcyamR2NUxseHpLaEtPQ3RFOGZ3SGE5aG8wS2w0eXBCUG0wdUNUUjJIZGpMdFFGSWRxcnNtdGdybA?oc=5 | SINGLE-SOURCE | day 2026-12-23: chg +1.89% gap -2.19% vol 0.44x BIG MOVE | SUMMARY NOT RETRIEVED - open the link before relying on the headline
@@ -426,7 +425,7 @@ Dropped: 73 company not in headline; 42 no price-relevant event type; 41 comment
 2026-12-10 | DEAL | Marvell Technology Sees AI Growth Through 2028, Defends $11 Billion Lumentum Deal Synergies | Yahoo Finance | https://news.google.com/rss/articles/CBMingFBVV95cUxONC01WGw3UFBzdzAzSjdBZF9CU3h2V01JYmxyZDVLVmNsdFp1bGlhMlMzQllaU1o4R0swcXBteU1ZWElWczI2bHI2UGRDenhEbzN3NndxaHF1bWs3aGY3SnMzbTJYekx0d09vZmNoOXVJdzI5REx2MFNXUGtZZ0NXVV9hSjY2a1dZZDN0QzhaRU5ENFYtTXROU0NOVTFlQQ?oc=5 | SINGLE-SOURCE | day 2026-12-10: chg -5.66% gap -1.35% vol 0.73x BIG MOVE | SUMMARY NOT RETRIEVED - open the link before relying on the headline
 BIG-MOVE DAYS WITH NO NEWS KEPT: 2026-12-17 (chg +11.02%, gap +3.74%, vol 1.16x); 2026-12-18 (chg -0.84%, gap -2.48%, vol 1.23x); 2026-12-22 (chg -7.64%, gap -6.03%, vol 0.90x); 2026-12-24 (chg -2.41%, gap -1.38%, vol 0.28x)
 
-## MU - Micron Technology | window 2026-12-10 to 2026-12-25 (last bar 2026-12-24) | kept 15 of 245 items
+## MU - Micron Technology | window 2026-12-10 to 2026-12-28 (last bar 2026-12-24) | kept 15 of 245 items
 Dropped: 70 no price-relevant event type; 68 commentary / opinion / other; 60 company not in headline; 11 mentioned in passing (list of names); 1 research or commentary by the company about others; 10 merged as repeat coverage; 10 lower-ranked items over the 15-item cap
 2026-12-24 | REGULATORY / LEGAL | Wolfspeed shares tick up after Micron formalizes 9.6% stake via SEC filing | Investing.com | https://finance.yahoo.com/markets/stocks/articles/wolfspeed-shares-tick-micron-formalizes-231043897.html | SINGLE-SOURCE | day 2026-12-24: chg -1.41% gap -0.80% vol 0.39x | Investing.com -- Shares of Wolfspeed Inc (NYSE:WOLF) rose around 1% in after-hours trading on Wednesday after a regulatory filing confirmed that Micron Technology Inc (NASDAQ:MU) has formally taken a 9.6% equity stake in the Durham, North Carolina-based semiconductor maker. According to a Schedule 13G filed with the Securities and Exchange ...
 2026-12-23 | REGULATORY / LEGAL | Micron Technology (MU) After The House Passed New AI Chip Export Controls | Yahoo Finance | https://finance.yahoo.com/technology/ai/articles/micron-technology-mu-house-passed-011038255.html | SINGLE-SOURCE | day 2026-12-23: chg -0.37% gap -1.67% vol 0.58x BIG MOVE | On 22 December 2026, the US House approved new export controls on AI chips and advanced semiconductor tools affecting Micron Technology (NasdaqGS:MU). The legislation targets shipments of high performance AI processors and cutting edge manufacturing equipment from US suppliers to China. Micron has recently committed to multi billion dollar investments ...
@@ -445,7 +444,7 @@ Dropped: 70 no price-relevant event type; 68 commentary / opinion / other; 60 co
 2026-12-10 | RATING CHANGE | MU Stock Warning: Why This Analyst Just Downgraded Micron Stock | Yahoo Finance | https://news.google.com/rss/articles/CBMimAFBVV95cUxPZjdiNEJabWJhYWpMeEVzSFJ4d2ZPX25JYWItdEctbGVsQjkydGEwRm53RnRsLWlmYjJMcHNFcXRZbG9ud0gtZUluS2tTckJBV0ZhbnpVNjRhbHZ3MXZfMktvYWxNU180QzREYXRrdlhsV2VkcFJGR2RHR0VtSXQteGRmWTdfUkxGLWhVUzBKa1IxVVNNOGU3ZA?oc=5 | SINGLE-SOURCE | day 2026-12-10: chg -3.97% gap -1.82% vol 1.28x BIG MOVE | SUMMARY NOT RETRIEVED - open the link before relying on the headline
 BIG-MOVE DAYS WITH NO NEWS KEPT: 2026-12-11 (chg +6.62%, gap +2.54%, vol 1.17x)
 
-## NVDA - Nvidia | window 2026-12-10 to 2026-12-25 (last bar 2026-12-24) | kept 15 of 417 items
+## NVDA - Nvidia | window 2026-12-10 to 2026-12-28 (last bar 2026-12-24) | kept 15 of 417 items
 Dropped: 208 no price-relevant event type; 77 commentary / opinion / other; 71 company not in headline; 7 mentioned in passing (list of names); 6 research or commentary by the company about others; 21 merged as repeat coverage; 12 lower-ranked items over the 15-item cap
 2026-12-23 | RATING CHANGE | S&P's credit downgrade of Nvidia should not be ignored | Yahoo Finance Video | https://finance.yahoo.com/video/sps-credit-downgrade-of-nvidia-should-not-be-ignored-145316753.html | SINGLE-SOURCE | day 2026-12-23: chg +4.36% gap -0.76% vol 0.70x BIG MOVE | Yahoo Finance Executive Editor Brian Sozzi discusses S&amp;P Global (SPGI) cutting Nvidia's (NVDA) credit rating from AA to AA- with a negative outlook, citing management oversight, internal controls, and unresolved investigations.
 2026-12-23 | RATING CHANGE | S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny | Reuters | https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5 | SINGLE-SOURCE | day 2026-12-23: chg +4.36% gap -0.76% vol 0.70x BIG MOVE | SUMMARY NOT RETRIEVED - open the link before relying on the headline
@@ -464,7 +463,7 @@ Dropped: 208 no price-relevant event type; 77 commentary / opinion / other; 71 c
 2026-12-10 | REGULATORY / LEGAL | Nvidia CEO Jensen Huang is returning to Capitol Hill as probes into AI chip sales deepen | Associated Press News | https://apnews.com/article/nvidia-jensen-huang-congress-china-80e060ae08258803638e588ab1c1a921 | SINGLE-SOURCE | day 2026-12-10: chg -5.46% gap -1.57% vol 0.73x BIG MOVE | Nvidia’s embattled CEO Jensen Huang is expected back on Capitol Hill for a classified interview as lawmakers probe the national security risks of his company’s chips making their way to China.
 BIG-MOVE DAYS WITH NO NEWS KEPT: 2026-12-11 (chg +1.56%, gap -0.18%, vol 0.75x); 2026-12-14 (chg -3.07%, gap -0.17%, vol 0.62x)
 
-## PLTR - Palantir | window 2026-12-10 to 2026-12-25 (last bar 2026-12-24) | kept 15 of 217 items
+## PLTR - Palantir | window 2026-12-10 to 2026-12-28 (last bar 2026-12-24) | kept 15 of 217 items
 Dropped: 94 no price-relevant event type; 51 commentary / opinion / other; 39 company not in headline; 4 mentioned in passing (list of names); 2 research or commentary by the company about others; 7 merged as repeat coverage; 5 lower-ranked items over the 15-item cap
 2026-12-25 | REGULATORY / LEGAL | US rights group urges probe into Palantir over co-founder’s Islamophobic remarks | Anadolu Ajansı | https://www.aa.com.tr/en/americas/us-rights-group-urges-probe-into-palantir-over-co-founder-s-islamophobic-remarks/4170522 | SINGLE-SOURCE | day: reaction not yet observable | Joe Lonsdale’s comments suggested that anti-Muslim prejudice influenced the company’s founding, says CAIR / Anadolu ...
 2026-12-24 | MANAGEMENT | Insider Selling on Palantir Spooks the Crowd; It Hasn’t Slowed My Buying | 24/7 Wall St. | https://finance.yahoo.com/markets/stocks/articles/insider-selling-palantir-spooks-crowd-152737261.html | SINGLE-SOURCE | day 2026-12-24: chg +0.16% gap -0.12% vol 0.39x | Palantir's CEO, CTO, and CFO keep selling shares while one director keeps unloading every month. So why does this investor keep buying, and what did he see in the filings that the panicked crowd ...
