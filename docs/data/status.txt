@@ -1,8 +1,8 @@
 RUN STATUS: OK with gaps
-Run time: 2026-12-28 20:11 SGT
+Run time: 2026-12-29 08:41 SGT
 Market data from (each market runs about 3 hours after its close):
   - SGX: 2026-12-28 20:11 SGT, latest SGX session expected 2026-12-28
-  - US: 2026-12-25 08:41 SGT, latest US session expected 2026-12-24
+  - US: 2026-12-29 08:41 SGT, latest US session expected 2026-12-28
 
 CRITICAL (0): these gaps break the harnesses
   - none
@@ -21,7 +21,7 @@ GAPS (25): expected, marked NOT RETRIEVED in the files
   - [SGX] U96.SI: P/E range covers only 46 months, not 5 years
   - [SGX] Z74.SI: 5-year P/E range marked UNRELIABLE (high is 6x the low, so earnings or book value changed sharply)
   - [SGX] No peers in peers.txt for: BS6.SI, U96.SI, Z74.SI - the harness will suggest some
-  - [US] SPCX: only 136 daily bars (less than a year of history)
+  - [US] SPCX: only 137 daily bars (less than a year of history)
   - [US] SPCX: 5-year P/E range marked UNRELIABLE (covers only 7 months; high above 100 means earnings were near zero in part of the period)
   - [US] MRVL: 5-year P/E range marked UNRELIABLE (covers only 9 months)
   - [US] MU: 5-year P/E range marked UNRELIABLE (covers only 27 months; high is 26x the low, so earnings or book value changed sharply; high above 100 means earnings were near zero in part of the period)
@@ -32,4 +32,4 @@ GAPS (25): expected, marked NOT RETRIEVED in the files
   - Singapore MAS core inflation: feed not yet connected; see the MAS core inflation page
   - Singapore real GDP growth: feed not yet connected; see SingStat GDP releases
   - Singapore manufacturing PMI (SIPMM): published as a press release, not a data feed
-  - News: 1417 items have no summary (paywall or site blocks automated visits)
+  - News: 1445 items have no summary (paywall or site blocks automated visits)
