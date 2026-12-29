@@ -29753,7 +29753,7 @@
   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQczRRYkcxSkU1UmozeWg0bmhjRmx2NmVpSk1PVGdETHp6SnFxUTRMeS1TY1VHRkcxQ3BVYTJSTnpIMnF4d3VtZlZtYml0QXNub3owYmc1cUZ5Z2s0Y2xFVlVSYzBOU1pQbkRfZHdjdkU4UnNIbkFDQVhxNExTNU5YYm5NZGZWMDItTjM2Y3hvd3FKNlRwek9TMXBsNTFGLVVaSFFoUWloMGxpOWpiWldXczJvTjF3UEY1SHdHbE9Ib2NjQUhUMHpONEctWEtsVzRXZkdVWWhLWVVZQdIB3wFBVV95cUxPNGxMWnQySDdVOEFPelpjWkJON3FrRVRQT3FPNE1jZXU5d1ZMVnZnUVdlTkNQSDBjN0RMNW0ybHE1eEh6czRwU2pDcmpmeDZPMnJFVlpOVGdkRXdpXzljbS1iWDdYd281STZib0RXOXNzTnhseVpHS0hTTXhtZDE5M3pEUGFRdmRzVTBHUE1oa0NzYmxhcHI0VUVZQlRVRTFfY2M5TVlhWFJsckpxTTcxUDJfdHBvUTJDLVB6VC1xY2JjNWlpZVpmT0xvNTBlVjFXTTNvcGZHTjFEcmphOGMw?oc=5",
   "summary": "",
   "via": "google",
-  "tag": "SINGLE-SOURCE"
+  "tag": "CORROBORATED"
  },
  "D05.SI::dbsbankhongkonglimited59627hkseasonalreturnschart": {
   "ticker": "D05.SI",
@@ -29773,7 +29773,7 @@
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQSEwxTUpabzRjbmVvLW9OeWQtbnBITy10SXRuc3doMzJfQzFQOU43UERNSmduOVFiME9LWVdhYnhWeVpKVFJBYUpBdHFJOGRZaU9mUC1hYjlSNURZN1U0bU5R?oc=5",
   "summary": "",
   "via": "google",
-  "tag": "SINGLE-SOURCE"
+  "tag": "CORROBORATED"
  },
  "D05.SI::dbsbankhongkonglimited57198hk": {
   "ticker": "D05.SI",
@@ -29803,7 +29803,7 @@
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41V0tnanZPWmppSG9LanBpMTRhTzRZV0F0Z0FKeXpmU1B4eVVRcXI1QkloWlRBLXFWdjZncHdUcmtkLUZKc1lTVzNTR3V4bWl1QlRN?oc=5",
   "summary": "",
   "via": "google",
-  "tag": "SINGLE-SOURCE"
+  "tag": "CORROBORATED"
  },
  "D05.SI::dbsgroupholdingsltddbsdfstockpricenewsquotehistory": {
   "ticker": "D05.SI",
@@ -31333,6 +31333,236 @@
   "url": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-palantir-technologies-inc-130003058.html",
   "summary": "Palantir Technologies (PLTR) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
   "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "D05.SI::dbsbankhongkonglimited59627hkoptionschainyahoofinance": {
+  "ticker": "D05.SI",
+  "date": "2026-12-29",
+  "title": "DBS BANK (HONG KONG) LIMITED (59627.HK) Options Chain - Yahoo Finance",
+  "source": "Yahoo! Finance Canada",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4ya1pPS2VGRjQtdlJmaTJqZkVsZDNxZ3hJN2k2a1FlMWFreVptYjhuTkw3Sm1tVzBtZzBDYzlXMmZMa2x2ak1SZDFXMmJWYlowWFFqSUdtczA3dVd3X1ZLQUNB?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "D05.SI::dbsbankhongkonglimited62960hkstockmajorholders": {
+  "ticker": "D05.SI",
+  "date": "2026-12-28",
+  "title": "DBS BANK (HONG KONG) LIMITED (62960.HK) stock major holders",
+  "source": "Yahoo Finance UK",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xT0loWFpDWGx1YWtORTlzRjhtYlBtdUlEZHB5RHFPNDBqemViUXcyQ1RzSy1OUlJDR1ltd213eTFrdG42ZUhuZDc4SV8xTlJFMFY2Y09mUXdkT1RjNnhXSHhB?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "D05.SI::dbsbankhongkonglimited59627hkinteractivestockchart": {
+  "ticker": "D05.SI",
+  "date": "2026-12-28",
+  "title": "DBS BANK (HONG KONG) LIMITED (59627.HK) interactive stock chart",
+  "source": "Yahoo Finance UK",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hQ25SWkhDS01tdjlnNVBxUldPUURIRkVXVHAwU0tsUzY1M2VsaldKdEZkb1g3N0tISXRkSzQyaWk2ellQeWdiUVJ2dWFaaEY5LTMxZFktZ0lkM2drUW9F?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "D05.SI::irfcraises100millionyenloanfromdbsbanktorefinancerupeedebt": {
+  "ticker": "D05.SI",
+  "date": "2026-12-28",
+  "title": "IRFC raises $100 million yen loan from DBS Bank to refinance rupee debt",
+  "source": "FlipItMoney",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTXFBdDhNTVh1bzQ3UVFKNGVXdWtPV0cwY1VwcUt3d3IwRkQ3T3RRVWw1UXVQX0hKbnhFekZCUFBQUi1DMWUwQjJjMWRmWXdtcEN3MWFiTGJlZ1V0ZjBtVWdCR3VtQWNvLS1BSVlrMnlNbWJTQ1ZHc1J4QVM1bHM3UXpnX3pDRkRsZTllcFd6cWhRYzljd1NrdWZwMWQ2dw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "D05.SI::dbsgroupholdingsadrdbsdyotcmktsstockpricenews": {
+  "ticker": "D05.SI",
+  "date": "2026-12-25",
+  "title": "Dbs Group Holdings ADR (DBSDY: OTCMKTS) Stock Price & News",
+  "source": "Google",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90V09DVjVRb0xOTUdLZGxRNWhKeFc5a3k3dkZ5N1NkbEpCOWRsTWdhTEI2REJYS082dTNMYndtMHNMOXhOV290VGhxUFdDQzYxUXpyUEFPZndzc3RMNEsw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "O39.SI::ocbcis15offitspeakisthisabuyingopportunityoradividendtrapindisguise": {
+  "ticker": "O39.SI",
+  "date": "2026-12-29",
+  "title": "OCBC is 15% off its peak. Is this a buying opportunity or a dividend trap in disguise?",
+  "source": "Longbridge",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02LTliNGloYVlySk1xa05YRlJjcS0wLVNXUWx6RkpaN3kwZ1ZZVjM0V0lfVkhmR1ZzdHd6eEoyd0ExLU96U2s0UkNwZE5oSDFWNXo3ZTZqVnZ1N3Ft?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "O39.SI::ocbcextends22000milessignupbonusonrewardsand90ncards": {
+  "ticker": "O39.SI",
+  "date": "2026-12-29",
+  "title": "OCBC extends 22,000 miles sign-up bonus on Rewards and 90°N cards",
+  "source": "Mainly Miles",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeVZOa2JkaHktMW1YY05ZZG1IVnlUUEk5VGxETEJLcVlVTXF2TzZNb3lQWjJ1eXk3dVZkVnJGQmppY2hONUw0eFMyM0xURnRfSGZtNmM2X2NBU1FBTnd1WGRodXBaWHhxWWd5THktTDRRMTFPSTlOYWNQNnJzRG9QbnZLUU9EZVR2Unktbk1Vcw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "O39.SI::dbsd05sguobu11sgocbcbanko39sg": {
+  "ticker": "O39.SI",
+  "date": "2026-12-28",
+  "title": "$DBS (D05.SG)$ $UOB (U11.SG)$ $OCBC Bank (O39.SG)$",
+  "source": "Moomoo",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM1FtZU54d3psU2NwSzFVM2tsaGJyZFl6cHpUenRTV2R6WVhPUjVvaEpLTFlNbF9Qenk2Rm9UX0tMd2tLODdjeFFqOGc3djNsaVc1VEswNkVITVM3VHI0aGMwVkZtbURLUU1tSmJtN0tCckl3WHlHa0FiWnc1aGNQdGtqb1p4M3JqMG9XaExtb1lUX0xtRUlF?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "O39.SI::ocbcmalaysiahanabankpartnertoboostmalaysiasouthkoreatradeandinvestment": {
+  "ticker": "O39.SI",
+  "date": "2026-12-24",
+  "title": "OCBC Malaysia, Hana Bank partner to boost Malaysia-South Korea trade and investment",
+  "source": "KLSE Screener",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUjVfUjg0dWpZR25YbUJtUzNIWkYybmtRNGg0aGtGYV9oVlZpZl9JQUZMNUJaVmgyQkNUQ3F6ZmN5SVU0azlSR1l4SWxoU0g2MWdrb3VfRHFXbE1lcjd5R1lLNTRUTXBUMk5QOFhROF9Id1pSNG5NYzQyRm9zR05fVmFTWTctLUtxMU9TWDlTeUZOS2Nab0VyaVJkQnhaaVVIejlVai1RWXJmbUdwdzZySHdCbW1EZGw5NmhMc0RJeGZseXZyRVRoRlZ4VWo?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U11.SI::techcombankinternationalsignsfirstmouwithuob": {
+  "ticker": "U11.SI",
+  "date": "2026-12-28",
+  "title": "Techcombank International signs first MoU with UOB",
+  "source": "Vietnam Investment Review - VIR",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd2NjRmZjWXE5SDZ2TEJjZV9JeUxGQlNUWkRsdzhVQm9VMHYwcEh5WmlwUXRQUThsdVctTlFZem5qU25Iczc5ME95ZkN1cXVWQi1WQl9kU0FoWkgxWVBJUURJQXBZMF9fdFBPOWM1M3g5Yk1URW1pQVp4OGpDZlM0NjVnc0FmcFQw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U11.SI::forumfightingscamsstartswithtakingtheinitiativetoreportthem": {
+  "ticker": "U11.SI",
+  "date": "2026-12-28",
+  "title": "[Forum] Fighting scams starts with taking the initiative to report them",
+  "source": "联合早报",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMl9rZU9pRnBQQzYwZzdENFVJcmFpU01Vd0VSM0RrWm1nYkpPZjNLUW1vY3RLWUFJOHhMOGVjSnA5NlpraHNLVmt4alBMWklsekR4cGRDQ1IxcWd1SFFTR0JUMFdQVi0zVkhCa3ZPSXNQUkNEcmR6T09rZHhuZEV3WUhieGtJWHh2NlFybVNzUktfUEJ1YmN4WFoteUhKUQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U11.SI::uobdirectoracquires478sharesforsg20000": {
+  "ticker": "U11.SI",
+  "date": "2026-12-28",
+  "title": "UOB Director Acquires 478 Shares For SG$20,000",
+  "source": "MarketScreener",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSVRQcERFVHBXV25MOWswSDRCMV96eUNVWXZWOXlfb204NWJwYzU1Nk1sam9DV20wLVNBSGdPQmpYWHF2SmljN19oU3IzVFRCb2lKM0drUFRZRWIwWjM3UVRfX3JPUXJrQ203VHlHZEJSY0ZjUWN5WG5qSlpqYmtneG5VN24wbHg5U1hwdFF4bWhxWXowMldsSDl2amhFRGR4dHNSUDNsS29RNHlvZU9vV1BHaDEzVEhMU3N6OW9KaTBaXzdIQ19ySUJ4UHJfWWNRekRDbQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U11.SI::unitedoverseasbanklimitedmarketcapsgxu11": {
+  "ticker": "U11.SI",
+  "date": "2026-12-23",
+  "title": "United Overseas Bank Limited Market Cap – SGX:U11",
+  "source": "TradingView",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yTE9NLVdpbTVyX1lwbnM2MUZXaU5fV3RwN3E3LWZnX1VxNTgzTFFabUdUaXJGaVBaUldoNUZQYnoxRFUzYUFudEkzdklpekNtM085a2UtYllBUXVwTFJXRGx4RWxoc3dRN1NkY0hmWVBHM0hT?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U11.SI::singaporecoreinflationquickensascostpressurespersist": {
+  "ticker": "U11.SI",
+  "date": "2026-12-23",
+  "title": "Singapore Core Inflation Quickens as Cost Pressures Persist",
+  "source": "Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcndCZGF2bjhBeGRMaEdMOWFCRzJNZDl6aTkzYk83QjAtaHp4YlRCWDZwWjdnR0ppYjdrckFwVkREMHFxRF9oaGE1UDctNktROVpqLW1kMFVxUDctQUE0Y3cweDhRMG5YdzlHUi1LenZoRjl1TEE3WEZFY3ZqbTBOMzA0QUNXSHlIaS1LOEc1aFVGTkZvMWhGTEpNYktCTTFPVHVRWW9aVjJoWElzZ1hKZVp3?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U11.SI::singaporesharesclimbnearly15onbankingstrengthtechledusrally": {
+  "ticker": "U11.SI",
+  "date": "2026-12-21",
+  "title": "Singapore Shares Climb Nearly 1.5% on Banking Strength, Tech-Led US Rally",
+  "source": "Yahoo Finance Singapore",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaFlJTFJJQXBGdkdseko5OHQ0TUh4dmZ6ai1qcUdTTUJfNE1na0FFYzFnb0p1NWEwcnBnVzZzRGhoQmVpaEh5cWlSanVDVW4xMnZ0Q0dhQUpCZEJxZ0dIZDI3M0NFUjdlWWowX1RCY1RKTThYaEZnYWNNZ0FHaVVtckE0VW9yREE?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U11.SI::changiairportdatabreachpersonaldetailsof17millionpassengersstolenincyberattack": {
+  "ticker": "U11.SI",
+  "date": "2026-12-11",
+  "title": "Changi Airport data breach: Personal details of 1.7 million passengers stolen in cyberattack",
+  "source": "https://internationalfinance.com/",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQlV6VXZHQk9saDRNNWxXZHY1RGk2UEJpdmxlaTRZa0xBVmFNRFRoUjZjT196cGVEOXR5ZHgzRFhJMFNsTlppTUNSdEZMWkNpUl8xVTFyNENfaGVUYU9Lcm9KandkNHlZd2x5VkVSeXBuYzFYbkx6VzAyN0pUNmhNcGFES2wxdUoxMUIxdHdVTUxWQXlNZXBHODNRUHZLOFJ2a21RNVlhR1pJeVZfaE5NUGs0bGNlVDVFNjlxVVpfQnVFLWxhTTNXZFJVSUE3NGZUQnc?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "BN4.SI::singaporehydrogenstrategydrawslocalenergyfirmsforeigntech": {
+  "ticker": "BN4.SI",
+  "date": "2026-12-09",
+  "title": "Singapore hydrogen strategy draws local energy firms, foreign tech",
+  "source": "Singapore Economic Development Board (EDB)",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOGt0YnFUdnUtNmRCcVF5NFVoTFBhZXFCazlWUGczYWJaTXJaOFIyTjZKWnJtVU9hQjBzMnRkb1ZkQi1CQnRzVGpDZGtSNkVtdHZWRkdxSjJmNDVYXzNKOUVHNC1fczRxNmxiZVB2bjNaOWJLZHRVSEF4MHlEZmlrVXRvUzdvaDg2VUFDTzVpM3lWQkh3VjFEUDZ3a3UwVDhCMVNwMk9mVWZoVDFjR1E?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "BS6.SI::samuderashippingorderstwo2900teuboxshipsfromnaikaizosenforfleetrenewal": {
+  "ticker": "BS6.SI",
+  "date": "2026-12-29",
+  "title": "Samudera Shipping Orders Two 2,900 TEU Boxships from Naikai Zosen for Fleet Renewal",
+  "source": "imarinenews",
+  "url": "https://www.imarinenews.com/42388.html",
+  "summary": "On December 28, Singapore-listed Samudera Shipping Line announced that it has signed a contract with Japan’s Naikai Zosen for the construction of two 2,900 TEU container ships. The new vessels are ...",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U96.SI::stockpicksdbsmaintainsbuyratingonsembcorpindustriesasitpursuesdatacentreopportunities": {
+  "ticker": "U96.SI",
+  "date": "2026-12-29",
+  "title": "Stock picks: DBS maintains ‘buy’ rating on Sembcorp Industries as it pursues data centre opportunities",
+  "source": "联合早报",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdDZUWllla1A1U2o3Q3ZZbVdKMjVXeW14QzlKWWV1VE1CVUR0SVVlZGtDRGlSb0d5VWZYYnBEV0ZNTmw3Y2NxX1dGeHY5UTQxaEJ5X1RLNUJldUVPaVBTdUY1VGxrM1p1NGpTYjhKX1JweGtGLVdlLVdReUs3Tm93c0Nfd2pDV3lhd3dNbEFvNEFLMUFEbk9zajdxSW4ybWZDSllZcm5CM2dCT3VPTHpjQjVndTVEWUtWcjB2YnRRMzJsZE9Tb2NpRW1jM0hIUGJTQUtZRXJMVQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U96.SI::kpigreenenergysembcorpleadsecis1200mwfdreauction": {
+  "ticker": "U96.SI",
+  "date": "2026-12-28",
+  "title": "KPI Green Energy, Sembcorp Lead SECI’s 1,200 MW FDRE Auction",
+  "source": "Construction World",
+  "url": "https://www.constructionworld.in/energy-infrastructure/power-and-renewable-energy/kpi-green-energy-sembcorp-lead-secis-1200-mw-fdre-auction/102480",
+  "summary": "KPI Green Energy emerged as the L1 bidder and secured 100 MW at Rs. 6.12/kWh. Sembcorp Green Infra won 200 MW, while EMIF II Holding VII Cooperatief W.A., backed by A.P. Moller Capital, secured 150 MW ...",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "Z74.SI::best5gsimonlyplansinsingapore": {
+  "ticker": "Z74.SI",
+  "date": "2026-12-17",
+  "title": "Best 5G SIM-only plans in Singapore",
+  "source": "HardwareZone Singapore",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObGFKMkE1czlURGJsRXFVc2s2VENlZEltTVc4b2VnZ3JTaC1ybTdzM00yWE1EZmw5UlVHREFOY0VjZnJpQlE5SW9sZWpDckVoTTI4MGZGbG5XZjBiZHFjYkVuZDRuOHpSNjFwZDI3bTliRjhQMkpkUHQ4N29BRVQyb0RDT0E1Z0ZMYmlPWElLT0QwSVM3?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "Z74.SI::viettelidcparticipatesinvtssubmarinefiberopticcableproject": {
+  "ticker": "Z74.SI",
+  "date": "2026-12-29",
+  "title": "Viettel IDC participates in VTS submarine fiber optic cable project",
+  "source": "news.laodong",
+  "url": "https://news.laodong.vn/thong-tin-doanh-nghiep/viettel-idc-tham-gia-du-an-cap-quang-tren-bien-vts-1824588.ldo",
+  "summary": "In Ho Chi Minh City, Viettel IDC together with Viettel, Singtel and partners participated in the signing and groundbreaking ceremony of the VTS international submarine fiber optic cable.",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "Z74.SI::the2026lifestylestockmarketriseofmicrodramas": {
+  "ticker": "Z74.SI",
+  "date": "2026-12-26",
+  "title": "The 2026 Lifestyle Stock Market: Rise of microdramas",
+  "source": "The Straits Times",
+  "url": "https://www.straitstimes.com/life/entertainment/the-2026-lifestyle-stock-market-rise-of-microdramas",
+  "summary": "Singapore microdramas surge as SPH Media, Viu and Mediacorp expand short-form drama offerings in 2026. Read more at straitstimes.com.",
+  "via": "bing",
   "tag": "SINGLE-SOURCE"
  }
 }

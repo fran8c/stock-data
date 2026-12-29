@@ -1,0 +1,259 @@
+{
+ "symbol": "D05.SI",
+ "market": "SGX",
+ "as_of": "2026-12-29",
+ "expected_session": "2026-12-29",
+ "last_bar": "2026-12-29",
+ "bars_used": 1255,
+ "bars_excluded": [],
+ "currency": "SGD",
+ "tick": 0.01,
+ "main_comparator": "^STI",
+ "comparators": {
+  "^STI": {
+   "last_date": "2026-12-29",
+   "sessions_behind_stock": 0,
+   "rs20_pts": -4.1025,
+   "chg20_pct": -1.9851,
+   "label": "lagging"
+  },
+  "O39.SI": {
+   "last_date": "2026-12-29",
+   "sessions_behind_stock": 0,
+   "rs20_pts": 0.3436,
+   "chg20_pct": -6.4312,
+   "label": "in line"
+  },
+  "U11.SI": {
+   "last_date": "2026-12-29",
+   "sessions_behind_stock": 0,
+   "rs20_pts": -2.5441,
+   "chg20_pct": -3.5435,
+   "label": "lagging"
+  }
+ },
+ "values": {
+  "date": "2026-12-29",
+  "open": 61.5,
+  "high": 62.25,
+  "low": 61.2,
+  "close": 62.17,
+  "volume": 2821250,
+  "dividend": 0.0,
+  "chg_raw_pct": 1.4027,
+  "chg_pct": 1.4027,
+  "gap_pct": 0.3099,
+  "clv": 0.8476,
+  "vol_delta": 2391345.2381,
+  "cvd10": -2720287.8278,
+  "vwap10": 60.4097,
+  "close_vs_vwap10_pct": 2.914,
+  "avg_vol20_prior": 6099513.95,
+  "vol_ratio": 0.4625,
+  "up_days10": 5,
+  "down_days10": 5,
+  "up_vol10": 16889567.0,
+  "down_vol10": 37993578.0,
+  "udvr10": 0.4445,
+  "udvr10_label": "selling-dominated",
+  "vt5_20": 0.4194,
+  "vt5_20_label": "quieter than usual",
+  "chg5_raw_pct": 2.5738,
+  "chg5_pct": 2.5738,
+  "chg10_raw_pct": -0.3846,
+  "chg10_pct": -0.3846,
+  "chg20_raw_pct": -6.0876,
+  "chg20_pct": -6.0876,
+  "divergence": "None",
+  "true_range": 1.05,
+  "atr14": 1.1466,
+  "atr14_pct_of_close": 1.8444,
+  "range5_low": 59.6061,
+  "range5_high": 64.7339,
+  "macd": -1.898,
+  "macd_signal": -2.1495,
+  "macd_hist": 0.2515,
+  "macd_note": "",
+  "sma20": 62.9645,
+  "momentum_proxy": "bearish",
+  "hh20": 67.18,
+  "ll20": 58.9,
+  "hh60": 78.56,
+  "ll60": 58.9,
+  "hh120": 79.05,
+  "ll120": 58.9,
+  "high52w": 79.05,
+  "high52w_date": "2026-09-04",
+  "low52w": 53.5,
+  "low52w_date": "2026-03-09",
+  "bars_in_52w_window": 251,
+  "from_high52w_pct": -21.3536,
+  "from_low52w_pct": 16.2056,
+  "tenkan": 60.575,
+  "kijun": 63.115,
+  "span_a": 69.6175,
+  "span_b": 72.23,
+  "kumo_top": 72.23,
+  "kumo_bottom": 69.6175,
+  "price_vs_kumo": "Below",
+  "tk_state": "Bearish",
+  "chikou": "Bearish Unobstructed",
+  "ichimoku_score": -3,
+  "ichimoku_regime": "Strong Bearish",
+  "darvas_ceiling": 79.05,
+  "darvas_ceiling_date": "2026-09-04",
+  "darvas_floor": 77.4,
+  "darvas_status": "Breakdown Below",
+  "darvas_age_bars": 80,
+  "darvas_old_box": true,
+  "darvas_crossing_date": "2026-09-10",
+  "darvas_crossing_bars_ago": 76,
+  "darvas_crossing_vol_ratio": 1.177,
+  "darvas_crossing_volume_label": "inconclusive",
+  "rs20_STI": -4.1025,
+  "chg20_STI_pct": -1.9851,
+  "STI_close_date": "2026-12-29",
+  "rs20_O39_SI": 0.3436,
+  "chg20_O39_SI_pct": -6.4312,
+  "O39_SI_close_date": "2026-12-29",
+  "rs20_U11_SI": -2.5441,
+  "chg20_U11_SI_pct": -3.5435,
+  "U11_SI_close_date": "2026-12-29",
+  "rs20_main": -4.1025,
+  "rs20_main_label": "lagging",
+  "signal_vwap": 1,
+  "signal_ichimoku": -1,
+  "signal_macd": 1,
+  "signal_cvd": -1,
+  "confluence": "CONFLICTING",
+  "bull_signals": 2,
+  "bear_signals": 2,
+  "signals_available": 4,
+  "volume_confirmation": "NOT APPLICABLE",
+  "confluence_final": "CONFLICTING",
+  "outlook_d1": 1.5,
+  "outlook_week1_low": 60.7654,
+  "outlook_week1_high": 63.5746,
+  "outlook_d2": 6.5,
+  "outlook_week2_low": 59.2461,
+  "outlook_week2_high": 65.0939,
+  "nearest_resistance": 63.115,
+  "nearest_support": 60.575
+ },
+ "reference_levels": {
+  "above": [
+   {
+    "name": "Kijun",
+    "price": 63.115,
+    "dist_pct": 1.52
+   },
+   {
+    "name": "20-bar high",
+    "price": 67.18,
+    "dist_pct": 8.0585
+   },
+   {
+    "name": "Kumo bottom",
+    "price": 69.6175,
+    "dist_pct": 11.9793
+   }
+  ],
+  "below": [
+   {
+    "name": "Tenkan",
+    "price": 60.575,
+    "dist_pct": -2.5655
+   },
+   {
+    "name": "VWAP10",
+    "price": 60.4097,
+    "dist_pct": -2.8315
+   },
+   {
+    "name": "20-bar low / 60-bar low / 120-bar low",
+    "price": 58.9,
+    "dist_pct": -5.2598
+   }
+  ],
+  "notes": []
+ },
+ "outlook": {
+  "start_day": "2026-12-30",
+  "week1_end": "2027-01-01",
+  "week2_end": "2027-01-08",
+  "missing_sessions": [],
+  "closures": [
+   "2027-01-01"
+  ],
+  "early_closes": [
+   "2026-12-31"
+  ],
+  "d1": 1.5,
+  "d2": 6.5,
+  "sqrt_d1": 1.225,
+  "sqrt_d2": 2.55,
+  "week1_low": 60.7654,
+  "week1_high": 63.5746,
+  "week2_low": 59.2461,
+  "week2_high": 65.0939
+ },
+ "calibration_past_year": {
+  "5d_inside": "176",
+  "5d_windows": 246,
+  "5d_share_pct": 71.5447,
+  "10d_inside": "167",
+  "10d_windows": 241,
+  "10d_share_pct": 69.2946
+ },
+ "ex_dividends_last_60_days": [
+  {
+   "date": "2026-11-13",
+   "amount": 0.81
+  }
+ ],
+ "scores": {
+  "note": "Statistics only: the readings behind the harness's pillars. Not advice; GitHub sets no entries, stops, targets or trade labels. The AI harness does the trade reasoning.",
+  "microstructure": {
+   "label": "MIXED",
+   "bullish": 1,
+   "bearish": 2,
+   "readings": "close vs VWAP10 bullish, CVD10 bearish, UDVR10 bearish, divergence/volume trend neutral"
+  },
+  "momentum": {
+   "label": "MIXED",
+   "bullish": 1,
+   "bearish": 2,
+   "readings": "Ichimoku bearish, MACD bullish, RS20 bearish (-4.10 pts vs main benchmark)"
+  },
+  "structure": {
+   "darvas_status": "Breakdown Below",
+   "darvas_old_box": true,
+   "support_dist_pct": -2.5655,
+   "support_dist_atr": 1.391,
+   "resistance_dist_pct": 1.52,
+   "resistance_dist_atr": 0.8241
+  },
+  "ratings_14d": {
+   "upgrades": 1,
+   "downgrades": 1,
+   "items": [
+    {
+     "date": "2026-12-16",
+     "title": "Sea Ltd. Raised to Buy From Hold by DBS Group Research >SE",
+     "source": "Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaXRXSWJ0RmMtRHFMaGRwTnZabEFXU3FzaXBRODRUX0pMTzY2M1d2a3pSVXNyRUdVQUJXdlZId0ZReGI5cVlTaVdDVjdtNjVweFJqZTl2aXJiVFBmMm53ZjhuYVg0MjJSRVNxVm81cm9qdGtHOVMzWVM0YnFwLTg5RzBhU0o2THJUM18zM1VENmVEUQ?oc=5",
+     "direction": 1,
+     "change": "upgrade"
+    },
+    {
+     "date": "2026-12-17",
+     "title": "DBS Group stock: Citi downgrades rating to Neutral",
+     "source": "AD HOC NEWS",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdDdpQVZYN2pwSERKNmZ2Vnd4X3ZJdmgtcm1faWtEUGRoLTEyZXFTbC1TTVNnaWg1X3BELXFrcjc3UDFYd2txZmxXeWJxaDVwRlJuVktiNlNIVHVKQWg0ZVNJSnA5aG9OZmMzdjJkLXIyUDVLcE16a19uNTRhRmhydjJVRTRwblQ2UnhQR0JNbmoyUEY0T3drX25HRTdaNXdNaW9DOXRpcEJGZl8wSjRqR3BB?oc=5",
+     "direction": -1,
+     "change": "downgrade"
+    }
+   ]
+  }
+ }
+}
