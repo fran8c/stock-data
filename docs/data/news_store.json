@@ -29763,7 +29763,7 @@
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR21ycmFIY0RYZVdwbDN5TFpIaG5DVlpkZElRT1ExMkdKRkV3Yk43cDZ1NHBhS1NMUFlsaW93NzRUUjQxVXZSeXUtZTYyWmY5dUlneEJjdm52ZVZZMnRqSkc2a0NPaV84LVhQVl84OHRMeHhKNktYeERiUjZWekpwb2M3bGlIRU1vY1k3V0dha0YzOFVJYWpJbGtPOG02QzQ?oc=5",
   "summary": "",
   "via": "google",
-  "tag": "SINGLE-SOURCE"
+  "tag": "CORROBORATED"
  },
  "O39.SI::aconversationwithlorettayuen": {
   "ticker": "O39.SI",
@@ -31234,7 +31234,7 @@
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4ya1pPS2VGRjQtdlJmaTJqZkVsZDNxZ3hJN2k2a1FlMWFreVptYjhuTkw3Sm1tVzBtZzBDYzlXMmZMa2x2ak1SZDFXMmJWYlowWFFqSUdtczA3dVd3X1ZLQUNB?oc=5",
   "summary": "",
   "via": "google",
-  "tag": "SINGLE-SOURCE"
+  "tag": "CORROBORATED"
  },
  "D05.SI::dbsbankhongkonglimited62960hkstockmajorholders": {
   "ticker": "D05.SI",
@@ -32394,6 +32394,266 @@
   "url": "https://finance.yahoo.com/video/stock-markets-geopolitical-blind-spots-a-holiday-sanity-check-and-crypto-traders-fears-150431611.html",
   "summary": "Yahoo Finance Executive Editor Brian Sozzi makes the case that investors shouldn't be surprised when the blowback from geopolitical events such as the US airstrikes on Cuba and growing trade tensions with China over chip export controls comes back to haunt the market's year-end rally. Benchmark Company Managing Director &amp; ...",
   "via": "yahoo",
+  "tag": "SINGLE-SOURCE"
+ },
+ "D05.SI::dbsbankhongkonglimited67812hkanalystinsightspricetargetsandrecommendations": {
+  "ticker": "D05.SI",
+  "date": "2026-12-30",
+  "title": "DBS BANK (HONG KONG) LIMITED (67812.HK) Analyst insights, Price targets and Recommendations",
+  "source": "Yahoo Finance Australia",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05MkQ4ejd4RmMtVzduTUdTZmZMN2pnSFpDVTNybmtwUktRNEIzSnVzUXF0dnN0ZHFDM2NVaEh0SHJxWlVVaS1zZVdzYzd3eV93WXVqOVpqY1h6T2d1YkpaX2dHV0ZJeWhGNlJucFdn?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "D05.SI::dbsbankhongkonglimited59625hkoptionschain": {
+  "ticker": "D05.SI",
+  "date": "2026-12-30",
+  "title": "DBS BANK (HONG KONG) LIMITED (59625.HK) options chain",
+  "source": "Yahoo Finance UK",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LZVBtNHpiVW80LUQtVDRjS2ZreDljSFJqNmJITldLdXduem8wZ19HME9laWJMaVZLSUdXTDU3cjUwdE9oS3JnUzdrelRYSmVoTXl6Yzl0MFZOczltYWY2TWd3?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "D05.SI::dbsbankhongkonglimited59625hkstockpricenewsquoteandhistory": {
+  "ticker": "D05.SI",
+  "date": "2026-12-30",
+  "title": "DBS BANK (HONG KONG) LIMITED (59625.HK) stock price, news, quote and history",
+  "source": "Yahoo Finance UK",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55YkVDa2JKR2JHYkk3LWs2Z0lVamtXZG5uZm83Z0xoVkJZLUNMQVhibFVMdWF4TDllTU15dXE2TWVwcG4xa0dEWXAtTVNfSWlkQy1YR1Rqdw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "D05.SI::dbsbankhongkonglimited59627hk": {
+  "ticker": "D05.SI",
+  "date": "2026-12-30",
+  "title": "DBS BANK (HONG KONG) LIMITED (59627.HK)",
+  "source": "Yahoo! Finance Canada",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HLVZvY3N5MXBHU3lqSkVhbk45V0ZjQ0k4cU5wVExhVW11ZW43eG9SSlhuYVVVdmdaeGc3S2lBaUR6RkZSR2hUN3dGdm5sRTBpZVhLR0JXQlRxLUo0UENTR01rVUtuZw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "D05.SI::dbsbankhongkonglimited59625hk": {
+  "ticker": "D05.SI",
+  "date": "2026-12-30",
+  "title": "DBS BANK (HONG KONG) LIMITED (59625.HK)",
+  "source": "Yahoo! Finance Canada",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00UHV1a0o1Skh4WGtqZ1Z6eTFOOUQtQW0zMHc3REtsNHRvRnNGSmNNVXh2MVl4TVBKTVJJRXFzaXEwT0hOMlNfNE9TRnBiNzZWVEoxQmtOUFllTEVQN25XRnBIVVhucmduTXc?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "D05.SI::dbsbankhongkonglimited67812hkcompanyprofileandfacts": {
+  "ticker": "D05.SI",
+  "date": "2026-12-29",
+  "title": "DBS BANK (HONG KONG) LIMITED (67812.HK) company profile and facts",
+  "source": "Yahoo Finance UK",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Gd1B1SFhKSUl2eXo1V3RNclpjZkU2SWdFWnhPZ1MxanlDNm1STUdDdENnOGdnc2U0TmFkNDFTeVJXdWtKamcxUHRoclVYSEd5NEtyRkVOdm9hOEpFMDE1R3F3?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "D05.SI::dbsbankhongkonglimited67812hkincomestatement": {
+  "ticker": "D05.SI",
+  "date": "2026-12-29",
+  "title": "DBS BANK (HONG KONG) LIMITED (67812.HK) income statement",
+  "source": "Yahoo Finance UK",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zc2dWV2dQRWJ4Nl80TUxmR0N1aXdhWU5vdzZfbDhVcl9oSGFwLTEwQ3BVR3RGU3hMdmR1dHNKYno2X3lnbkY5RWU3Y2c4bUhQZkxyQTF3QVJZdndnbWRWV2lKaE9OQQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "D05.SI::dbsbankhongkonglimited67812hkstockpricenewsquoteandhistory": {
+  "ticker": "D05.SI",
+  "date": "2026-12-29",
+  "title": "DBS BANK (HONG KONG) LIMITED (67812.HK) stock price, news, quote and history",
+  "source": "Yahoo Finance UK",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wOERPN1VVZUVmVUFJQUItMkdhc08wa3ZxSlVMT183VmQxM2VTZ0xDZmZJLUxhR3lDa25fbjVCQjhLWU9RM3BWQzhtMlFXNUFSdG8wdEYzNA?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "D05.SI::dbsbankhongkonglimited67812hkinteractivestockchart": {
+  "ticker": "D05.SI",
+  "date": "2026-12-29",
+  "title": "DBS BANK (HONG KONG) LIMITED (67812.HK) interactive stock chart",
+  "source": "Yahoo Finance UK",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qWnhuR0djZXp6SmluYTNiRGw1c1FmVk5Vd3ZDRzFia1F2OWwyWHVBWDVJSVhLSGZiVVlQVVNJN3hncVZlWWlxSnFFcjNJXzZXTkluLUM1M2FyRm43NzlB?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "D05.SI::dbsbankhongkonglimited59627hkanalystratingsestimatesforecastsyahoofinance": {
+  "ticker": "D05.SI",
+  "date": "2026-12-29",
+  "title": "DBS BANK (HONG KONG) LIMITED (59627.HK) Analyst Ratings, Estimates & Forecasts - Yahoo Finance",
+  "source": "Yahoo! Finance Canada",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNS3F3aVBfbEtFV3prTG5ZSEV4b1FhZTdZbEwzUFJ6SndsbXZuaERHNTc5aGw0WXJpSVVmOTMtQVBHenlHZENlWGZsWGpidklJVzZQMlh4ak9NRTVTVzNLSEI1TQ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "D05.SI::dbsbankhongkonglimited67812hkcompanyprofilefactsyahoofinance": {
+  "ticker": "D05.SI",
+  "date": "2026-12-29",
+  "title": "DBS BANK (HONG KONG) LIMITED (67812.HK) Company Profile & Facts - Yahoo Finance",
+  "source": "Yahoo! Finance Canada",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ydEhFaXlDdGpTbHhndVIzYmVWamJoUUVJTTBiXzZZa1lmUlRkU096RV9Ob1RCVkJBQlpFbEZqbG1XMEZJNk43WTgtanhDRGNKdXJtNF9ES2licHRjV3lMQ01R?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "D05.SI::dbsbankhongkonglimited67812hkvaluationmeasuresfinancialstatistics": {
+  "ticker": "D05.SI",
+  "date": "2026-12-29",
+  "title": "DBS BANK (HONG KONG) LIMITED (67812.HK) Valuation Measures & Financial Statistics",
+  "source": "Yahoo! Finance Canada",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ITmRkRC1mSlAxYWNWd0xWZ3hqRmVhODhwenhPRXpyaWlYZzhIakJfWHpDcWI1QmJFZnQ5d2lsZEZSdmU3WUFZS0xkZmVIZ3VtQUNNNkxhckwzd0NEUVFJdmdpeC1yXzYxTGJZ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "D05.SI::dbsbankhongkonglimited67812hkseasonalreturnschartyahoofinance": {
+  "ticker": "D05.SI",
+  "date": "2026-12-29",
+  "title": "DBS BANK (HONG KONG) LIMITED (67812.HK) Seasonal Returns Chart - Yahoo Finance",
+  "source": "Yahoo! Finance Canada",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nNUU1eDFLd05Fc25NMEZTZmV0YlBVTURxSlF5QnloVmlCc2JIbnpEOE91X3V5WndOeVc0MTc5YlVpZjZ4SXJROGR2WVlZV09rMlYySDhrSENDLW9LdWhmcXF3US10N1k?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "D05.SI::dbsbankhongkonglimited67812hkstockforumdiscussionyahoofinance": {
+  "ticker": "D05.SI",
+  "date": "2026-12-29",
+  "title": "DBS BANK (HONG KONG) LIMITED (67812.HK) Stock Forum & Discussion - Yahoo Finance",
+  "source": "Yahoo! Finance Canada",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RMjZVclc2VEVxWjQxVV91RnJkOXFSVF9oOUh4dVRGMXB2ekZhLTVVUy1SMncxOTlqMG5FSDdJVk1JSVgwajVLeDdnMFBXSTg3a0RMNXFrdHdYWWR2WUYwNmFFX0w?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "O39.SI::2026yearinreviewwhichsgxbankwontheyearocbcdbsoruob": {
+  "ticker": "O39.SI",
+  "date": "2026-12-30",
+  "title": "2026 Year-in-Review: Which SGX Bank Won the Year, OCBC, DBS, or UOB?",
+  "source": "The Smart Investor",
+  "url": "https://sg.news.yahoo.com/2026-review-sgx-bank-won-033000643.html",
+  "summary": "Which of the three Singapore banks came out on top in 2026? The post 2026 Year-in-Review: Which SGX Bank Won the Year, OCBC, DBS, or UOB? appeared first on The Smart Investor.",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "O39.SI::theonlythingstoppingyouisyouocbcleaderswithdecadesofexperiencesharehowtheyovercameselfdoubtatwork": {
+  "ticker": "O39.SI",
+  "date": "2026-12-30",
+  "title": "‘The only thing stopping you is you’: OCBC leaders with decades of experience share how they overcame self-doubt at work",
+  "source": "Mothership",
+  "url": "https://mothership.sg/2026/12/career-growth-development-ocbc/",
+  "summary": "Speaking to Mothership, Carmen Chan, the Deputy Head of Global Transaction Banking, and Jolene Poh, an executive director in Operations and Technology shared quite a different story – neither of them ...",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "O39.SI::dbsocbcseesurgeinchildsavingsaccountsaheadofsgchildsupportpackagepayouts": {
+  "ticker": "O39.SI",
+  "date": "2026-12-30",
+  "title": "DBS, OCBC see surge in child savings accounts ahead of SG Child Support Package payouts",
+  "source": "The Straits Times",
+  "url": "https://www.msn.com/en-sg/news/other/dbs-ocbc-see-surge-in-child-savings-accounts-ahead-of-sg-child-support-package-payouts/ar-AA2kAicR",
+  "summary": "SINGAPORE – More parents are opening bank accounts for their children ahead of the first payouts under the SG Child Support Package in April 2027.",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "O39.SI::ocbchongkongswealthmanagementincomejumpsover40pc": {
+  "ticker": "O39.SI",
+  "date": "2026-12-24",
+  "title": "OCBC Hong Kong's wealth management income jumps over 40pc",
+  "source": "The Standard (HK)",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1U3NWNRWWJKOHN5WDF1V0RHdU13ekFXU2R2aWtxTFRsZ1BIRXE4ZGtxME00YVdrYjB2dXdncFY0ZGJ3cUcxcTNLaFpmSzVYUkxWUWlHTnJJSnJWU1FFSzN6ZV8yNlo4SktIS1VGeEVRTGpBOUxDamZzTUw2V016YzA1Mm92aWhyQ0Ezd3JyX1lyTnBRemdCeEVvSjVDOUdYdG91aFo4S1VoVk80a1VZ?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "CORROBORATED"
+ },
+ "O39.SI::ocbcmulticurrencyaccountreview2027feesfeaturesandmore": {
+  "ticker": "O39.SI",
+  "date": "2026-12-19",
+  "title": "OCBC multi-currency account review [2027]: Fees, features, and more",
+  "source": "WorldFirst",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdVlNU3NFQlNIc2V4R29lTmk0cWJnVEdFbDlCNk9fLVFJaDlvM2VtTUx6NktEeDB1ZGNWaU9QcVZoY1pVM2d3MXFYRGd4X29MTWZFeUE3OXM4OHgzMUxHOUdtV19HbzFGRXlqTkJCQWpNNktVc1pYdkdLRXNpV1lQdE9sbjdaN0RaQnZFWXZXaEduc1NMRU1GRg?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U11.SI::27thingschangingin2027erp2malaysiadigitalarrivalcardnewtcmrulesandmore": {
+  "ticker": "U11.SI",
+  "date": "2026-12-30",
+  "title": "27 things changing in 2027: ERP 2, Malaysia Digital Arrival Card, new TCM rules and more",
+  "source": "The Straits Times",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSmxrZlE0T0tTcTg4MG5jd1JzeDdIQnJIQkl3MlZ0MzNob2l5dkpwbWlHZ0VTNVZSVk9INUg5anpVVmdRYjlJZmFTOXV0alRZdFJpQnNNanA2eXlfZ1JLSHFGWHVpUTU5RkdHRzVqXzNVQ09kM3c0a0pId2wzTFJyVURYbmlvT2RSVEFRelJBQXRJeUp3bFhHTXpCX25vT0plT3lYN3VSV1NMWnpmdklUM3hiTHBkUjJfOG5ZaE9xbUdOZw?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U11.SI::openendedfundsanadditionaloptionforfinancialplanning": {
+  "ticker": "U11.SI",
+  "date": "2026-12-30",
+  "title": "Open-ended funds - an additional option for financial planning.",
+  "source": "Vietnam.vn",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR3dyZXBoSWpQZmJuVjZucU9mZHRQTXNKc1pEaTNkS3I2R1dZRDhoYk1JRlFiRVlDU0pJQTZhc0plSlB3alYydlhXeWdlM3RRV2xRTm9xTkhEMlk5X2JUd18tOHRIWDEtMS1kazRWU2RlTER2OVkwY3ZMVlMtamQ4RzB3?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U11.SI::vietnamtechnologicalcommercialstockwinsdec27vifcbanklicense": {
+  "ticker": "U11.SI",
+  "date": "2026-12-30",
+  "title": "Vietnam Technological & Commercial stock wins Dec 27 VIFC bank license",
+  "source": "AD HOC NEWS",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTGlfMWpZUktZaWRfM3JOWmNxeFk4WVd1UWdGcVFJdVRNbkliZkNBcmZfMVlqZUlzQWN2Q2Mta2hvWEZTNDhzN1F2bzJlXzlQVm9IREszcDhGOWd2WHdUR0d0bGNCNjc5b1lMYjI0V196Ty12dmJzMzh6dUprUTNBNGJQMVhIQzJOUUNFNHN6UHJiWVd4SmxmdmFqbjJ6R2xIblpZOTZtUkVTc1dqLVhERE5QY1g2cjRaWWZ2RWI4V0RJTnlPWGYzSkpOOA?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U11.SI::unitedoverseasbanksgxu11stockforecastanalystpredictions": {
+  "ticker": "U11.SI",
+  "date": "2026-12-17",
+  "title": "United Overseas Bank (SGX:U11) Stock Forecast & Analyst Predictions",
+  "source": "Simply Wall St",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcGZ5RUtUdlo4R3NuWnI4VG84ZXRTc1JNazVzSEhkOGFDdkZXNmYwc1BDcWZXbUlKUFU1c0lkYzJFT0MtNDIzcGpiYlVyc21uWm8xVHY4NS11TzBaQXhkN3V4QktvTkduZzNlZlRLTHAwVFNNVm9qOFRQWDUtQzl5UV9MbWpEREE?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "U96.SI::sembcorpstockwins200mwinindiasstoragebackedauction": {
+  "ticker": "U96.SI",
+  "date": "2026-12-29",
+  "title": "Sembcorp stock wins 200 MW in India's storage-backed auction",
+  "source": "Ad Hoc News",
+  "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/sembcorp-stock-wins-200-mw-in-india-s-storage-backed-auction/70709729",
+  "summary": "On December 28, 2026, Sembcorp Green Infra secured 200 MW in the Solar Energy Corporation of India's FDRE-X tender for assured peak renewable power. pv magazine reported that the 1,200 MW tender is ...",
+  "via": "bing",
+  "tag": "SINGLE-SOURCE"
+ },
+ "Z74.SI::globeboostsictpushthroughsingtelbackedncsjointventure": {
+  "ticker": "Z74.SI",
+  "date": "2026-12-29",
+  "title": "Globe boosts ICT push through Singtel-backed NCS joint venture",
+  "source": "Manila Standard",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZDA2UTBaaGpoSzgwUXRVR1BiR0YwTFFHOWMzeHY0OEJneWdpNE05anJ5U1VwaDBCTjM3UVk0ODQtRWdGLXB6WUVJVUJKUTdEYXJ1RWpzQnZxTm1CbGF2RFU0ZVBtU2NlT2JHOWRmY0xqM1J1WXNTcnBZYW5TVkJXdW5Ic3BLd3lzdC1rREpNUUVEeTZRZ2k1YTRnaWNRU3YxYWc?oc=5",
+  "summary": "",
+  "via": "google",
+  "tag": "SINGLE-SOURCE"
+ },
+ "Z74.SI::singtelgrouppartnerswithsierratotransformcustomerengagementwithai": {
+  "ticker": "Z74.SI",
+  "date": "2026-12-13",
+  "title": "Singtel Group partners with Sierra to transform customer engagement with AI.",
+  "source": "Sierra AI Agents",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzazhmc1dXdEYzNkxEQUJ0WDR5dFRDWnIxQW1neFM2eDNEMkt1SHp3LWVSX3MwZDNKV3BDRXlFa3ZqUWgzY0JUcDZ4cXpmVzg?oc=5",
+  "summary": "",
+  "via": "google",
   "tag": "SINGLE-SOURCE"
  }
 }
